@@ -5,7 +5,7 @@ HR 팀장·HR 담당자·HRBP가 자기 업무를 AI와 나누는 법과, 회사
 ## 읽기
 
 - **웹 버전**: [ksangki.github.io/ax-hr](https://ksangki.github.io/ax-hr/)
-- **EPUB**: [v1.1.0 다운로드](epub/디지털-워커를-맞이하는-HR-v1.1.0.epub) · [v1.0.2](epub/디지털-워커를-맞이하는-HR-v1.0.2.epub)
+- **EPUB**: [v1.1.1 다운로드](epub/디지털-워커를-맞이하는-HR-v1.1.1.epub) · [v1.1.0](epub/디지털-워커를-맞이하는-HR-v1.1.0.epub) · [v1.0.2](epub/디지털-워커를-맞이하는-HR-v1.0.2.epub)
 - **발표자료**: [1시간 발표, 49장](https://ksangki.github.io/ax-hr/presentation/)
 - **소개 영상**: [90초, 내레이션](media/opening.mp4)
 - **발표 영상**: [13분, 발표자료 요약](media/talk.mp4) · [자막](media/talk.vtt)
