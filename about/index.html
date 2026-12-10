@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>책 소개 · 디지털 워커를 맞이하는 HR</title><meta name="description" content="HR 팀장과 HR 담당자를 위한 AI 실무서. 직원 문의 창구, 인사 데이터, 서류 선별과 면접, 평가 의견에서 AI에 맡길 범위와 사람이 적을 판단을 정하고, 직무 기술서·교육·직원 소통·노사 협의·팀장들이 보낸 한 장의 회신까지 4부 11장과 도구 11개로 정리했다." /><meta property="og:title" content="책 소개 · 디지털 워커를 맞이하는 HR: 자기 일을 AI와 나누고 회사의 전환을 받아 내는 법" /><script>try{var t=localStorage.getItem('book-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script><style>
+:root{--bg:#fbfaf7;--text:#1b2430;--muted:#5f6b78;--line:#e1e4e8;--accent:#9a6b1c;--panel:#f1f3f5;--code:#eef1f4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a24;--text:#e8ecf0;--muted:#9aa6b2;--line:#2c3a4a;--accent:#e3b35a;--panel:#18232f;--code:#1c2835}}
+:root[data-theme="dark"]{--bg:#111a24;--text:#e8ecf0;--muted:#9aa6b2;--line:#2c3a4a;--accent:#e3b35a;--panel:#18232f;--code:#1c2835}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);margin:0 auto;max-width:820px;padding:24px 16px 80px;
+ font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR',sans-serif;font-size:17px;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3{line-height:1.35;text-wrap:balance}
+h1{font-size:1.9rem;margin-top:3.2rem;border-bottom:2px solid var(--accent);padding-bottom:.4rem}
+h2{font-size:1.35rem;margin-top:2.4rem} h3{font-size:1.1rem}
+a{color:var(--accent)} blockquote{margin:1.2rem 0;padding:.6rem 1rem;border-left:4px solid var(--accent);background:var(--panel);color:var(--text)}
+.tbl{overflow-x:auto;margin:1.6rem 0 .4rem;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.6}
+th,td{border-bottom:1px solid var(--line);padding:.55rem .75rem;vertical-align:top;text-align:left}
+th{background:var(--panel);font-weight:700;white-space:nowrap} tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--panel) 45%,transparent)}
+tbody tr:last-child td{border-bottom:0}
+th,td{overflow-wrap:break-word} td{min-width:6.5em}
+p.tcap{color:var(--muted);font-size:.88rem;text-align:center;margin:.3rem 0 1.8rem} p.tcap b,figcaption b{color:var(--accent)}
+img,svg{max-width:100%;height:auto} figure{margin:2rem 0;text-align:center}
+figure img{display:block;margin:0 auto;border-radius:10px;border:1px solid var(--line);background:#fbf7f2}
+figcaption{color:var(--muted);font-size:.88rem;margin-top:.6rem}
+code{background:var(--code);padding:.1em .3em;border-radius:4px} pre{background:var(--code);padding:1rem;overflow-x:auto}
+hr{border:0;border-top:1px solid var(--line);margin:2.4rem 0}
+.cover-hero{text-align:center;margin:8px 0 32px} .cover-hero img{max-width:320px;width:70%;border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.25)}
+.dl{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:16px 0 8px;font-size:.95rem}
+.dl a{border:1px solid var(--accent);padding:.35rem .9rem;border-radius:999px;text-decoration:none}
+.hero-info{text-align:center} .hero-title{font-size:1.7rem;font-weight:800;line-height:1.3;margin:18px 0 4px} .hero-sub{color:var(--muted);margin:0 0 6px;font-size:1.02rem}
+.hero-meta{color:var(--muted);font-size:.88rem;margin:0 0 10px} .hero-note{font-size:.9rem;margin:0 0 6px}
+@media (min-width:760px){.cover-hero{display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:center;text-align:left}.cover-hero img{width:100%}.hero-info{text-align:left}.hero-info .dl{justify-content:flex-start}.hero-title{margin-top:0}}
+.paths{margin:14px 0 4px} .paths-h{font-size:.85rem;color:var(--muted);margin:0 0 6px;font-weight:700}
+.path-tabs{display:flex;flex-wrap:wrap;gap:8px} details.path{flex:1 1 100%} details.path>summary{cursor:pointer;display:inline-block;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:.3rem .8rem;font-size:.92rem;list-style:none}
+details.path[open]>summary{border-color:var(--accent);color:var(--accent)} details.path ol{text-align:left;margin:.5rem 0 .2rem;padding-left:1.4rem;font-size:.92rem;line-height:1.6}
+details.changelog{margin-top:10px;font-size:.88rem;color:var(--muted)} details.changelog summary{cursor:pointer} details.changelog ul{margin:.4rem 0;padding-left:1.2rem;line-height:1.6}
+details.toc-part>summary{cursor:pointer} details.toc-part>ul{margin-top:.2rem}
+.web-video{margin:0 0 32px} .web-video video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#000}
+</style><style>.about-cover{float:right;width:150px;margin:0 0 16px 20px;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.2)}@media (max-width:560px){.about-cover{float:none;display:block;margin:0 auto 16px}}h1{margin-top:1rem}</style></head>
+<body>
+<p class="dl" style="justify-content:flex-start"><a href="../">웹에서 읽기</a><a href="../epub/디지털-워커를-맞이하는-HR-v1.1.1.epub">EPUB 내려받기</a><a href="../presentation/">발표자료</a></p><img class="about-cover" src="../cover.png" alt="열린 유리문으로 들어온 작은 금색 빛들이 나무 접수대 위에 줄지어 놓이고, 펼친 서류철을 든 HR 담당자가 뒷모습으로 손을 뻗어 맞이한다. 위쪽에 「디지털 워커를 맞이하는」, 큰 제목 「HR」, 부제 두 줄과 저자 김상기" />
+<h1
+id="디지털-워커를-맞이하는-hr-자기-일을-ai와-나누고-회사의-전환을-받아-내는-법">디지털
+워커를 맞이하는 HR: 자기 일을 AI와 나누고 회사의 전환을 받아 내는
+법</h1>
+<ul>
+<li><strong>저자:</strong> 김상기</li>
+<li><strong>버전:</strong> v1.1.1 (2026-12-09)</li>
+<li><strong>라이선스:</strong> CC BY-NC-SA 4.0</li>
+</ul>
+<h2 id="한-줄">한 줄</h2>
+<p>HR 팀장·HR 담당자·HRBP가 자기 업무를 AI와 나누는 법과, 회사의 AI
+전환에서 HR이 받아야 할 몫을 공개된 연구·조사·소송·규제 문서와 HR
+실무자의 공개 증언으로 다룬 책이다.</p>
+<h2 id="책-소개">책 소개</h2>
+<p>현업 팀장들이 분기마다 자기 권한 밖의 결정을 한 장에 모아 HR로
+보낸다. 평가 의견을 AI로 초안 잡아도 되는지, AI가 걸러 낸 지원서를 누가
+다시 보는지, 직무 기술서에 AI 결과물 검토는 어디에 들어가는지 같은
+질문이다. 이 책은 그렇게 HR로 오는 사안을 질문 25개로 정리하고, 그
+질문이 도착하는 HR 쪽에서 4부 11장으로 답한다. 1·2부는 HR 팀 자신의
+일이다. 과업 지도, 직원 문의 창구, 인사 데이터와 법령, 그리고 서류
+선별·면접·평가 의견·징계 문서처럼 사람에 대한 판단이 걸린 업무를 다룬다.
+3·4부는 회사의 전환에서 HR이 맡는 일이다. 직무 기술서, AI를 뺀 수행으로
+측정하는 교육, 대체 우려와 섀도 AI에 관한 직원 소통, 노사협의회 안건
+확인, 그리고 팀장들이 보낸 한 장을 분류해 다음 분기 안에 회신하는 절차를
+다룬다.</p>
+<p>디지털 워커(조직의 일원으로 들여 등록·소유자·권한·폐기 절차로
+관리하는 AI 에이전트)는 근거가 있는 자리에서만 다루고, 사람이 쓰는
+챗봇이나 초안 도우미는 "AI 도구"로 구분해 적었다. 저자 조직의 경험 없이
+공개 자료로 썼으며, 근거가 받치는 문장과 「이 책의 추론」·「이 책의
+제안」을 문장 단위로 나눴다. 법령과 규제는 2026-11 기준으로 확인한
+범위까지만 적고, 회사에 적용되는지는 법무·노무에 물을 질문의 형태로
+남겼다. 장마다 "HR 팀장이 할 것 / 임원·법무·노무·노사가 정할 것"을 나눈
+표와 다음 주에 쓸 도구를 하나씩 두었고, 정해 둔 건수와 주기로 반복
+작성하는 시간만 따지면 11개를 모두 쓸 때 HR 팀장의 한 달 작성 시간은 약
+1시간 43분이라는 계산을 붙였다(측정값이 아니다).</p>
+<h2 id="이런-분께">이런 분께</h2>
+<ul>
+<li>AI 도구가 들어온 HR 팀을 이끄는 HR 팀장</li>
+<li>채용·교육·노무·직원 문의를 맡아 AI와 일을 나눠 하는 HR 담당자와
+HRBP</li>
+<li>HR에 결정을 요청하는 현업 팀장과 전사 AI 확산을 맡은 조직: 장마다
+있는 2열 표의 오른쪽 열이 HR이 받아 넘길 질문의 목록이다</li>
+<li>맡은 역할의 장부터 읽고 싶은 분: 서문의 "역할별로 읽는 길" 표가 HR
+팀장·채용·HRBP·교육·노무 담당별 순서를 안내한다</li>
+</ul>
+<h2 id="이-책의-한계">이 책의 한계</h2>
+<p>AI가 걸러 낸 지원서를 실제로 다시 본 인사 담당자 본인의 증언은
+국내에도 해외에도 찾지 못했다. 국내 HR 직무 협회의 AI 조사, 국내 회사가
+직무 기술서를 고친 공개 사례, 국내 노사협의회가 인사 관리 AI를 협의한
+공개 사례도 없었고, 11장의 접수·회신 절차는 전체가 이 책의 제안이다.
+해외 증언은 캐나다 HR 전문지에, 국내 증언은 경제지 기사와 세미나 발언에
+쏠려 있다. 자세한 내용은 맺음말 「이 책이 찾은 목소리와 찾지 못한
+목소리」에 있다.</p>
+<h2 id="차례">차례</h2>
+<ul>
+<li>서문. 팀장들이 보낸 한 장이 HR 책상에 도착한다</li>
+<li>1부. HR 팀의 반복 업무와 정보 경계
+<ul>
+<li>1장. HR 업무 안에서도 AI가 닿는 정도는 과업마다 다르다</li>
+<li>2장. 직원 문의 창구는 답할 규정과 사람에게 넘길 문의부터 정한다</li>
+<li>3장. 인사 데이터는 넣지 않을 것과 법무에 물을 것부터 나눈다</li>
+</ul></li>
+<li>2부. 사람에 대한 판단이 걸린 업무
+<ul>
+<li>4장. AI가 걸러 낸 지원서 가운데 일부는 사람이 다시 본다</li>
+<li>5장. 지원자도 AI를 쓰는 채용에서는 면접에서 확인할 것을 바꾼다</li>
+<li>6장. 평가 의견과 징계 문서의 판단 근거는 사람이 적는다</li>
+</ul></li>
+<li>3부. 직무 기술서와 배울 기회
+<ul>
+<li>7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</li>
+<li>8장. AI 교육의 효과는 이수율에 더해 AI를 뺀 수행으로 측정한다</li>
+</ul></li>
+<li>4부. 직원 소통, 노사 협의, 돌아온 질문
+<ul>
+<li>9장. 대체 우려와 숨겨 쓰는 AI에 대해서는 HR이 먼저 말한다</li>
+<li>10장. 인사 관리 AI 도입이 노사협의회 안건인지 먼저 확인한다</li>
+<li>11장. 팀장들이 들고 온 한 장은 분류해서 다음 분기 안에 회신한다</li>
+</ul></li>
+<li>맺음말. 이 책이 찾은 목소리와 찾지 못한 목소리</li>
+<li>부록
+<ul>
+<li>부록 A. 도구 11개와 한 달 작성 시간</li>
+<li>부록 B. HR로 오는 질문과 받는 장</li>
+<li>부록 C. 참고문헌</li>
+</ul></li>
+</ul>
+<h2 id="저자-소개">저자 소개</h2>
+<p>김상기. DevRel을 했고 지금은 AX를 한다. 『코드 너머, 회사보다 오래
+남을 개발자』(한빛미디어, 2025)의 공저자 가운데 한 사람이고, 2026년 4월
+말부터 공개 책 저술 하네스(book-writer) 위에서 에이전트들과 함께 여러
+권을 써 왔다. 약 20년 동안 소프트웨어 개발, 프로세스 개선, 품질 보증
+분야에서 일했다. 이 판본에는 저자의 1인칭 경험이 없고,
+리서치·계획·저술·검수는 하네스의 에이전트들이 맡았다(판권 면의 제작 고지
+참조).</p>
+<h2 id="책-정보">책 정보</h2>
+<ul>
+<li>파일: <code>디지털-워커를-맞이하는-HR-v1.1.1.epub</code></li>
+<li>형식: EPUB 3 (ko)</li>
+<li>판본: v1.1.1 (2026-12-09)</li>
+<li>본문 그림 22점, 삽화 11점, 표 28개(표지와 삽화는 OpenAI 이미지
+모델로 생성한 상상 장면)</li>
+<li>표준 검증: epubcheck 통과</li>
+</ul>
+
+<p class="dl" style="justify-content:flex-start"><a href="../">웹에서 읽기</a><a href="../epub/디지털-워커를-맞이하는-HR-v1.1.1.epub">EPUB 내려받기</a><a href="../presentation/">발표자료</a></p>
+</body></html>

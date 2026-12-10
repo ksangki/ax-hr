@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <meta name="author" content="김상기" />
   <meta name="dcterms.date" content="2026-12-09" />
-  <meta name="description" content="HR 팀장·HR 담당자·HRBP가 자기 업무를 AI와 나누는 법과, 회사의 AI 전환에서 HR이 받아야 할 몫을 한 권에 담았다. 1·2부는 HR 업무 안의 과업 지도, 직원 문의 창구, 인사 데이터와 법령, 서류 선별·면접·평가 의견·징계 문서처럼 사람에 대한 판단이 걸린 업무를 다루고, 3·4부는 직무 기술서, AI를 뺀 수행으로 측정하는 교육, 대체 우려와 섀도 AI에 관한 직원 소통, 노사협의회 안건 확인, 그리고 현업 팀장들이 보낸 한 장을 분류해 다음 분기 안에 회신하는 절차를 다룬다. 디지털 워커(조직의 일원으로 들인 AI 에이전트)는 근거가 있는 자리에서만 다룬다. 저자 조직의 경험 없이 공개된 연구·조사·소송·규제 문서와 HR 실무자의 공개 증언으로 썼고, 근거와 이 책의 추론·제안을 문장 단위로 나눴다. 장마다 도구 하나, 11개를 모두 써도 HR 팀장의 한 달 작성 시간은 약 1시간 43분이라는 계산을 붙였다(측정값이 아니다)." />
   <title>디지털 워커를 맞이하는 HR: 자기 일을 AI와 나누고 회사의 전환을 받아 내는 법</title>
   
 <style>
@@ -50,11 +49,69 @@ details.toc-part>summary{cursor:pointer} details.toc-part>ul{margin-top:.2rem}
 <meta property="og:description" content="HR 팀장과 HR 담당자를 위한 AI 실무서. 직원 문의 창구, 인사 데이터, 서류 선별과 면접, 평가 의견에서 AI에 맡길 범위와 사람이 적을 판단을 정하고, 직무 기술서·교육·직원 소통·노사 협의·팀장들이 보낸 한 장의 회신까지 4부 11장과 도구 11개로 정리했다." />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="description" content="HR 팀장과 HR 담당자를 위한 AI 실무서. 직원 문의 창구, 인사 데이터, 서류 선별과 면접, 평가 의견에서 AI에 맡길 범위와 사람이 적을 판단을 정하고, 직무 기술서·교육·직원 소통·노사 협의·팀장들이 보낸 한 장의 회신까지 4부 11장과 도구 11개로 정리했다." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2712%27%20fill%3D%27%239a6b1c%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-size%3D%2734%27%20text-anchor%3D%27middle%27%20fill%3D%27white%27%20font-family%3D%27sans-serif%27%20font-weight%3D%27700%27%3E%EB%94%94%3C/text%3E%3C/svg%3E" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "디지털 워커를 맞이하는 HR: 자기 일을 AI와 나누고 회사의 전환을 받아 내는 법", "inLanguage": "ko", "author": {"@type": "Person", "name": "김상기"}, "bookEdition": "1.1.1", "datePublished": "2026-12-09", "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/", "description": "HR 팀장과 HR 담당자를 위한 AI 실무서. 직원 문의 창구, 인사 데이터, 서류 선별과 면접, 평가 의견에서 AI에 맡길 범위와 사람이 적을 판단을 정하고, 직무 기술서·교육·직원 소통·노사 협의·팀장들이 보낸 한 장의 회신까지 4부 11장과 도구 11개로 정리했다."}</script>
+<style id="reader-css">
+[id]{scroll-margin-top:64px}
+.alias{display:block;height:0}
+.anchor{margin-left:.35em;color:var(--muted);text-decoration:none;font-weight:400;opacity:0;transition:opacity .15s}
+h1:hover>.anchor,h2:hover>.anchor,h3:hover>.anchor,.anchor:focus{opacity:1}
+@media (hover:none){.anchor{opacity:.35}}
+#read-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:60}
+.reader-bar{position:fixed;top:10px;right:10px;z-index:55;display:flex;gap:6px}
+.reader-bar button{font:inherit;font-size:.82rem;line-height:1;padding:.5rem .7rem;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.reader-bar button:hover,.reader-bar button[aria-expanded="true"]{border-color:var(--accent);color:var(--accent)}
+body{padding-top:56px}
+#reader-toc{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:var(--bg);border-right:1px solid var(--line);z-index:58;overflow-y:auto;padding:16px 14px 40px;box-sizing:border-box;transform:translateX(-105%);visibility:hidden;transition:transform .2s,visibility 0s .2s;font-size:.9rem;line-height:1.5}
+#reader-toc.open{transform:none;visibility:visible;transition:transform .2s,visibility 0s;box-shadow:0 0 40px rgba(0,0,0,.3)}
+#reader-toc .toc-h{font-weight:800;margin:0 0 8px;font-size:.95rem}
+#reader-toc ol{list-style:none;margin:0;padding:0}
+#reader-toc li a{display:block;padding:.28rem .5rem;border-radius:6px;text-decoration:none;color:var(--text)}
+#reader-toc li.part a{color:var(--muted);font-weight:700;margin-top:.5rem;font-size:.82rem}
+#reader-toc li a:hover{background:var(--panel)}
+#reader-toc li a.on{color:var(--accent);background:var(--panel);font-weight:700}
+a.cite{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}a.cite:hover{color:var(--accent)}
+#reader-shade{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:57;display:none}
+#reader-shade.open{display:block}
+@media (min-width:1360px){#reader-toc{transform:none;visibility:visible;top:56px;bottom:auto;max-height:calc(100vh - 72px);left:max(12px,calc(50% - 410px - 296px));width:270px;border:1px solid var(--line);border-radius:10px;box-shadow:none}#reader-toc.open{box-shadow:none}#btn-toc{display:none}#reader-shade{display:none!important}}
+#reader-search{position:fixed;top:52px;right:10px;left:10px;max-width:520px;margin-left:auto;z-index:59;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 12px 36px rgba(0,0,0,.25);display:none;box-sizing:border-box}
+#reader-search.open{display:block}
+#reader-search input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:.5rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text)}
+#reader-search .s-count{color:var(--muted);font-size:.8rem;margin:.5rem 0 .2rem}
+#reader-search ol{list-style:none;margin:0;padding:0;max-height:min(60vh,520px);overflow-y:auto}
+#reader-search li a{display:block;padding:.45rem .5rem;border-radius:6px;text-decoration:none;color:var(--text);font-size:.88rem;line-height:1.5;border-bottom:1px solid var(--line)}
+#reader-search li a:hover,#reader-search li a:focus{background:var(--panel)}
+#reader-search li b{display:block;color:var(--accent);font-size:.8rem}
+#reader-search mark{background:color-mix(in srgb,var(--accent) 30%,transparent);color:inherit;border-radius:2px}
+.cite-how{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem;font-size:.92rem}
+.site-foot{margin-top:4rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;text-align:center}
+.site-foot a{margin:0 .4rem}
+@media print{
+ @page{margin:18mm 16mm}
+ :root,:root[data-theme="dark"]{--bg:#fff;--text:#000;--muted:#333;--line:#bbb;--accent:#000;--panel:#f3f3f3;--code:#f3f3f3}
+ body{max-width:none;padding:0;font-size:11pt;line-height:1.6;background:#fff;color:#000}
+ #read-progress,.reader-bar,#reader-toc,#reader-shade,#reader-search,.web-video,.dl,.paths,.anchor,.alias,.site-foot,video{display:none!important}
+ a{color:#000;text-decoration:underline}
+ .cover-hero{display:block;text-align:center}.cover-hero img{box-shadow:none;max-width:200px}
+ h1{page-break-before:always;break-before:page;border-bottom-color:#000}
+ h1,h2,h3{break-after:avoid;page-break-after:avoid}
+ figure,table,pre,blockquote{break-inside:avoid;page-break-inside:avoid}
+ .tbl{overflow:visible;border-color:#999} tbody tr:nth-child(even) td{background:none}
+ figure img{background:#fff}
+}
+</style>
+<script>try{var t=localStorage.getItem('book-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
-<div class="cover-hero"><img src="cover.png" alt="열린 유리문으로 들어온 작은 금색 빛들이 나무 접수대 위에 줄지어 놓이고, 펼친 서류철을 든 HR 담당자가 뒷모습으로 손을 뻗어 맞이한다. 위쪽에 「디지털 워커를 맞이하는」, 큰 제목 「HR」, 부제 두 줄과 저자 김상기" /><div class="hero-info"><p class="hero-title">디지털 워커를 맞이하는 HR</p><p class="hero-sub">자기 일을 AI와 나누고 회사의 전환을 받아 내는 법</p><p class="hero-meta">김상기 · v1.1.1 · 2026-12-09</p><p class="hero-note">계속 고쳐 가는 책입니다. 고친 내용은 <a href="#changelog">변경 이력</a>에 남깁니다.</p><div class="dl"><a href="epub/디지털-워커를-맞이하는-HR-v1.1.1.epub">EPUB 내려받기</a><a href="BOOK.md">책 소개</a><a href="presentation/">발표자료</a></div><div class="paths"><p class="paths-h">역할별로 읽기</p><div class="path-tabs"><details class="path"><summary>HR 팀장 코스 · 4장</summary><p class="hero-meta">자기 팀 과업 지도에서 받는 절차까지</p><ol><li><a href="#ch004.xhtml_장.-hr-업무-안에서도-ai가-닿는-정도는-과업마다-다르다">1장. HR 업무 안에서도 AI가 닿는 정도는 과업마다 다르다</a></li><li><a href="#ch005.xhtml_장.-직원-문의-창구는-답할-규정과-사람에게-넘길-문의부터-정한다">2장. 직원 문의 창구는 답할 규정과 사람에게 넘길 문의부터 정한다</a></li><li><a href="#ch010.xhtml_장.-평가-의견과-징계-문서의-판단-근거는-사람이-적는다">6장. 평가 의견과 징계 문서의 판단 근거는 사람이 적는다</a></li><li><a href="#ch017.xhtml_장.-팀장들이-들고-온-한-장은-분류해서-다음-분기-안에-회신한다">11장. 팀장들이 들고 온 한 장은 분류해서 다음 분기 안에 회신한다</a></li></ol></details><details class="path"><summary>채용 담당 코스 · 4장</summary><p class="hero-meta">AI가 걸러 낸 지원서를 다시 본 인사 담당자 본인의 증언은 없다</p><ol><li><a href="#ch006.xhtml_장.-인사-데이터는-넣지-않을-것과-법무에-물을-것부터-나눈다">3장. 인사 데이터는 넣지 않을 것과 법무에 물을 것부터 나눈다</a></li><li><a href="#ch008.xhtml_장.-ai가-걸러-낸-지원서-가운데-일부는-사람이-다시-본다">4장. AI가 걸러 낸 지원서 가운데 일부는 사람이 다시 본다</a></li><li><a href="#ch009.xhtml_장.-지원자도-ai를-쓰는-채용에서는-면접에서-확인할-것을-바꾼다">5장. 지원자도 AI를 쓰는 채용에서는 면접에서 확인할 것을 바꾼다</a></li><li><a href="#ch016.xhtml_장.-인사-관리-ai-도입이-노사협의회-안건인지-먼저-확인한다">10장. 인사 관리 AI 도입이 노사협의회 안건인지 먼저 확인한다</a></li></ol></details><details class="path"><summary>HRBP·직무 코스 · 4장</summary><p class="hero-meta">국내 직무 기술서 갱신 공개 사례는 찾지 못했다</p><ol><li><a href="#ch004.xhtml_장.-hr-업무-안에서도-ai가-닿는-정도는-과업마다-다르다">1장. HR 업무 안에서도 AI가 닿는 정도는 과업마다 다르다</a></li><li><a href="#ch012.xhtml_장.-직무-기술서는-과업-단위로-나눠-ai-검토-업무를-넣어-고친다">7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</a></li><li><a href="#ch015.xhtml_장.-대체-우려와-숨겨-쓰는-ai에-대해서는-hr이-먼저-말한다">9장. 대체 우려와 숨겨 쓰는 AI에 대해서는 HR이 먼저 말한다</a></li><li><a href="#ch017.xhtml_장.-팀장들이-들고-온-한-장은-분류해서-다음-분기-안에-회신한다">11장. 팀장들이 들고 온 한 장은 분류해서 다음 분기 안에 회신한다</a></li></ol></details><details class="path"><summary>교육 담당 코스 · 3장</summary><p class="hero-meta">사내 AI 교육을 무작위 배정해 몇 주 뒤 AI 없이 측정한 연구는 없다</p><ol><li><a href="#ch012.xhtml_장.-직무-기술서는-과업-단위로-나눠-ai-검토-업무를-넣어-고친다">7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</a></li><li><a href="#ch013.xhtml_장.-ai-교육의-효과는-이수율에-더해-ai를-뺀-수행으로-측정한다">8장. AI 교육의 효과는 이수율에 더해 AI를 뺀 수행으로 측정한다</a></li><li><a href="#ch015.xhtml_장.-대체-우려와-숨겨-쓰는-ai에-대해서는-hr이-먼저-말한다">9장. 대체 우려와 숨겨 쓰는 AI에 대해서는 HR이 먼저 말한다</a></li></ol></details><details class="path"><summary>노무·노사 코스 · 3장</summary><p class="hero-meta">국내 노사협의회의 인사 관리 AI 협의 공개 사례는 없다</p><ol><li><a href="#ch006.xhtml_장.-인사-데이터는-넣지-않을-것과-법무에-물을-것부터-나눈다">3장. 인사 데이터는 넣지 않을 것과 법무에 물을 것부터 나눈다</a></li><li><a href="#ch012.xhtml_장.-직무-기술서는-과업-단위로-나눠-ai-검토-업무를-넣어-고친다">7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</a></li><li><a href="#ch016.xhtml_장.-인사-관리-ai-도입이-노사협의회-안건인지-먼저-확인한다">10장. 인사 관리 AI 도입이 노사협의회 안건인지 먼저 확인한다</a></li></ol></details></div></div><details class="changelog" id="changelog"><summary>변경 이력</summary><ul><li><b>v1.0.0</b> (2026-11-28) 초판. 자율 모드 초안에 수락 검수·Codex 교차 검토를 반영하고 저자가 확정</li><li><b>v1.0.1</b> (2026-11-28) 정오판: 8장 Wiles 외 게재본·문항별 결과, 교육 시간 15~20분, 대장내시경 상충 연구 병기</li><li><b>v1.0.2</b> (2026-11-29) 정오판: 8장 Shen·Tamkin 참가자 설명(대부분 주니어, Python 1년 이상 사용자)</li><li><b>v1.1.0</b> (2026-12-09) 서문·1~11장·맺음말의 문장 호흡을 다듬음(저자가 외부 모델로 다듬은 문장을 받아 넣음). 뜻이 달라진 곳은 원문대로 되돌림. 내용·수치 변경 없음</li><li><b>v1.1.1</b> (2026-12-09) 부록 A·B와 저자 소개의 문장 호흡을 다듬음(저자가 외부 모델로 다듬은 문장을 받아 넣음). 표·수치·참고문헌은 그대로</li></ul></details></div></div>
+<div id="read-progress" aria-hidden="true"></div>
+<div class="reader-bar" role="toolbar" aria-label="읽기 도구"><button type="button" id="btn-toc" aria-expanded="false" aria-controls="reader-toc">목차</button><button type="button" id="btn-search" aria-expanded="false" aria-controls="reader-search">검색</button><button type="button" id="btn-theme">어둡게</button></div>
+<nav id="reader-toc" aria-label="목차"><p class="toc-h">목차</p><ol><li class=""><a href="#preface">서문. 팀장들이 보낸 한 장이 HR 책상에 도착한다</a></li><li class="part"><a href="#part-1">1부. HR 팀의 반복 업무와 정보 경계</a></li><li class=""><a href="#ch01">1장. HR 업무 안에서도 AI가 닿는 정도는 과업마다 다르다</a></li><li class=""><a href="#ch02">2장. 직원 문의 창구는 답할 규정과 사람에게 넘길 문의부터 정한다</a></li><li class=""><a href="#ch03">3장. 인사 데이터는 넣지 않을 것과 법무에 물을 것부터 나눈다</a></li><li class="part"><a href="#part-2">2부. 사람에 대한 판단이 걸린 업무</a></li><li class=""><a href="#ch04">4장. AI가 걸러 낸 지원서 가운데 일부는 사람이 다시 본다</a></li><li class=""><a href="#ch05">5장. 지원자도 AI를 쓰는 채용에서는 면접에서 확인할 것을 바꾼다</a></li><li class=""><a href="#ch06">6장. 평가 의견과 징계 문서의 판단 근거는 사람이 적는다</a></li><li class="part"><a href="#part-3">3부. 직무 기술서와 배울 기회</a></li><li class=""><a href="#ch07">7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</a></li><li class=""><a href="#ch08">8장. AI 교육의 효과는 이수율에 더해 AI를 뺀 수행으로 측정한다</a></li><li class="part"><a href="#part-4">4부. 직원 소통, 노사 협의, 돌아온 질문</a></li><li class=""><a href="#ch09">9장. 대체 우려와 숨겨 쓰는 AI에 대해서는 HR이 먼저 말한다</a></li><li class=""><a href="#ch10">10장. 인사 관리 AI 도입이 노사협의회 안건인지 먼저 확인한다</a></li><li class=""><a href="#ch11">11장. 팀장들이 들고 온 한 장은 분류해서 다음 분기 안에 회신한다</a></li><li class=""><a href="#epilogue">맺음말. 이 책이 찾은 목소리와 찾지 못한 목소리</a></li><li class=""><a href="#appendix-a">부록 A. 도구 11개와 한 달 작성 시간</a></li><li class=""><a href="#appendix-b">부록 B. HR로 오는 질문과 받는 장</a></li><li class=""><a href="#appendix-c">부록 C. 참고문헌</a></li></ol></nav><div id="reader-shade"></div>
+<div id="reader-search" role="search"><input id="reader-q" type="search" placeholder="본문에서 찾기 (예: 접수 양식)" aria-label="본문 검색" /><p class="s-count" id="reader-count" aria-live="polite">두 글자 이상 입력하면 소절 목록이 나옵니다.</p><ol id="reader-res"></ol></div>
+
+<div class="cover-hero"><img src="cover.png" alt="열린 유리문으로 들어온 작은 금색 빛들이 나무 접수대 위에 줄지어 놓이고, 펼친 서류철을 든 HR 담당자가 뒷모습으로 손을 뻗어 맞이한다. 위쪽에 「디지털 워커를 맞이하는」, 큰 제목 「HR」, 부제 두 줄과 저자 김상기" fetchpriority="high" width="1600" height="2400" /><div class="hero-info"><p class="hero-title">디지털 워커를 맞이하는 HR</p><p class="hero-sub">자기 일을 AI와 나누고 회사의 전환을 받아 내는 법</p><p class="hero-meta">김상기 · v1.1.1 · 2026-12-09</p><p class="hero-note">계속 고쳐 가는 책입니다. 고친 내용은 <a href="#changelog">변경 이력</a>에 남깁니다.</p><div class="dl"><a href="epub/디지털-워커를-맞이하는-HR-v1.1.1.epub">EPUB 내려받기</a><a href="about/">책 소개</a><a href="presentation/">발표자료</a></div><div class="paths"><p class="paths-h">역할별로 읽기</p><div class="path-tabs"><details class="path"><summary>HR 팀장 코스 · 4장</summary><p class="hero-meta">자기 팀 과업 지도에서 받는 절차까지</p><ol><li><a href="#ch01">1장. HR 업무 안에서도 AI가 닿는 정도는 과업마다 다르다</a></li><li><a href="#ch02">2장. 직원 문의 창구는 답할 규정과 사람에게 넘길 문의부터 정한다</a></li><li><a href="#ch06">6장. 평가 의견과 징계 문서의 판단 근거는 사람이 적는다</a></li><li><a href="#ch11">11장. 팀장들이 들고 온 한 장은 분류해서 다음 분기 안에 회신한다</a></li></ol></details><details class="path"><summary>채용 담당 코스 · 4장</summary><p class="hero-meta">AI가 걸러 낸 지원서를 다시 본 인사 담당자 본인의 증언은 없다</p><ol><li><a href="#ch03">3장. 인사 데이터는 넣지 않을 것과 법무에 물을 것부터 나눈다</a></li><li><a href="#ch04">4장. AI가 걸러 낸 지원서 가운데 일부는 사람이 다시 본다</a></li><li><a href="#ch05">5장. 지원자도 AI를 쓰는 채용에서는 면접에서 확인할 것을 바꾼다</a></li><li><a href="#ch10">10장. 인사 관리 AI 도입이 노사협의회 안건인지 먼저 확인한다</a></li></ol></details><details class="path"><summary>HRBP·직무 코스 · 4장</summary><p class="hero-meta">국내 직무 기술서 갱신 공개 사례는 찾지 못했다</p><ol><li><a href="#ch01">1장. HR 업무 안에서도 AI가 닿는 정도는 과업마다 다르다</a></li><li><a href="#ch07">7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</a></li><li><a href="#ch09">9장. 대체 우려와 숨겨 쓰는 AI에 대해서는 HR이 먼저 말한다</a></li><li><a href="#ch11">11장. 팀장들이 들고 온 한 장은 분류해서 다음 분기 안에 회신한다</a></li></ol></details><details class="path"><summary>교육 담당 코스 · 3장</summary><p class="hero-meta">사내 AI 교육을 무작위 배정해 몇 주 뒤 AI 없이 측정한 연구는 없다</p><ol><li><a href="#ch07">7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</a></li><li><a href="#ch08">8장. AI 교육의 효과는 이수율에 더해 AI를 뺀 수행으로 측정한다</a></li><li><a href="#ch09">9장. 대체 우려와 숨겨 쓰는 AI에 대해서는 HR이 먼저 말한다</a></li></ol></details><details class="path"><summary>노무·노사 코스 · 3장</summary><p class="hero-meta">국내 노사협의회의 인사 관리 AI 협의 공개 사례는 없다</p><ol><li><a href="#ch03">3장. 인사 데이터는 넣지 않을 것과 법무에 물을 것부터 나눈다</a></li><li><a href="#ch07">7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</a></li><li><a href="#ch10">10장. 인사 관리 AI 도입이 노사협의회 안건인지 먼저 확인한다</a></li></ol></details></div></div><details class="changelog" id="changelog"><summary>변경 이력</summary><ul><li><b>v1.0.0</b> (2026-11-28) 초판. 자율 모드 초안에 수락 검수·Codex 교차 검토를 반영하고 저자가 확정</li><li><b>v1.0.1</b> (2026-11-28) 정오판: 8장 Wiles 외 게재본·문항별 결과, 교육 시간 15~20분, 대장내시경 상충 연구 병기</li><li><b>v1.0.2</b> (2026-11-29) 정오판: 8장 Shen·Tamkin 참가자 설명(대부분 주니어, Python 1년 이상 사용자)</li><li><b>v1.1.0</b> (2026-12-09) 서문·1~11장·맺음말의 문장 호흡을 다듬음(저자가 외부 모델로 다듬은 문장을 받아 넣음). 뜻이 달라진 곳은 원문대로 되돌림. 내용·수치 변경 없음</li><li><b>v1.1.1</b> (2026-12-09) 부록 A·B와 저자 소개의 문장 호흡을 다듬음(저자가 외부 모델로 다듬은 문장을 받아 넣음). 표·수치·참고문헌은 그대로</li></ul></details></div></div>
 <figure class="web-video"><video controls playsinline preload="metadata" poster="media/opening.jpg"><source src="media/opening.mp4" type="video/mp4" /></video><figcaption>90초로 보는 이 책 · 소개 영상 · 내레이션 음성: Microsoft Edge 읽어 주기(ko-KR-Hyunsu)</figcaption></figure>
-<figure class="web-video"><video controls playsinline preload="metadata" poster="media/talk.jpg" aria-label="발표 영상"><source src="media/talk.mp4" type="video/mp4" /><track kind="subtitles" srclang="ko" label="한국어" src="media/talk.vtt" /></video><figcaption>발표 영상 (13분, 슬라이드 45장 요약) · 내레이션 음성: Microsoft Edge 읽어 주기(ko-KR-Hyunsu)</figcaption></figure>
+<figure class="web-video"><video controls playsinline preload="metadata" poster="media/talk.jpg" aria-label="발표 영상"><source src="media/talk.mp4" type="video/mp4" /><track kind="subtitles" srclang="ko" label="한국어" src="media/talk.vtt" default /></video><figcaption>발표 영상 (13분, 슬라이드 45장 요약) · 내레이션 음성: Microsoft Edge 읽어 주기(ko-KR-Hyunsu)</figcaption></figure>
 
 
 <p><span id="cover.xhtml"></span></p>
@@ -66,49 +123,49 @@ details.toc-part>summary{cursor:pointer} details.toc-part>ul{margin-top:.2rem}
 
 <p><span id="ch001.xhtml"></span></p>
 <section id="ch001.xhtml_디지털-워커를-맞이하는-hr" class="level1">
-<h1>디지털 워커를 맞이하는 HR</h1>
+<h1>디지털 워커를 맞이하는 HR<a class="anchor" href="#ch001.xhtml_디지털-워커를-맞이하는-hr" aria-label="이 제목 주소">#</a></h1>
 <p>자기 일을 AI와 나누고 회사의 전환을 받아 내는 법</p>
 <p><strong>저자:</strong> 김상기 · <strong>판본:</strong>
 v1.1.1(2026-12-09)</p>
-<section id="ch001.xhtml_차례" class="level2">
-<h2>차례</h2>
+<section id="toc" class="level2"><span id="ch001.xhtml_차례" class="alias"></span>
+<h2>차례<a class="anchor" href="#toc" aria-label="이 제목 주소">#</a></h2>
 <ul>
-<li><a href="#ch002.xhtml_서문.-팀장들이-보낸-한-장이-hr-책상에-도착한다">서문. 팀장들이 보낸 한 장이 HR 책상에 도착한다</a></li>
-<li><details class="toc-part"><summary><a href="#ch003.xhtml_부.-hr-팀의-반복-업무와-정보-경계">1부. HR 팀의 반복 업무와 정보 경계</a></summary><ul>
-<li><a href="#ch004.xhtml_장.-hr-업무-안에서도-ai가-닿는-정도는-과업마다-다르다">1장. HR 업무 안에서도 AI가 닿는 정도는 과업마다 다르다</a></li>
-<li><a href="#ch005.xhtml_장.-직원-문의-창구는-답할-규정과-사람에게-넘길-문의부터-정한다">2장. 직원 문의 창구는 답할 규정과 사람에게 넘길 문의부터 정한다</a></li>
-<li><a href="#ch006.xhtml_장.-인사-데이터는-넣지-않을-것과-법무에-물을-것부터-나눈다">3장. 인사 데이터는 넣지 않을 것과 법무에 물을 것부터 나눈다</a></li>
+<li><a href="#preface">서문. 팀장들이 보낸 한 장이 HR 책상에 도착한다</a></li>
+<li><details class="toc-part"><summary><a href="#part-1">1부. HR 팀의 반복 업무와 정보 경계</a></summary><ul>
+<li><a href="#ch01">1장. HR 업무 안에서도 AI가 닿는 정도는 과업마다 다르다</a></li>
+<li><a href="#ch02">2장. 직원 문의 창구는 답할 규정과 사람에게 넘길 문의부터 정한다</a></li>
+<li><a href="#ch03">3장. 인사 데이터는 넣지 않을 것과 법무에 물을 것부터 나눈다</a></li>
 </ul></details></li>
-<li><details class="toc-part"><summary><a href="#ch007.xhtml_부.-사람에-대한-판단이-걸린-업무">2부. 사람에 대한 판단이 걸린 업무</a></summary><ul>
-<li><a href="#ch008.xhtml_장.-ai가-걸러-낸-지원서-가운데-일부는-사람이-다시-본다">4장. AI가 걸러 낸 지원서 가운데 일부는 사람이 다시 본다</a></li>
-<li><a href="#ch009.xhtml_장.-지원자도-ai를-쓰는-채용에서는-면접에서-확인할-것을-바꾼다">5장. 지원자도 AI를 쓰는 채용에서는 면접에서 확인할 것을 바꾼다</a></li>
-<li><a href="#ch010.xhtml_장.-평가-의견과-징계-문서의-판단-근거는-사람이-적는다">6장. 평가 의견과 징계 문서의 판단 근거는 사람이 적는다</a></li>
+<li><details class="toc-part"><summary><a href="#part-2">2부. 사람에 대한 판단이 걸린 업무</a></summary><ul>
+<li><a href="#ch04">4장. AI가 걸러 낸 지원서 가운데 일부는 사람이 다시 본다</a></li>
+<li><a href="#ch05">5장. 지원자도 AI를 쓰는 채용에서는 면접에서 확인할 것을 바꾼다</a></li>
+<li><a href="#ch06">6장. 평가 의견과 징계 문서의 판단 근거는 사람이 적는다</a></li>
 </ul></details></li>
-<li><details class="toc-part"><summary><a href="#ch011.xhtml_부.-직무-기술서와-배울-기회">3부. 직무 기술서와 배울 기회</a></summary><ul>
-<li><a href="#ch012.xhtml_장.-직무-기술서는-과업-단위로-나눠-ai-검토-업무를-넣어-고친다">7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</a></li>
-<li><a href="#ch013.xhtml_장.-ai-교육의-효과는-이수율에-더해-ai를-뺀-수행으로-측정한다">8장. AI 교육의 효과는 이수율에 더해 AI를 뺀 수행으로 측정한다</a></li>
+<li><details class="toc-part"><summary><a href="#part-3">3부. 직무 기술서와 배울 기회</a></summary><ul>
+<li><a href="#ch07">7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</a></li>
+<li><a href="#ch08">8장. AI 교육의 효과는 이수율에 더해 AI를 뺀 수행으로 측정한다</a></li>
 </ul></details></li>
-<li><details class="toc-part"><summary><a href="#ch014.xhtml_부.-직원-소통-노사-협의-돌아온-질문">4부. 직원 소통, 노사 협의, 돌아온 질문</a></summary><ul>
-<li><a href="#ch015.xhtml_장.-대체-우려와-숨겨-쓰는-ai에-대해서는-hr이-먼저-말한다">9장. 대체 우려와 숨겨 쓰는 AI에 대해서는 HR이 먼저 말한다</a></li>
-<li><a href="#ch016.xhtml_장.-인사-관리-ai-도입이-노사협의회-안건인지-먼저-확인한다">10장. 인사 관리 AI 도입이 노사협의회 안건인지 먼저 확인한다</a></li>
-<li><a href="#ch017.xhtml_장.-팀장들이-들고-온-한-장은-분류해서-다음-분기-안에-회신한다">11장. 팀장들이 들고 온 한 장은 분류해서 다음 분기 안에 회신한다</a></li>
+<li><details class="toc-part"><summary><a href="#part-4">4부. 직원 소통, 노사 협의, 돌아온 질문</a></summary><ul>
+<li><a href="#ch09">9장. 대체 우려와 숨겨 쓰는 AI에 대해서는 HR이 먼저 말한다</a></li>
+<li><a href="#ch10">10장. 인사 관리 AI 도입이 노사협의회 안건인지 먼저 확인한다</a></li>
+<li><a href="#ch11">11장. 팀장들이 들고 온 한 장은 분류해서 다음 분기 안에 회신한다</a></li>
 </ul></details></li>
-<li><a href="#ch018.xhtml_맺음말.-이-책이-찾은-목소리와-찾지-못한-목소리">맺음말. 이 책이 찾은 목소리와 찾지 못한 목소리</a></li>
-<li><a href="#ch019.xhtml_부록">부록</a><ul>
-<li><a href="#ch019.xhtml_부록">부록 A. 도구 11개와 한 달 작성 시간</a></li>
-<li><a href="#ch019.xhtml_부록">부록 B. HR로 오는 질문과 받는 장</a></li>
-<li><a href="#ch019.xhtml_부록">부록 C. 참고문헌</a></li>
-<li><a href="#ch019.xhtml_저자-소개">저자 소개</a></li>
-<li><a href="#ch019.xhtml_판권">판권</a></li>
+<li><a href="#epilogue">맺음말. 이 책이 찾은 목소리와 찾지 못한 목소리</a></li>
+<li><a href="#appendix">부록</a><ul>
+<li><a href="#appendix-a">부록 A. 도구 11개와 한 달 작성 시간</a></li>
+<li><a href="#appendix-b">부록 B. HR로 오는 질문과 받는 장</a></li>
+<li><a href="#appendix-c">부록 C. 참고문헌</a></li>
+<li><a href="#author">저자 소개</a></li>
+<li><a href="#colophon">판권</a></li>
 </ul></li>
 </ul>
 <hr />
 </section>
 </section>
 <p><span id="ch002.xhtml"></span></p>
-<section id="ch002.xhtml_서문.-팀장들이-보낸-한-장이-hr-책상에-도착한다"
-class="level1">
-<h1>서문. 팀장들이 보낸 한 장이 HR 책상에 도착한다</h1>
+<section id="preface"
+class="level1"><span id="ch002.xhtml_서문.-팀장들이-보낸-한-장이-hr-책상에-도착한다" class="alias"></span>
+<h1>서문. 팀장들이 보낸 한 장이 HR 책상에 도착한다<a class="anchor" href="#preface" aria-label="이 제목 주소">#</a></h1>
 <p>고객 상담, 채용, 재무, 법무, 마케팅처럼 코드를 쓰지 않는 팀의
 리더들도 이제 AI와 일을 나눈다. 그런데 AI가 팀원의 평가나 채용, 직무와
 근로 조건에 닿기 시작하면 팀장이 혼자 정할 수 없는 문제가 생긴다. 팀장은
@@ -120,7 +177,7 @@ class="level1">
 공개한 회사 사례를 이 책은 찾지 못했다. 이 책은 바로 그 도착 지점에서
 시작한다.</p>
 <section id="ch002.xhtml_분기마다-hr로-오는-한-장" class="level2">
-<h2>분기마다 HR로 오는 한 장</h2>
+<h2>분기마다 HR로 오는 한 장<a class="anchor" href="#ch002.xhtml_분기마다-hr로-오는-한-장" aria-label="이 제목 주소">#</a></h2>
 <p>이 책에서 말하는 “한 장”은 이렇게 생긴 문서다. 현업 팀장이 분기마다
 자기 권한 밖의 결정을 A4 한 장에 모아 보낸다. 사안은 세 건까지 담고,
 사안마다 네 항목을 적는다. 팀이 이미 한 것, 정해 줄 것, 근거, 정하지
@@ -146,7 +203,7 @@ HR이 받아야 하는 질문이다. 직무 기술서, 교육, 직원 소통, �
 </section>
 <section id="ch002.xhtml_디지털-워커와-ai-도구를-가르는-말"
 class="level2">
-<h2>디지털 워커와 AI 도구를 가르는 말</h2>
+<h2>디지털 워커와 AI 도구를 가르는 말<a class="anchor" href="#ch002.xhtml_디지털-워커와-ai-도구를-가르는-말" aria-label="이 제목 주소">#</a></h2>
 <p>제목에 쓴 디지털 워커는 조직의 일원으로 들인 AI 에이전트를 가리킨다.
 업무를 맡아 처리하고, 조직이 등록·소유자·권한·폐기 절차로 관리하는
 에이전트다. 「디지털 워커의 시대」에서 쓴 것과 같은 뜻이다. 반면 사람이
@@ -171,7 +228,7 @@ class="level2">
 </section>
 <section id="ch002.xhtml_공개된-자료와-이-책의-제안으로-쓴-책"
 class="level2">
-<h2>공개된 자료와 이 책의 제안으로 쓴 책</h2>
+<h2>공개된 자료와 이 책의 제안으로 쓴 책<a class="anchor" href="#ch002.xhtml_공개된-자료와-이-책의-제안으로-쓴-책" aria-label="이 제목 주소">#</a></h2>
 <p>이 책에는 저자 조직의 경험이 없다. 공개된 연구와 조사, 회사가 스스로
 공개한 사례, 소송과 규제 문서, 기사와 직무 협회 자료에 실린 HR 실무자의
 말, 그리고 그 위에 얹은 이 책의 제안으로 구성했다. 리서치와 계획, 저술,
@@ -201,7 +258,7 @@ class="level2">
 번 더 모아 적는다.</p>
 </section>
 <section id="ch002.xhtml_근거와-제안을-가르는-표시" class="level2">
-<h2>근거와 제안을 가르는 표시</h2>
+<h2>근거와 제안을 가르는 표시<a class="anchor" href="#ch002.xhtml_근거와-제안을-가르는-표시" aria-label="이 제목 주소">#</a></h2>
 <p>이 책은 근거가 받치는 문장과 이 책의 판단을 문장 단위로 나눠 적는다.
 연구와 증언이 직접 말한 내용은 출처와 함께 쓴다. 근거를 HR의 일로 옮겨
 해석한 문장에는 「이 책의 추론」을, HR에게 무엇을 하라고 권하는 문장에는
@@ -220,7 +277,7 @@ class="level2">
 오른쪽 열부터 먼저 읽으면 좋다.</p>
 </section>
 <section id="ch002.xhtml_이-책에서-쓰는-말" class="level2">
-<h2>이 책에서 쓰는 말</h2>
+<h2>이 책에서 쓰는 말<a class="anchor" href="#ch002.xhtml_이-책에서-쓰는-말" aria-label="이 제목 주소">#</a></h2>
 <p>조직과 기능은 “HR”로 부른다. HR 팀, HR 팀장, HR 담당자가 모두 그렇고,
 사업 부서 곁에서 인사 업무를 맡는 담당자는 HRBP라고 쓴다. “인사”는 인사
 데이터, 인사 평가, 인사 관리, 인사 행정처럼 업무와 대상의 이름에만 쓴다.
@@ -238,7 +295,7 @@ class="level2">
 썼다.</p>
 </section>
 <section id="ch002.xhtml_역할별로-읽는-길" class="level2">
-<h2>역할별로 읽는 길</h2>
+<h2>역할별로 읽는 길<a class="anchor" href="#ch002.xhtml_역할별로-읽는-길" aria-label="이 제목 주소">#</a></h2>
 <p>책은 네 부로 이어진다. 1부는 HR 팀의 반복 업무와 정보 경계, 2부는
 채용·평가·징계·고충처럼 사람에 대한 판단이 걸린 업무, 3부는 직무
 기술서와 배울 기회, 4부는 직원 소통과 노사 협의, 그리고 돌아온 질문의
@@ -309,9 +366,9 @@ class="level2">
 </section>
 </section>
 <p><span id="ch003.xhtml"></span></p>
-<section id="ch003.xhtml_부.-hr-팀의-반복-업무와-정보-경계"
-class="level1">
-<h1>1부. HR 팀의 반복 업무와 정보 경계</h1>
+<section id="part-1"
+class="level1"><span id="ch003.xhtml_부.-hr-팀의-반복-업무와-정보-경계" class="alias"></span>
+<h1>1부. HR 팀의 반복 업무와 정보 경계<a class="anchor" href="#part-1" aria-label="이 제목 주소">#</a></h1>
 <p>인사 쪽(HR) 업무 안에서 AI가 가장 많이 닿는 곳은 반복 과업이다.
 증명서 발급과 근태 확인, 규정 문의 응대처럼 같은 질문에 같은 답이 나와야
 하는 일들이다. 국제노동기구의 노출 지수도 HR 안에 선을 그었다. 인사
@@ -331,10 +388,9 @@ class="level1">
 담당자의 말을 모으고, 그 사이를 이 책의 제안으로 이었다.</p>
 </section>
 <p><span id="ch004.xhtml"></span></p>
-<section
-id="ch004.xhtml_장.-hr-업무-안에서도-ai가-닿는-정도는-과업마다-다르다"
-class="level1">
-<h1>1장. HR 업무 안에서도 AI가 닿는 정도는 과업마다 다르다</h1>
+<section id="ch01"
+class="level1"><span id="ch004.xhtml_장.-hr-업무-안에서도-ai가-닿는-정도는-과업마다-다르다" class="alias"></span>
+<h1>1장. HR 업무 안에서도 AI가 닿는 정도는 과업마다 다르다<a class="anchor" href="#ch01" aria-label="이 제목 주소">#</a></h1>
 <p>국제노동기구(ILO)가 2025년 5월에 낸 작업논문 140호 부록에는 직업마다
 생성형 AI 노출 점수를 매긴 표가 실려 있다. 그 표에서 인사 사무원(ISCO
 4416)은 0.60, 급여 사무원(4313)은 0.61을 받아 가장 높은 구간인 Gradient
@@ -350,7 +406,7 @@ class="level1">
 않는가.</p>
 <section id="ch004.xhtml_인사-사무원과-hr-관리자가-받은-다른-노출-등급"
 class="level2">
-<h2>인사 사무원과 HR 관리자가 받은 다른 노출 등급</h2>
+<h2>인사 사무원과 HR 관리자가 받은 다른 노출 등급<a class="anchor" href="#ch004.xhtml_인사-사무원과-hr-관리자가-받은-다른-노출-등급" aria-label="이 제목 주소">#</a></h2>
 <p>먼저 노출 점수가 무엇을 측정한 값인지부터 짚어 두자. ILO 지수는
 직업을 통째로 평가하지 않는다. 직업을 이루는 과업 하나하나에 대해 생성형
 AI가 그 과업을 해낼 수 있는 정도를 설문, 전문가 의견 수렴, AI 모델의
@@ -400,7 +456,7 @@ HR 관리자의 하루는 사람과 이야기하고, 사정을 듣고, 정해진
 쓸모 있다. 이 장 끝의 도구가 그 질문을 한 장으로 옮긴 것이다.</p>
 <figure>
 <img src="media/media/file0.jpg"
-alt="아침 햇빛이 드는 작은 회의실 테이블에 네 사람이 둘러서서 손바닥만 한 카드들을 왼쪽과 오른쪽 두 무리로 나눠 놓는다. 카드에는 흐릿한 선만 보이고, 테이블 끝에 노트북과 커피잔이 있다." />
+alt="아침 햇빛이 드는 작은 회의실 테이블에 네 사람이 둘러서서 손바닥만 한 카드들을 왼쪽과 오른쪽 두 무리로 나눠 놓는다. 카드에는 흐릿한 선만 보이고, 테이블 끝에 노트북과 커피잔이 있다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. HR 팀이 자기 과업을 한 줄씩 카드로 적어 놓고, AI가
 많이 닿는 줄과 덜 닿는 줄을 테이블 위에서 나눠 본다. 상상으로 그린
 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -408,7 +464,7 @@ alt="아침 햇빛이 드는 작은 회의실 테이블에 네 사람이 둘러�
 </section>
 <section id="ch004.xhtml_덴마크-hr-전문가가-아낀-근무-시간-4.2와-2.6"
 class="level2">
-<h2>덴마크 HR 전문가가 아낀 근무 시간 4.2%와 2.6%</h2>
+<h2>덴마크 HR 전문가가 아낀 근무 시간 4.2%와 2.6%<a class="anchor" href="#ch004.xhtml_덴마크-hr-전문가가-아낀-근무-시간-4.2와-2.6" aria-label="이 제목 주소">#</a></h2>
 <p>노출이 가능성이라면, 실제로 써 본 사람들은 시간을 얼마나 아꼈을까? 이
 질문에 HR 직업을 따로 떼어 답한 연구가 덴마크에 있다.
 Humlum·Vestergaard는 AI 노출이 큰 11개 직업의 근로자 약 2만 5천 명과
@@ -521,7 +577,7 @@ Quality Review’는 HR 전문가들이 쓴 직무명이 아니라 연구자가 
 </section>
 <section id="ch004.xhtml_국내-hr-조직에-섞인-공식-도입과-각자-쓰기"
 class="level2">
-<h2>국내 HR 조직에 섞인 공식 도입과 각자 쓰기</h2>
+<h2>국내 HR 조직에 섞인 공식 도입과 각자 쓰기<a class="anchor" href="#ch004.xhtml_국내-hr-조직에-섞인-공식-도입과-각자-쓰기" aria-label="이 제목 주소">#</a></h2>
 <p>국내에는 고용노동부·한국고용정보원의 「2025년 기업 채용동향조사」가
 있다. 매출 500대 기업 인사담당자에게 묻고 396곳이 답했다(조사
 2025-08-01~09-01, 보도자료 2025-11-28). 이 조사를 HR 쪽에서 읽으면 HR
@@ -568,7 +624,7 @@ class="level2">
 </section>
 <section id="ch004.xhtml_직무-협회-조사에-hr-전문가들이-답한-도입-현황"
 class="level2">
-<h2>직무 협회 조사에 HR 전문가들이 답한 도입 현황</h2>
+<h2>직무 협회 조사에 HR 전문가들이 답한 도입 현황<a class="anchor" href="#ch004.xhtml_직무-협회-조사에-hr-전문가들이-답한-도입-현황" aria-label="이 제목 주소">#</a></h2>
 <p>해외에서 HR 전문가 본인에게 물은 조사로는 미국의 HR 직무 협회 SHRM이
 낸 「The State of AI in HR 2026」이 있다. 보고서는 2026년 3월에 나왔고,
 2025년 12월에 SHRM 패널에 속한 미국 HR 전문가 약 1,700~1,900명이 답했다.
@@ -608,10 +664,9 @@ HR이 답한 값이라, 국내 HR 조직의 도입 속도를 가늠하는 기준
 같은 문장으로 바뀌어 돌아온다. 그 문장이 다시 HR 팀장 책상에 “우리는 왜
 안 쓰나”라는 질문으로 올라오면 꽤 번거로운 일이 된다.</p>
 </section>
-<section
-id="ch004.xhtml_hr-업무를-줄였다는-발표와-남는-일을-말하는-사람들"
+<section id="ch004.xhtml_hr-업무를-줄였다는-발표와-남는-일을-말하는-사람들"
 class="level2">
-<h2>HR 업무를 줄였다는 발표와 남는 일을 말하는 사람들</h2>
+<h2>HR 업무를 줄였다는 발표와 남는 일을 말하는 사람들<a class="anchor" href="#ch004.xhtml_hr-업무를-줄였다는-발표와-남는-일을-말하는-사람들" aria-label="이 제목 주소">#</a></h2>
 <p>회사의 인력 발표는 앞에서 본 노출 등급이나 시간 절약 연구와 달리 줄인
 규모를 앞세운다. 가장 많이 인용된 것은 IBM CEO의 발언이다. 미국 HR 협회
 매체 SHRM이 Wall Street Journal 인터뷰를 옮겨 전한 보도(2025-05-12)에
@@ -673,7 +728,7 @@ HR 전문가를 포함한 어느 직업에서도 소득과 근로시간에 유�
 </section>
 <section id="ch004.xhtml_반복-과업과-판단-과업을-가르는-두-질문"
 class="level2">
-<h2>반복 과업과 판단 과업을 가르는 두 질문</h2>
+<h2>반복 과업과 판단 과업을 가르는 두 질문<a class="anchor" href="#ch004.xhtml_반복-과업과-판단-과업을-가르는-두-질문" aria-label="이 제목 주소">#</a></h2>
 <p>여기까지 보면 HR 팀의 과업을 둘로 가르고 싶어진다. 반복 과업과 판단
 과업이다. 그런데 막상 팀 업무 목록을 펴 놓고 가르려 하면 손이 멈춘다.
 평가 의견을 정리하는 일은 반복인가 판단인가? 근태 기록을 맞추는 일은
@@ -701,7 +756,7 @@ class="level2">
 사람이 적어야 하는 자리다.</p>
 <figure>
 <img src="media/media/file1.svg"
-alt="그림 1-1. HR 과업 지도: 두 질문으로 과업을 네 자리에 놓고 ILO 노출 점수를 겹쳤다" />
+alt="그림 1-1. HR 과업 지도: 두 질문으로 과업을 네 자리에 놓고 ILO 노출 점수를 겹쳤다" loading="lazy" decoding="async" width="1000" height="790" />
 <figcaption aria-hidden="true"><b>그림 1-1.</b> HR 과업 지도: 두 질문으로
 과업을 네 자리에 놓고 ILO 노출 점수를 겹쳤다</figcaption>
 </figure>
@@ -731,7 +786,7 @@ AI에 맡길 줄과 사람이 쓸 줄이 분명하게 갈린다.</p>
 </section>
 <section id="ch004.xhtml_과업-지도를-그린-뒤-hr-팀장이-먼저-고를-것"
 class="level2">
-<h2>과업 지도를 그린 뒤 HR 팀장이 먼저 고를 것</h2>
+<h2>과업 지도를 그린 뒤 HR 팀장이 먼저 고를 것<a class="anchor" href="#ch004.xhtml_과업-지도를-그린-뒤-hr-팀장이-먼저-고를-것" aria-label="이 제목 주소">#</a></h2>
 <p>과업을 네 자리에 놓고 나면 어디서부터 AI와 나눌지가 보인다. 왼쪽 위,
 같은 답이 나와야 하고 사람에게 닿지 않는 자리에서 시범 과업 하나를
 고른다(「이 책의 제안」). 틀려도 되돌리기 쉽고, 결과가 맞았는지
@@ -817,14 +872,14 @@ AI 도구를 회사가 살지, HR 인원을 어떻게 할지 같은 것들이다
 회사 전체의 전환에서 HR이 받아야 할 일을 다룬다.</p>
 <figure>
 <img src="media/media/file2.svg"
-alt="그림 1-2. 이 책의 네 부 지도: 과업 지도의 자리에서 각 장으로 이어지는 길" />
+alt="그림 1-2. 이 책의 네 부 지도: 과업 지도의 자리에서 각 장으로 이어지는 길" loading="lazy" decoding="async" width="1000" height="650" />
 <figcaption aria-hidden="true"><b>그림 1-2.</b> 이 책의 네 부 지도: 과업 지도의
 자리에서 각 장으로 이어지는 길</figcaption>
 </figure>
 </section>
 <section id="ch004.xhtml_다음-주에-쓸-도구-hr-과업-노출-지도"
 class="level2">
-<h2>다음 주에 쓸 도구: HR 과업 노출 지도</h2>
+<h2>다음 주에 쓸 도구: HR 과업 노출 지도<a class="anchor" href="#ch004.xhtml_다음-주에-쓸-도구-hr-과업-노출-지도" aria-label="이 제목 주소">#</a></h2>
 <p>이 장의 도구는 HR 팀의 과업을 한 장에 놓는 지도다. 팀원 각자가 자기
 과업을 적고, 팀장이 그것을 모아 줄마다 두 질문으로 자리를 정한다.</p>
 <p>쓰는 법은 이렇다. HR 팀 과업을 15줄 이내로 적는다. 줄마다 첫
@@ -968,10 +1023,9 @@ AI를 어떻게 쓰고 있는지(공식 도구 / 각자 쓰기 / 쓰지 않음)�
 </section>
 </section>
 <p><span id="ch005.xhtml"></span></p>
-<section
-id="ch005.xhtml_장.-직원-문의-창구는-답할-규정과-사람에게-넘길-문의부터-정한다"
-class="level1">
-<h1>2장. 직원 문의 창구는 답할 규정과 사람에게 넘길 문의부터 정한다</h1>
+<section id="ch02"
+class="level1"><span id="ch005.xhtml_장.-직원-문의-창구는-답할-규정과-사람에게-넘길-문의부터-정한다" class="alias"></span>
+<h1>2장. 직원 문의 창구는 답할 규정과 사람에게 넘길 문의부터 정한다<a class="anchor" href="#ch02" aria-label="이 제목 주소">#</a></h1>
 <p>2018년, IBM의 HR은 직원 2만여 명에게 앞으로 HR에 물을 것은 챗봇에
 물으라고 했다. 그 뒤에 벌어진 일을 IBM의 CHRO(최고인사책임자)는 미국
 경제지 인터뷰(Fortune, 2024-07-12)에서 이렇게 돌아봤다. “And what
@@ -987,7 +1041,7 @@ there, but behavior wasn’t there.” 기술도 도구도 갖췄지만 직원�
 기록할지가 차례로 드러난다.</p>
 <section id="ch005.xhtml_hr-대신-챗봇을-쓰라고-하자-아무도-쓰지-않았다"
 class="level2">
-<h2>HR 대신 챗봇을 쓰라고 하자 아무도 쓰지 않았다</h2>
+<h2>HR 대신 챗봇을 쓰라고 하자 아무도 쓰지 않았다<a class="anchor" href="#ch005.xhtml_hr-대신-챗봇을-쓰라고-하자-아무도-쓰지-않았다" aria-label="이 제목 주소">#</a></h2>
 <p>IBM CHRO의 회고를 조금 더 따라가 보자. 그는 처음 이 일을 기술의
 변화로 다뤘다고 말했다. “When we started on this journey, we started on
 it as a technical change: ‘Here’s this technical tool,’” 여기 기술적인
@@ -1009,7 +1063,7 @@ chatbot?’” 반대편의 관리자가 “나더러 챗봇에 타이핑을 하
 문의하는 사람이 무엇을 묻는지를 설계 앞에서 확인하지 않은 데 있다.</p>
 <figure>
 <img src="media/media/file3.jpg"
-alt="오전 사무실 개인 책상에서 한 관리자가 수화기를 내려놓은 유선 전화 옆에서 노트북 화면을 바라본다. 화면에는 말풍선 모양의 흐릿한 상자들과 작은 금색 빛이 떠 있다." />
+alt="오전 사무실 개인 책상에서 한 관리자가 수화기를 내려놓은 유선 전화 옆에서 노트북 화면을 바라본다. 화면에는 말풍선 모양의 흐릿한 상자들과 작은 금색 빛이 떠 있다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 어제까지 전화 한 통으로 HR 담당자에게 묻던 관리자가
 오늘은 문의 창구 화면에 질문을 입력하고 답을 기다린다. 상상으로 그린
 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -1032,14 +1086,14 @@ IBM이 나중에 한 일을 처음에 하는 셈이다.</p>
 관리자들에게 직접 물어 챗봇의 답을 더 짧고 알아보기 쉽게 고쳤다.</p>
 <figure>
 <img src="media/media/file4.svg"
-alt="그림 2-1. IBM 챗봇 사용 지시와 수정: 2018년 지시부터 회고까지, CHRO가 말한 회사 측 설명" />
+alt="그림 2-1. IBM 챗봇 사용 지시와 수정: 2018년 지시부터 회고까지, CHRO가 말한 회사 측 설명" loading="lazy" decoding="async" width="1000" height="400" />
 <figcaption aria-hidden="true"><b>그림 2-1.</b> IBM 챗봇 사용 지시와 수정:
 2018년 지시부터 회고까지, CHRO가 말한 회사 측 설명</figcaption>
 </figure>
 </section>
 <section id="ch005.xhtml_검증된-출처만-답하게-한-직원-셀프서비스"
 class="level2">
-<h2>검증된 출처만 답하게 한 직원 셀프서비스</h2>
+<h2>검증된 출처만 답하게 한 직원 셀프서비스<a class="anchor" href="#ch005.xhtml_검증된-출처만-답하게-한-직원-셀프서비스" aria-label="이 제목 주소">#</a></h2>
 <p>IBM 이후 큰 회사들이 직원 문의 창구를 다시 설계한 모습은 회사 자체
 발표로 일부 공개되어 있다. 가장 자세한 것은 Microsoft의 사내 사례다.
 Microsoft는 사내 기술 블로그(Inside Track, 2025-11-13)에서 HR·IT·시설
@@ -1089,7 +1143,7 @@ needed”다(IBM 사례 페이지, 발행일 표기 없음, 회사 자체 발표
 </section>
 <section id="ch005.xhtml_직원은-출처를-확인하고-동료에게-다시-묻는다"
 class="level2">
-<h2>직원은 출처를 확인하고 동료에게 다시 묻는다</h2>
+<h2>직원은 출처를 확인하고 동료에게 다시 묻는다<a class="anchor" href="#ch005.xhtml_직원은-출처를-확인하고-동료에게-다시-묻는다" aria-label="이 제목 주소">#</a></h2>
 <p>회사 발표는 창구를 만든 쪽의 이야기다. 창구를 쓰는 직원 쪽에서 본
 연구는 많지 않다. 해결률이나 사람 이관률을 무작위로 비교한 통제 실험은
 이 책이 찾지 못했고, 있는 것은 현장 관찰과 면담 연구다.</p>
@@ -1139,7 +1193,7 @@ infrastructure as AI infrastructure” 조직의 지식 기반, 다시 말해 �
 </section>
 <section id="ch005.xhtml_반복-문의에-시간을-쓰는-hr-담당자들"
 class="level2">
-<h2>반복 문의에 시간을 쓰는 HR 담당자들</h2>
+<h2>반복 문의에 시간을 쓰는 HR 담당자들<a class="anchor" href="#ch005.xhtml_반복-문의에-시간을-쓰는-hr-담당자들" aria-label="이 제목 주소">#</a></h2>
 <p>창구를 바꾸려는 동기는 HR 쪽에 분명하게 있다. 국내 한 온라인 상거래
 기업의 인사실장은 국내 일간지 인터뷰(2026-03-16)에서 이렇게 말했다.
 “‘재직 증명서를 어떻게 받아요?’ 같은 단순한 질문이 많죠. 반복적으로
@@ -1236,7 +1290,7 @@ stakeholders and still be able to deliver”할 수 있다고 말했다. 같은
 </section>
 <section id="ch005.xhtml_고충괴롭힘건강법적-분쟁은-사람에게-간다"
 class="level2">
-<h2>고충·괴롭힘·건강·법적 분쟁은 사람에게 간다</h2>
+<h2>고충·괴롭힘·건강·법적 분쟁은 사람에게 간다<a class="anchor" href="#ch005.xhtml_고충괴롭힘건강법적-분쟁은-사람에게-간다" aria-label="이 제목 주소">#</a></h2>
 <p>직원 문의 창구에서 어떤 문의를 사람에게 넘겨야 하는지 검증한 연구는
 찾지 못했고, 앞에서 본 두 회사도 기준을 공개하지 않았다.</p>
 <p>네 범주의 문의를 AI가 답하지 않고 사람에게 넘긴다(「이 책의 제안」).
@@ -1293,14 +1347,14 @@ class="level2">
 둔다.</p>
 <figure>
 <img src="media/media/file5.svg"
-alt="그림 2-2. 직원 문의의 흐름: 근거 문서 확인에서 AI의 답과 사람에게 넘길 문의가 갈린다" />
+alt="그림 2-2. 직원 문의의 흐름: 근거 문서 확인에서 AI의 답과 사람에게 넘길 문의가 갈린다" loading="lazy" decoding="async" width="1000" height="600" />
 <figcaption aria-hidden="true"><b>그림 2-2.</b> 직원 문의의 흐름: 근거 문서
 확인에서 AI의 답과 사람에게 넘길 문의가 갈린다</figcaption>
 </figure>
 </section>
 <section id="ch005.xhtml_사람에게-닿는-번호가-사라진-창구들"
 class="level2">
-<h2>사람에게 닿는 번호가 사라진 창구들</h2>
+<h2>사람에게 닿는 번호가 사라진 창구들<a class="anchor" href="#ch005.xhtml_사람에게-닿는-번호가-사라진-창구들" aria-label="이 제목 주소">#</a></h2>
 <p>넘김 경로가 끊긴 창구가 어떤 모습인지 보여 주는 기록이 있다. 생성형
 AI 이전의 일이지만 지금 읽어도 낯설지 않다. 2020년 6월 미국 경제 통신사
 기사(데이터센터 전문 매체 재게재)는 아마존 물류센터의 자동화된 HR 창구를
@@ -1344,7 +1398,7 @@ HR을 믿지 않게 된다.</p>
 </section>
 <section id="ch005.xhtml_낡은-규정-문서로-ai는-무엇을-답하는가"
 class="level2">
-<h2>낡은 규정 문서로 AI는 무엇을 답하는가</h2>
+<h2>낡은 규정 문서로 AI는 무엇을 답하는가<a class="anchor" href="#ch005.xhtml_낡은-규정-문서로-ai는-무엇을-답하는가" aria-label="이 제목 주소">#</a></h2>
 <p>이제 넘기지 않는 쪽, AI가 답할 문의를 보자. Microsoft는 “검증된
 출처만” 답하게 했고, 다국적 기술 기업 연구는 조직의 지식 기반을 AI의
 기반 시설로 다루라고 했다. 둘 다 같은 질문으로 이어진다. 회사의 인사
@@ -1433,7 +1487,7 @@ class="level2">
 </section>
 <section id="ch005.xhtml_다음-주에-쓸-도구-hr-문의-답변-근거표"
 class="level2">
-<h2>다음 주에 쓸 도구: HR 문의 답변 근거표</h2>
+<h2>다음 주에 쓸 도구: HR 문의 답변 근거표<a class="anchor" href="#ch005.xhtml_다음-주에-쓸-도구-hr-문의-답변-근거표" aria-label="이 제목 주소">#</a></h2>
 <p>이 장의 도구는 자주 들어오는 문의마다 근거 문서와 처리 방식을 적는
 표다. AI 창구를 만들기 전에 써도 되고, 이미 창구가 돌아가고 있다면 그
 창구가 무엇에 기대어 답하는지 점검하는 데 써도 된다.</p>
@@ -1544,13 +1598,12 @@ AI에 넣지 않고, 무엇을 법무에 물어야 하는가.</p>
 </section>
 </section>
 <p><span id="ch006.xhtml"></span></p>
-<section
-id="ch006.xhtml_장.-인사-데이터는-넣지-않을-것과-법무에-물을-것부터-나눈다"
-class="level1">
-<h1>3장. 인사 데이터는 넣지 않을 것과 법무에 물을 것부터 나눈다</h1>
+<section id="ch03"
+class="level1"><span id="ch006.xhtml_장.-인사-데이터는-넣지-않을-것과-법무에-물을-것부터-나눈다" class="alias"></span>
+<h1>3장. 인사 데이터는 넣지 않을 것과 법무에 물을 것부터 나눈다<a class="anchor" href="#ch03" aria-label="이 제목 주소">#</a></h1>
 <section id="ch006.xhtml_퇴직-면담-기록을-요약하려던-오후"
 class="level2">
-<h2>퇴직 면담 기록을 요약하려던 오후</h2>
+<h2>퇴직 면담 기록을 요약하려던 오후<a class="anchor" href="#ch006.xhtml_퇴직-면담-기록을-요약하려던-오후" aria-label="이 제목 주소">#</a></h2>
 <p>아래는 가상 장면이다. 목요일 오후, 한 회사의 HR 담당자가 분기 퇴직
 동향 보고를 준비하고 있다고 해 보자. 이번 분기 퇴직자는 열두 명이고,
 퇴직 면담 기록도 열두 건이다. 면담 기록은 담당자마다 형식이 달라 한 건이
@@ -1567,7 +1620,7 @@ class="level2">
 면담 기록이 업무상 기밀인지는 적혀 있지 않다.</p>
 <figure>
 <img src="media/media/file6.jpg"
-alt="흐린 오후 창가 책상에서 한 사람이 펼친 서류철 여러 권 옆에서 키보드 위로 손을 띄운 채 멈춰 있다. 노트북 화면에는 빈 입력 칸 모양의 흐릿한 상자가 보인다." />
+alt="흐린 오후 창가 책상에서 한 사람이 펼친 서류철 여러 권 옆에서 키보드 위로 손을 띄운 채 멈춰 있다. 노트북 화면에는 빈 입력 칸 모양의 흐릿한 상자가 보인다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 분기 퇴직 동향 보고를 준비하던 HR 담당자가 퇴직 면담
 기록을 개인 계정 AI 대화창에 붙여 넣으려다 손을 멈춘다. 상상으로 그린
 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -1590,7 +1643,7 @@ HR이 스스로 정할 것과 법령 적용을 법무·노무에 물어야 할 �
 </section>
 <section id="ch006.xhtml_기본-비밀번호로-열린-채용-챗봇-관리-화면"
 class="level2">
-<h2>기본 비밀번호로 열린 채용 챗봇 관리 화면</h2>
+<h2>기본 비밀번호로 열린 채용 챗봇 관리 화면<a class="anchor" href="#ch006.xhtml_기본-비밀번호로-열린-채용-챗봇-관리-화면" aria-label="이 제목 주소">#</a></h2>
 <p>먼저 HR 혼자서는 막을 수 없는 쪽부터 보자. 2025년 6월 30일, 독립 보안
 연구자 두 사람이 McDonald’s의 채용 챗봇 서비스 McHire(채용 대화형 AI
 업체 Paradox가 운영)에서 문제를 찾아 회사에 알렸고, 이후 그 과정을 공개
@@ -1638,7 +1691,7 @@ HR은 그 결정에 쓸 자료를 빨리 내놓는 쪽이다. 어느 공고의 �
 </section>
 <section id="ch006.xhtml_지원서를-개인-계정-ai에-붙여-넣는-일"
 class="level2">
-<h2>지원서를 개인 계정 AI에 붙여 넣는 일</h2>
+<h2>지원서를 개인 계정 AI에 붙여 넣는 일<a class="anchor" href="#ch006.xhtml_지원서를-개인-계정-ai에-붙여-넣는-일" aria-label="이 제목 주소">#</a></h2>
 <p>McHire는 회사가 고른 도구의 문제였다. 더 흔한 것은 직원이 고른 도구의
 문제다. 1장에서 HR 담당 임원이 답해야 할 질문 가운데 하나가 “공식
 도입인가, 각자 쓰는가”였고, 이 책은 그 질문을 HR 팀 과업 목록으로
@@ -1712,7 +1765,7 @@ HR 팀의 목록은 먼저 “공개판에는 모두 넣지 않는다”로 시�
 </section>
 <section id="ch006.xhtml_분석용-요약표를-만들-때-개인을-빼는-순서"
 class="level2">
-<h2>분석용 요약표를 만들 때 개인을 빼는 순서</h2>
+<h2>분석용 요약표를 만들 때 개인을 빼는 순서<a class="anchor" href="#ch006.xhtml_분석용-요약표를-만들-때-개인을-빼는-순서" aria-label="이 제목 주소">#</a></h2>
 <p>가상 장면의 담당자에게 돌아가 보면, 담당자가 하려던 일은 인사 데이터
 분석이다. 열두 건의 면담 기록에서 공통점을 뽑는 일이고, 비슷한 일은 매
 분기 생긴다. 직급별 이직률, 부서별 초과 근무, 평가 등급 분포 같은 숫자를
@@ -1758,14 +1811,14 @@ class="level2">
 같은 순서를 거쳐 AI에 넣으면 된다.</p>
 <figure>
 <img src="media/media/file7.svg"
-alt="그림 3-1. 인사 데이터 세 겹: 넣어도 될 것, 요약만 넣을 것, 넣지 않을 것" />
+alt="그림 3-1. 인사 데이터 세 겹: 넣어도 될 것, 요약만 넣을 것, 넣지 않을 것" loading="lazy" decoding="async" width="1000" height="640" />
 <figcaption aria-hidden="true"><b>그림 3-1.</b> 인사 데이터 세 겹: 넣어도 될
 것, 요약만 넣을 것, 넣지 않을 것</figcaption>
 </figure>
 </section>
 <section id="ch006.xhtml_자동화된-결정에-관한-개인정보-보호법-제37조의2"
 class="level2">
-<h2>자동화된 결정에 관한 개인정보 보호법 제37조의2</h2>
+<h2>자동화된 결정에 관한 개인정보 보호법 제37조의2<a class="anchor" href="#ch006.xhtml_자동화된-결정에-관한-개인정보-보호법-제37조의2" aria-label="이 제목 주소">#</a></h2>
 <p>이제 법무에 물을 쪽으로 넘어가자. 국내 HR 업무와 가장 직접 닿는
 조문은 개인정보 보호법 제37조의2다. 조문 제목은 “자동화된 결정에 대한
 정보주체의 권리 등”이고, 2024년 3월 15일부터 시행됐다. 대상은 “완전히
@@ -1816,7 +1869,7 @@ class="level2">
 </section>
 <section id="ch006.xhtml_ai-기본법이-적은-채용과-적지-않은-인사평가"
 class="level2">
-<h2>AI 기본법이 적은 채용과 적지 않은 인사평가</h2>
+<h2>AI 기본법이 적은 채용과 적지 않은 인사평가<a class="anchor" href="#ch006.xhtml_ai-기본법이-적은-채용과-적지-않은-인사평가" aria-label="이 제목 주소">#</a></h2>
 <p>두 번째 조문은 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」,
 흔히 AI 기본법이라 부르는 법이다. 2026년 1월 22일부터 시행됐다. 이 법은
 일부 영역에서 쓰이는 AI를 “고영향 인공지능”으로 따로 다루는데, 그 영역을
@@ -1871,10 +1924,9 @@ class="level2">
 중이거나 계획 단계다. HR이 이 상태에서 할 일은 법을 해석하는 것보다,
 날짜와 질문을 붙들어 두는 것이다.</p>
 </section>
-<section
-id="ch006.xhtml_해외-사업장-규정-네-곳과-법무에-보낼-질문의-형식"
+<section id="ch006.xhtml_해외-사업장-규정-네-곳과-법무에-보낼-질문의-형식"
 class="level2">
-<h2>해외 사업장 규정 네 곳과 법무에 보낼 질문의 형식</h2>
+<h2>해외 사업장 규정 네 곳과 법무에 보낼 질문의 형식<a class="anchor" href="#ch006.xhtml_해외-사업장-규정-네-곳과-법무에-보낼-질문의-형식" aria-label="이 제목 주소">#</a></h2>
 <p>국내 법령이 아직 움직이는 중이라면, 해외에는 이미 시행 중인 규정이 몇
 있다. 해외 사업장이나 해외 지원자가 있는 회사라면 HR이 이름과 날짜를
 알고 있어야 할 네 곳을 보자. 국내와 비교하며 읽으면 차이가 잘
@@ -2024,7 +2076,7 @@ four years.”, 자동화된 결정 데이터를 포함한 고용 기록을 최�
 괜찮은가”처럼 넓은 질문은 넓은 답만 돌아온다.</p>
 <figure>
 <img src="media/media/file8.svg"
-alt="그림 3-2. 국내·해외 규정 연표: 2024-03 제37조의2 시행부터 2027-12 EU 고위험 의무 적용까지" />
+alt="그림 3-2. 국내·해외 규정 연표: 2024-03 제37조의2 시행부터 2027-12 EU 고위험 의무 적용까지" loading="lazy" decoding="async" width="1000" height="600" />
 <figcaption aria-hidden="true"><b>그림 3-2.</b> 국내·해외 규정 연표: 2024-03
 제37조의2 시행부터 2027-12 EU 고위험 의무 적용까지</figcaption>
 </figure>
@@ -2073,7 +2125,7 @@ alt="그림 3-2. 국내·해외 규정 연표: 2024-03 제37조의2 시행부터
 </section>
 <section id="ch006.xhtml_퇴사자-오프보딩-목록에-없는-에이전트-인계"
 class="level2">
-<h2>퇴사자 오프보딩 목록에 없는 에이전트 인계</h2>
+<h2>퇴사자 오프보딩 목록에 없는 에이전트 인계<a class="anchor" href="#ch006.xhtml_퇴사자-오프보딩-목록에-없는-에이전트-인계" aria-label="이 제목 주소">#</a></h2>
 <p>마지막으로 디지털 워커가 인사 데이터와 닿는 자리를 보자. 이 책이
 서문에서 정의한 대로, 디지털 워커는 조직의 일원으로 들여 일을 맡기고
 등록·소유자·권한·폐기 절차로 관리하는 AI 에이전트다. 디지털 워커를
@@ -2124,7 +2176,7 @@ class="level2">
 </section>
 <section id="ch006.xhtml_다음-주에-쓸-도구-hr-규제-추적표"
 class="level2">
-<h2>다음 주에 쓸 도구: HR 규제 추적표</h2>
+<h2>다음 주에 쓸 도구: HR 규제 추적표<a class="anchor" href="#ch006.xhtml_다음-주에-쓸-도구-hr-규제-추적표" aria-label="이 제목 주소">#</a></h2>
 <p>이 장의 도구는 HR이 법무와 나눠 지켜볼 규정의 날짜와 질문을 붙드는
 표다. 이 표는 법을 해석하지 않는다. 무엇이 언제 바뀌는지, HR이 법무에
 무엇을 물었는지, 언제 다시 볼지를 적는다.</p>
@@ -2211,9 +2263,9 @@ HR 업무 가운데 닿는 것, 2026년 11월 기준 상태(시행 / 계류 / �
 </section>
 </section>
 <p><span id="ch007.xhtml"></span></p>
-<section id="ch007.xhtml_부.-사람에-대한-판단이-걸린-업무"
-class="level1">
-<h1>2부. 사람에 대한 판단이 걸린 업무</h1>
+<section id="part-2"
+class="level1"><span id="ch007.xhtml_부.-사람에-대한-판단이-걸린-업무" class="alias"></span>
+<h1>2부. 사람에 대한 판단이 걸린 업무<a class="anchor" href="#part-2" aria-label="이 제목 주소">#</a></h1>
 <p>채용·평가·징계·고충은 모두 한 사람의 고용과 처우에 닿는 일이다. 1부의
 문의 창구나 인사 데이터와 달리, 여기서 AI가 내놓은 결과는 누군가의
 합격이나 평가 등급, 징계 수위로 이어질 수 있다. 인사 쪽(HR)이 2부의 세
@@ -2231,10 +2283,9 @@ class="level1">
 책의 제안으로 쓴다.</p>
 </section>
 <p><span id="ch008.xhtml"></span></p>
-<section
-id="ch008.xhtml_장.-ai가-걸러-낸-지원서-가운데-일부는-사람이-다시-본다"
-class="level1">
-<h1>4장. AI가 걸러 낸 지원서 가운데 일부는 사람이 다시 본다</h1>
+<section id="ch04"
+class="level1"><span id="ch008.xhtml_장.-ai가-걸러-낸-지원서-가운데-일부는-사람이-다시-본다" class="alias"></span>
+<h1>4장. AI가 걸러 낸 지원서 가운데 일부는 사람이 다시 본다<a class="anchor" href="#ch04" aria-label="이 제목 주소">#</a></h1>
 <p>“올해 상반기 신입사원 공채에서 1~2주 동안 이력서 200개를 직접 다
 봤는데 다 비슷했어요. 특히 자기소개서는 차이점을 찾기 어렵습니다.”</p>
 <p>국내 수입차 판매법인의 인사 담당자가 2026년 7월에 한 말이다(국내
@@ -2251,7 +2302,7 @@ AI에 넘기고 싶어지는 것이 자연스럽다.</p>
 하는가.</p>
 <section id="ch008.xhtml_이력서-200개가-다-비슷했다는-인사-담당자"
 class="level2">
-<h2>이력서 200개가 다 비슷했다는 인사 담당자</h2>
+<h2>이력서 200개가 다 비슷했다는 인사 담당자<a class="anchor" href="#ch008.xhtml_이력서-200개가-다-비슷했다는-인사-담당자" aria-label="이 제목 주소">#</a></h2>
 <p>같은 기사에는 국내 방산 대기업 인사 담당자의 이야기도 실렸다. 대규모
 채용을 진행해 매달 수백 건이 넘는 지원서를 본다는 회사다. 담당자는
 “접수된 지원서를 어떤 형태로 평가해서 실무 면접 대상자를 가려낼지, 이
@@ -2302,7 +2353,7 @@ it”(기술이 관계에 기대는 임원 채용을 대신하지는 못해도 �
 대상이 바로 이 아래쪽 묶음이다.</p>
 <figure>
 <img src="media/media/file9.jpg"
-alt="밤 늦은 사무실 긴 테이블에서 두 사람이 출력한 지원서 더미를 나눠 읽는다. 옆 모니터에는 길이가 다른 막대들이 줄지어 있고, 아래쪽 막대 묶음에 옅은 금색 테두리가 둘러져 있다." />
+alt="밤 늦은 사무실 긴 테이블에서 두 사람이 출력한 지원서 더미를 나눠 읽는다. 옆 모니터에는 길이가 다른 막대들이 줄지어 있고, 아래쪽 막대 묶음에 옅은 금색 테두리가 둘러져 있다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. AI가 낮게 분류해 아무도 열어 보지 않던 아래쪽 묶음의
 지원서를 인사 담당자 두 사람이 나눠 다시 읽는다. 상상으로 그린 장면으로,
 특정 인물이나 조직이 아니다.</figcaption>
@@ -2315,10 +2366,9 @@ AI가 걸러 낸 지원서를 인사 담당자가 직접 다시 열어 본 경�
 이 장 뒤쪽에 나오는 재검토 비율과 기록 양식은 현장에서 검증된 숫자가
 아니다. 이어지는 연구와 사례에서 끌어낸 「이 책의 제안」이다.</p>
 </section>
-<section
-id="ch008.xhtml_채용-담당자-181명이-정확도가-다른-ai-추천을-받은-실험"
+<section id="ch008.xhtml_채용-담당자-181명이-정확도가-다른-ai-추천을-받은-실험"
 class="level2">
-<h2>채용 담당자 181명이 정확도가 다른 AI 추천을 받은 실험</h2>
+<h2>채용 담당자 181명이 정확도가 다른 AI 추천을 받은 실험<a class="anchor" href="#ch008.xhtml_채용-담당자-181명이-정확도가-다른-ai-추천을-받은-실험" aria-label="이 제목 주소">#</a></h2>
 <p>사람이 AI 추천을 받았을 때 지원서를 얼마나 꼼꼼히 들여다보는지에 관해
 가장 자주 인용되는 자료는 하버드 경영대학원 연구소의
 작업논문(Dell’Acqua, 2022, 미게재)이다. 여기서는 재검토를 왜 개인의
@@ -2352,7 +2402,7 @@ HR recruiters”라는 문장이 섞여 있지만 표와 설계는 181명 기준
 </section>
 <section id="ch008.xhtml_이름만-바꾼-이력서가-다른-순위를-받을-때"
 class="level2">
-<h2>이름만 바꾼 이력서가 다른 순위를 받을 때</h2>
+<h2>이름만 바꾼 이력서가 다른 순위를 받을 때<a class="anchor" href="#ch008.xhtml_이름만-바꾼-이력서가-다른-순위를-받을-때" aria-label="이 제목 주소">#</a></h2>
 <p>AI가 걸러 낸 결과가 어느 쪽으로 기울어 있는지 확인할 때 연구자들이
 쓰는 방법은 의외로 단순하다. 똑같은 이력서에 이름만 바꿔 넣고 결과가
 달라지는지 보는 것이다.</p>
@@ -2390,7 +2440,7 @@ than low-tech alternatives currently remains unanswered”(알고리즘 채용�
 어떤 종류가 그럴 수 있는지는 아직 답이 나오지 않았다).</p>
 <figure>
 <img src="media/media/file10.svg"
-alt="그림 4-1. 연구마다 편향이 나타난 자리: 인종, 성별과 제시 순서, 고정관념" />
+alt="그림 4-1. 연구마다 편향이 나타난 자리: 인종, 성별과 제시 순서, 고정관념" loading="lazy" decoding="async" width="1000" height="500" />
 <figcaption aria-hidden="true"><b>그림 4-1.</b> 연구마다 편향이 나타난 자리:
 인종, 성별과 제시 순서, 고정관념</figcaption>
 </figure>
@@ -2416,10 +2466,9 @@ iTutorGroup 사례가 보여 주듯 나이는 이름보다 더 직접적인 신�
 쌍이라도 그렇게 갈렸다면 벤더에게 그 쌍을 그대로 보여 주고 이유를
 묻는다. 이 시험은 이 장 끝의 도구에서 일회성 작업으로 다시 다룬다.</p>
 </section>
-<section
-id="ch008.xhtml_여성이라는-단어에-감점한-도구와-나이로-떨어뜨린-규칙"
+<section id="ch008.xhtml_여성이라는-단어에-감점한-도구와-나이로-떨어뜨린-규칙"
 class="level2">
-<h2>여성이라는 단어에 감점한 도구와 나이로 떨어뜨린 규칙</h2>
+<h2>여성이라는 단어에 감점한 도구와 나이로 떨어뜨린 규칙<a class="anchor" href="#ch008.xhtml_여성이라는-단어에-감점한-도구와-나이로-떨어뜨린-규칙" aria-label="이 제목 주소">#</a></h2>
 <p>이름 바꾸기 시험이 연구실의 이야기라면, 실제 기업 현장에서 벌어진
 일도 있다. 시간이 꽤 지난 사례지만 HR이 어떤 기록을 남겨야 하는지 따져
 볼 때 여전히 유효하다.</p>
@@ -2466,10 +2515,9 @@ applicants”(자격을 갖춘 지원자 200명 이상)가 나이 때문에 떨�
 어렵다. 그래서 자동 탈락 조건은 켠 사람과 날짜, 그 조건을 둔 근거를 함께
 적고 설정 화면을 남겨 두는 편이 맞다(「이 책의 제안」).</p>
 </section>
-<section
-id="ch008.xhtml_편향-감사-보고서를-게시한-고용주-391곳-가운데-18곳"
+<section id="ch008.xhtml_편향-감사-보고서를-게시한-고용주-391곳-가운데-18곳"
 class="level2">
-<h2>편향 감사 보고서를 게시한 고용주 391곳 가운데 18곳</h2>
+<h2>편향 감사 보고서를 게시한 고용주 391곳 가운데 18곳<a class="anchor" href="#ch008.xhtml_편향-감사-보고서를-게시한-고용주-391곳-가운데-18곳" aria-label="이 제목 주소">#</a></h2>
 <p>규정이 편향 감사를 의무로 못 박으면 사정이 나아질까. 그 현주소를 보여
 주는 곳이 뉴욕시의 Local Law 144다. 2023-07-05부터 집행된 이 조례는 고용
 결정에 쓰는 자동화 도구(AEDT)에 대해 사용 전 1년 이내의 편향 감사, 감사
@@ -2531,7 +2579,7 @@ non-compliance”(잠재적 위반이 최소 17건)나 나왔다. 보고서 안�
 </section>
 <section id="ch008.xhtml_차별-소송이-이어지는-동안-남겨-둘-기록"
 class="level2">
-<h2>차별 소송이 이어지는 동안 남겨 둘 기록</h2>
+<h2>차별 소송이 이어지는 동안 남겨 둘 기록<a class="anchor" href="#ch008.xhtml_차별-소송이-이어지는-동안-남겨-둘-기록" aria-label="이 제목 주소">#</a></h2>
 <p>캘리포니아북부 연방지방법원의 Mobley v. Workday는 채용 도구를 판
 회사가 직접 피고가 된 소송이다. 핵심 쟁점은 이질적 효과(차별 의도가
 없어도 결과가 특정 집단에 불리했는지를 따지는 개념)다. 법원은 2025-05-16
@@ -2641,7 +2689,7 @@ class 인증 신청</td>
 </section>
 <section id="ch008.xhtml_탈락한-지원서는-누가-다시-보는가"
 class="level2">
-<h2>탈락한 지원서는 누가 다시 보는가</h2>
+<h2>탈락한 지원서는 누가 다시 보는가<a class="anchor" href="#ch008.xhtml_탈락한-지원서는-누가-다시-보는가" aria-label="이 제목 주소">#</a></h2>
 <p>AI가 낮게 분류한 지원서 가운데 일부를 무작위로 골라 사람이 다시 보는
 방법이 있다. 고민되는 지점은 얼마나 다시 볼지다. 지원서 규모와 인력에
 따라 달라질 수밖에 없는 그 양을 이 책은 하나의 기준으로 정해 본다.</p>
@@ -2687,7 +2735,7 @@ class="level2">
 생겼다고 보면 된다.</p>
 <figure>
 <img src="media/media/file11.svg"
-alt="그림 4-2. 탈락 지원서 재검토 흐름: 낮은 분류에서 공고당 무작위 20건을 사람이 다시 본다" />
+alt="그림 4-2. 탈락 지원서 재검토 흐름: 낮은 분류에서 공고당 무작위 20건을 사람이 다시 본다" loading="lazy" decoding="async" width="1000" height="650" />
 <figcaption aria-hidden="true"><b>그림 4-2.</b> 탈락 지원서 재검토 흐름: 낮은
 분류에서 공고당 무작위 20건을 사람이 다시 본다</figcaption>
 </figure>
@@ -2744,7 +2792,7 @@ alt="그림 4-2. 탈락 지원서 재검토 흐름: 낮은 분류에서 공고�
 </section>
 <section id="ch008.xhtml_다음-주에-쓸-도구-탈락-지원서-재검토-기록"
 class="level2">
-<h2>다음 주에 쓸 도구: 탈락 지원서 재검토 기록</h2>
+<h2>다음 주에 쓸 도구: 탈락 지원서 재검토 기록<a class="anchor" href="#ch008.xhtml_다음-주에-쓸-도구-탈락-지원서-재검토-기록" aria-label="이 제목 주소">#</a></h2>
 <p><strong>쓰는 법.</strong> 공고마다 AI가 낮게 분류한 지원서에서
 무작위로 20건을 뽑는다. 건마다 세 가지를 한 줄에 적는다. AI의 분류,
 사람의 판단, 둘이 어긋났다면 그 사유 한 줄이다. 공고를 열기 전에 양식 맨
@@ -2830,10 +2878,9 @@ class="level2">
 </section>
 </section>
 <p><span id="ch009.xhtml"></span></p>
-<section
-id="ch009.xhtml_장.-지원자도-ai를-쓰는-채용에서는-면접에서-확인할-것을-바꾼다"
-class="level1">
-<h1>5장. 지원자도 AI를 쓰는 채용에서는 면접에서 확인할 것을 바꾼다</h1>
+<section id="ch05"
+class="level1"><span id="ch009.xhtml_장.-지원자도-ai를-쓰는-채용에서는-면접에서-확인할-것을-바꾼다" class="alias"></span>
+<h1>5장. 지원자도 AI를 쓰는 채용에서는 면접에서 확인할 것을 바꾼다<a class="anchor" href="#ch05" aria-label="이 제목 주소">#</a></h1>
 <p>2019년 하반기, 국내 한 공공기관의 정규직 채용에서 AI 면접이 치러졌다.
 응시자는 182명이었다. 면접 도중 화면이 멈추는 일이 벌어졌는데, 기관은
 재접속을 한 번만 허용한다는 규정을 두고 있었다. 화면이 한 번 멈췄다가
@@ -2849,10 +2896,9 @@ class="level1">
 서류와 면접에서 어떻게 다루느냐다. 두 질문은 결국 하나로 모인다.
 지원자가 AI로 서류를 쓰고 면접을 준비하는 채용에서, HR은 서류와 면접으로
 무엇을 확인하고 지원자에게 무엇을 미리 알릴 것인가.</p>
-<section
-id="ch009.xhtml_화면이-두-번-멈춘-응시자를-미응시-처리한-공공기관"
+<section id="ch009.xhtml_화면이-두-번-멈춘-응시자를-미응시-처리한-공공기관"
 class="level2">
-<h2>화면이 두 번 멈춘 응시자를 미응시 처리한 공공기관</h2>
+<h2>화면이 두 번 멈춘 응시자를 미응시 처리한 공공기관<a class="anchor" href="#ch009.xhtml_화면이-두-번-멈춘-응시자를-미응시-처리한-공공기관" aria-label="이 제목 주소">#</a></h2>
 <p>보도를 조금 더 따라가 보자. 국내 한 경제지 영문판에 따르면 감사원은
 “It is technically possible to continue the interview from the stage
 where a freeze occurs due to network issues”(네트워크 문제로 화면이 멈춘
@@ -2908,7 +2954,7 @@ AI 면접을 뺐다.</p>
 </section>
 <section id="ch009.xhtml_지원서가-쏟아지고-자기소개서의-신호가-약해졌다"
 class="level2">
-<h2>지원서가 쏟아지고 자기소개서의 신호가 약해졌다</h2>
+<h2>지원서가 쏟아지고 자기소개서의 신호가 약해졌다<a class="anchor" href="#ch009.xhtml_지원서가-쏟아지고-자기소개서의-신호가-약해졌다" aria-label="이 제목 주소">#</a></h2>
 <p>AI 면접이 회사 쪽 AI라면, 지원자 쪽 AI는 서류 단계에서 먼저 모습을
 드러냈다. 미국의 한 HR 컨설턴트는 원격 테크 직무 공고 하나에 지원이 몰린
 상황을 두고 “You just get inundated”(그냥 지원서에 파묻힌다)라고
@@ -2961,7 +3007,7 @@ work histories”(지원자의 이전 작업 이력) 같은 다른 신호로 눈
 단계다.</p>
 <figure>
 <img src="media/media/file12.jpg"
-alt="한낮 밝은 면접실에서 젊은 지원자가 테이블에 앉아 종이에 펜으로 무언가를 적는다. 맞은편에는 면접관 두 사람이 닫힌 노트북을 앞에 두고 조용히 기다린다." />
+alt="한낮 밝은 면접실에서 젊은 지원자가 테이블에 앉아 종이에 펜으로 무언가를 적는다. 맞은편에는 면접관 두 사람이 닫힌 노트북을 앞에 두고 조용히 기다린다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 면접장에서 지원자가 짧은 과제를 노트북 없이 직접 풀고,
 면접관 두 사람이 맞은편에서 기다린다. 상상으로 그린 장면으로, 특정
 인물이나 조직이 아니다.</figcaption>
@@ -2974,7 +3020,7 @@ alt="한낮 밝은 면접실에서 젊은 지원자가 테이블에 앉아 종�
 </section>
 <section id="ch009.xhtml_ai로-쓴-자기소개서를-두고-갈린-국내-기업들"
 class="level2">
-<h2>AI로 쓴 자기소개서를 두고 갈린 국내 기업들</h2>
+<h2>AI로 쓴 자기소개서를 두고 갈린 국내 기업들<a class="anchor" href="#ch009.xhtml_ai로-쓴-자기소개서를-두고-갈린-국내-기업들" aria-label="이 제목 주소">#</a></h2>
 <p>국내 기업들은 AI로 쓴 자기소개서를 두고 입장이 갈린다. 2025년 9월
 국내 한 뉴스 통신사가 10대 그룹 계열사와 공기업 14곳의 인사 담당자에게
 물었을 때, AI 활용 능력도 중요하니 문제가 안 된다는 답, 보조적으로 쓰면
@@ -3025,7 +3071,7 @@ class="level2">
 </section>
 <section id="ch009.xhtml_면접-시작-전에-ai-미사용-확인을-받는-회사들"
 class="level2">
-<h2>면접 시작 전에 AI 미사용 확인을 받는 회사들</h2>
+<h2>면접 시작 전에 AI 미사용 확인을 받는 회사들<a class="anchor" href="#ch009.xhtml_면접-시작-전에-ai-미사용-확인을-받는-회사들" aria-label="이 제목 주소">#</a></h2>
 <p>서류 단계에서 AI를 허용하더라도 면접은 다르다고 보는 회사가 많다.
 캐나다의 한 연금 기관 HR 디렉터는 화상 면접에서 지원자가 AI 답변을 읽는
 상황을 몇 번 겪었다며 “You can absolutely tell when people are reading
@@ -3077,14 +3123,14 @@ to help prepare for interview questions is fine”(면접 질문 준비에 AI를
 없다.</p>
 <figure>
 <img src="media/media/file13.svg"
-alt="그림 5-1. 채용 단계별 허용선: 공고부터 입사 후 신원 확인까지 허용선과 확인할 것의 자리" />
+alt="그림 5-1. 채용 단계별 허용선: 공고부터 입사 후 신원 확인까지 허용선과 확인할 것의 자리" loading="lazy" decoding="async" width="1000" height="590" />
 <figcaption aria-hidden="true"><b>그림 5-1.</b> 채용 단계별 허용선: 공고부터
 입사 후 신원 확인까지 허용선과 확인할 것의 자리</figcaption>
 </figure>
 </section>
 <section id="ch009.xhtml_화면-너머의-지원자가-그-사람인가"
 class="level2">
-<h2>화면 너머의 지원자가 그 사람인가</h2>
+<h2>화면 너머의 지원자가 그 사람인가<a class="anchor" href="#ch009.xhtml_화면-너머의-지원자가-그-사람인가" aria-label="이 제목 주소">#</a></h2>
 <p>AI 답변을 읽는 지원자보다 더 난감한 경우도 있다. 화면 속 지원자가
 지원서의 그 사람이 아닌 경우다. 아르헨티나에 사는 한 디지털 스튜디오의
 채용 리드는 국제 채용을 진행하다 이런 일을 겪었다. 카메라가 고장 났다는
@@ -3140,10 +3186,9 @@ this?”(어느 정도의 경고 신호부터 그냥 넘기지 않을 것인가?
 된다. 이 자리를 둘지, 어떤 신분 서류를 확인할지는 개인정보와 맞닿으니
 보안·법무와 함께 정한다.</p>
 </section>
-<section
-id="ch009.xhtml_무엇을-평가하는지-먼저-알릴-때-지원자가-느끼는-것"
+<section id="ch009.xhtml_무엇을-평가하는지-먼저-알릴-때-지원자가-느끼는-것"
 class="level2">
-<h2>무엇을 평가하는지 먼저 알릴 때 지원자가 느끼는 것</h2>
+<h2>무엇을 평가하는지 먼저 알릴 때 지원자가 느끼는 것<a class="anchor" href="#ch009.xhtml_무엇을-평가하는지-먼저-알릴-때-지원자가-느끼는-것" aria-label="이 제목 주소">#</a></h2>
 <p>지금까지가 지원자의 AI를 다루는 이야기였다면, 이제 회사가 쓰는 AI를
 지원자에게 어떻게 알릴지로 넘어가자. 알리면 지원자가 그 정보를 이용해
 답을 꾸미지 않을까 걱정하는 회사도 있다. 국내 연구 하나가 이 걱정에 직접
@@ -3160,7 +3205,7 @@ faking”(투명성이 응답 왜곡을 늘리지 않았다)였고, 광범위한
 작으니 AI 면접에 그대로 옮기는 것은 「이 책의 추론」이다.</p>
 <figure>
 <img src="media/media/file14.svg"
-alt="그림 5-2. 투명성 안내와 경고 메시지가 바꾼 것: 국내 비대면 면접 실험(2022)의 두 처치" />
+alt="그림 5-2. 투명성 안내와 경고 메시지가 바꾼 것: 국내 비대면 면접 실험(2022)의 두 처치" loading="lazy" decoding="async" width="1000" height="560" />
 <figcaption aria-hidden="true"><b>그림 5-2.</b> 투명성 안내와 경고 메시지가
 바꾼 것: 국내 비대면 면접 실험(2022)의 두 처치</figcaption>
 </figure>
@@ -3279,7 +3324,7 @@ AI가 판단하는 것은 부당하다”고 했다. 금융 공기업 인턴을 
 </section>
 <section id="ch009.xhtml_면접-운영-규정과-고지-의무-사이의-경계"
 class="level2">
-<h2>면접 운영 규정과 고지 의무 사이의 경계</h2>
+<h2>면접 운영 규정과 고지 의무 사이의 경계<a class="anchor" href="#ch009.xhtml_면접-운영-규정과-고지-의무-사이의-경계" aria-label="이 제목 주소">#</a></h2>
 <p>이 장의 처방은 두 층으로 나뉜다. 한 층은 HR이 채용 운영자로서 정할 수
 있는 규정이다. 재응시 규정, 면접 전 확인 대본, 신원 이상 때 연락할 사람,
 허용선 공개 문구가 여기에 든다. 다른 한 층은 법이 지원자에게 알리라고
@@ -3361,7 +3406,7 @@ AI를 쓸 때 근로자에게 알리도록 했고(지원자에게 어디까지 �
 </section>
 <section id="ch009.xhtml_다음-주에-쓸-도구-면접-운영-확인-한-장"
 class="level2">
-<h2>다음 주에 쓸 도구: 면접 운영 확인 한 장</h2>
+<h2>다음 주에 쓸 도구: 면접 운영 확인 한 장<a class="anchor" href="#ch009.xhtml_다음-주에-쓸-도구-면접-운영-확인-한-장" aria-label="이 제목 주소">#</a></h2>
 <p><strong>쓰는 법.</strong> A4 한 장에 다섯 줄을 적는다.</p>
 <ol type="1">
 <li>지원자 AI 사용 허용선을 지원자에게 공개하는 문구. 예를 들어 “서류
@@ -3394,10 +3439,9 @@ AI를 쓰지 않고 본인의 말로 답해 주시기를 부탁드립니다. 화
 </section>
 </section>
 <p><span id="ch010.xhtml"></span></p>
-<section
-id="ch010.xhtml_장.-평가-의견과-징계-문서의-판단-근거는-사람이-적는다"
-class="level1">
-<h1>6장. 평가 의견과 징계 문서의 판단 근거는 사람이 적는다</h1>
+<section id="ch06"
+class="level1"><span id="ch010.xhtml_장.-평가-의견과-징계-문서의-판단-근거는-사람이-적는다" class="alias"></span>
+<h1>6장. 평가 의견과 징계 문서의 판단 근거는 사람이 적는다<a class="anchor" href="#ch06" aria-label="이 제목 주소">#</a></h1>
 <p>관리자가 AI로 평가 의견을 썼다는 이야기가 나오면 대화는 대개 성의와
 표절 쪽으로 흐른다. 팀원 평가를 기계에 맡길 만큼 성의가 없었느냐, 남이
 쓴 글을 자기 글처럼 냈느냐, 그리고 들켰느냐는 쪽이다. 하지만 HR이 평가
@@ -3412,7 +3456,7 @@ class="level1">
 적는가.</p>
 <section id="ch010.xhtml_관리자가-chatgpt로-평가를-쓴-것-같다는-문의"
 class="level2">
-<h2>관리자가 ChatGPT로 평가를 쓴 것 같다는 문의</h2>
+<h2>관리자가 ChatGPT로 평가를 쓴 것 같다는 문의<a class="anchor" href="#ch010.xhtml_관리자가-chatgpt로-평가를-쓴-것-같다는-문의" aria-label="이 제목 주소">#</a></h2>
 <p>2024년 5월, 미국 일리노이주의 한 고용주 협회(HR 협회)가 회원사의 질문
 하나를 공개했다. 질문을 보낸 쪽은 회원사의 HR 담당자였다. “We suspect
 that one of our managers used ChatGPT to write performance reviews for
@@ -3452,7 +3496,7 @@ AI로 문장을 다듬은 것은 큰 문제가 되지 않는다. 근거가 없�
 알리고, 그 뒤의 평가부터 규칙을 적용하는 순서가 공정하다.</p>
 <figure>
 <img src="media/media/file15.jpg"
-alt="늦은 오후 햇살이 비스듬히 드는 작은 상담실에서 두 사람이 낮은 테이블을 사이에 두고 앉아 있다. 한 사람은 출력한 평가 문서를 펼쳐 두고 듣고, 맞은편 관리자는 작은 수첩을 펼쳐 한 곳을 손으로 짚는다." />
+alt="늦은 오후 햇살이 비스듬히 드는 작은 상담실에서 두 사람이 낮은 테이블을 사이에 두고 앉아 있다. 한 사람은 출력한 평가 문서를 펼쳐 두고 듣고, 맞은편 관리자는 작은 수첩을 펼쳐 한 곳을 손으로 짚는다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. HR 담당자가 관리자와 마주 앉아, 평가 의견의 근거가 된
 일을 두세 가지 짚어 달라고 묻는다. 상상으로 그린 장면으로, 특정 인물이나
 조직이 아니다.</figcaption>
@@ -3464,10 +3508,9 @@ alt="늦은 오후 햇살이 비스듬히 드는 작은 상담실에서 두 사�
 대부분 「이 책의 제안」이고, 근거는 채용 연구와 추천서 연구, 공공 부문
 사례에서 빌려 온다.</p>
 </section>
-<section
-id="ch010.xhtml_ai가-쓴-추천서와-알고리즘이-내린-결정을-읽는-사람들"
+<section id="ch010.xhtml_ai가-쓴-추천서와-알고리즘이-내린-결정을-읽는-사람들"
 class="level2">
-<h2>AI가 쓴 추천서와 알고리즘이 내린 결정을 읽는 사람들</h2>
+<h2>AI가 쓴 추천서와 알고리즘이 내린 결정을 읽는 사람들<a class="anchor" href="#ch010.xhtml_ai가-쓴-추천서와-알고리즘이-내린-결정을-읽는-사람들" aria-label="이 제목 주소">#</a></h2>
 <p>평가 의견에 가장 가까운 연구는 추천서 연구다. Wan 외(2023, Findings
 of EMNLP)는 ChatGPT와 Alpaca 같은 언어 모델에 추천서를 쓰게 하고, 남녀
 이름에 따라 문체와 어휘가 어떻게 달라지는지 분석했다. 논문 제목이 결과를
@@ -3523,7 +3566,7 @@ HR 규제 추적표에 법무 질문으로 올려 둔다.</p>
 </section>
 <section id="ch010.xhtml_징계위원회-회의록-초안을-맡긴-정부-부처"
 class="level2">
-<h2>징계위원회 회의록 초안을 맡긴 정부 부처</h2>
+<h2>징계위원회 회의록 초안을 맡긴 정부 부처<a class="anchor" href="#ch010.xhtml_징계위원회-회의록-초안을-맡긴-정부-부처" aria-label="이 제목 주소">#</a></h2>
 <p>국내 공공 부문에는 징계 문서에 AI를 쓴 사례가 있다. 국내 한 뉴스
 통신사의 2026년 7월 보도에 따르면, 인사혁신처 공무원 2명이 약 3개월 동안
 내부 폐쇄망에 회의록과 의결서 초안을 쓰는 AI를 만들었고, 다음 달인
@@ -3544,7 +3587,7 @@ class="level2">
 뺄지가 위원의 판단을 끌고 갈 수 있다.</p>
 <figure>
 <img src="media/media/file16.svg"
-alt="그림 6-1. 판단 문서의 세 층: 사람의 메모와 사실, AI의 문장 정리, 사람의 확인과 서명" />
+alt="그림 6-1. 판단 문서의 세 층: 사람의 메모와 사실, AI의 문장 정리, 사람의 확인과 서명" loading="lazy" decoding="async" width="1000" height="560" />
 <figcaption aria-hidden="true"><b>그림 6-1.</b> 판단 문서의 세 층: 사람의
 메모와 사실, AI의 문장 정리, 사람의 확인과 서명</figcaption>
 </figure>
@@ -3572,7 +3615,7 @@ alt="그림 6-1. 판단 문서의 세 층: 사람의 메모와 사실, AI의 문
 </section>
 <section id="ch010.xhtml_존재하지-않는-법을-인용한-고충-신청서"
 class="level2">
-<h2>존재하지 않는 법을 인용한 고충 신청서</h2>
+<h2>존재하지 않는 법을 인용한 고충 신청서<a class="anchor" href="#ch010.xhtml_존재하지-않는-법을-인용한-고충-신청서" aria-label="이 제목 주소">#</a></h2>
 <p>AI는 HR이 받는 문서 쪽에서도 들어온다. 영국의 한 로펌 고용 변호사는
 자사 동영상 녹취에서 직원들이 생성형 AI로 쓴 고충 신청서를 이렇게
 묘사했다. 신청서가 더 길고 반복이 많고 구조가 약해졌다는 것이다. “It’s
@@ -3593,7 +3636,7 @@ allegations”(실제 쟁점이나 주장이 무엇인지 가려내기가 점점
 덧붙인 일반론 속에 묻혀 있을 수도 있다.</p>
 <figure>
 <img src="media/media/file17.svg"
-alt="그림 6-2. AI로 쓴 고충 신청서의 접수 흐름: 본인의 말로 쟁점을 다시 듣고, 인용된 법령은 법무로" />
+alt="그림 6-2. AI로 쓴 고충 신청서의 접수 흐름: 본인의 말로 쟁점을 다시 듣고, 인용된 법령은 법무로" loading="lazy" decoding="async" width="1000" height="470" />
 <figcaption aria-hidden="true"><b>그림 6-2.</b> AI로 쓴 고충 신청서의 접수
 흐름: 본인의 말로 쟁점을 다시 듣고, 인용된 법령은 법무로</figcaption>
 </figure>
@@ -3629,7 +3672,7 @@ alt="그림 6-2. AI로 쓴 고충 신청서의 접수 흐름: 본인의 말로 �
 </section>
 <section id="ch010.xhtml_승진-후보-목록을-사람이-검토하게-둔-설계"
 class="level2">
-<h2>승진 후보 목록을 사람이 검토하게 둔 설계</h2>
+<h2>승진 후보 목록을 사람이 검토하게 둔 설계<a class="anchor" href="#ch010.xhtml_승진-후보-목록을-사람이-검토하게-둔-설계" aria-label="이 제목 주소">#</a></h2>
 <p>사람에 대한 판단 문서에 AI를 넣으면서 사람의 자리를 처음부터 설계한
 공공 사례가 있다. 영국 정부 디지털서비스(GDS)는 디지털 직무 고위공무원의
 내부 후보를 찾는 언어 모델 도구 “Succession Select”를 만들었고, 그 설계
@@ -3664,10 +3707,9 @@ process”(AI가 절차의 어떤 부분도 되돌릴 수 없게 대체하지 �
 2026년 초에 보도됐는데, 리더 승진 심사 기준은 「코드 너머 AX 리더십
 완성」 23장이 다룬 주제라 이 책은 그쪽을 가리키는 데서 멈춘다.</p>
 </section>
-<section
-id="ch010.xhtml_평가-시즌에-hr이-운영할-것과-평가-제도가-바꿀-것"
+<section id="ch010.xhtml_평가-시즌에-hr이-운영할-것과-평가-제도가-바꿀-것"
 class="level2">
-<h2>평가 시즌에 HR이 운영할 것과 평가 제도가 바꿀 것</h2>
+<h2>평가 시즌에 HR이 운영할 것과 평가 제도가 바꿀 것<a class="anchor" href="#ch010.xhtml_평가-시즌에-hr이-운영할-것과-평가-제도가-바꿀-것" aria-label="이 제목 주소">#</a></h2>
 <p>지금까지의 문서를 한 표에 모아 보자. 문서마다 AI가 해도 되는 일과
 사람이 직접 적어야 할 것을 나눴다. 표의 구분은 연구로 검증된 기준이
 아니고, 이 장에서 본 사례와 연구를 바탕으로 한 「이 책의 제안」이다.</p>
@@ -3798,7 +3840,7 @@ class="level2">
 </section>
 <section id="ch010.xhtml_다음-주에-쓸-도구-판단-문서-확인표"
 class="level2">
-<h2>다음 주에 쓸 도구: 판단 문서 확인표</h2>
+<h2>다음 주에 쓸 도구: 판단 문서 확인표<a class="anchor" href="#ch010.xhtml_다음-주에-쓸-도구-판단-문서-확인표" aria-label="이 제목 주소">#</a></h2>
 <p><strong>쓰는 법.</strong> 평가 의견, 평가 조정 회의 자료, 징계 의결서
 초안, 고충 접수 요약 가운데 표본 10건을 고른다. 건마다 세 줄로
 확인한다.</p>
@@ -3863,8 +3905,8 @@ class="level2">
 </section>
 </section>
 <p><span id="ch011.xhtml"></span></p>
-<section id="ch011.xhtml_부.-직무-기술서와-배울-기회" class="level1">
-<h1>3부. 직무 기술서와 배울 기회</h1>
+<section id="part-3" class="level1"><span id="ch011.xhtml_부.-직무-기술서와-배울-기회" class="alias"></span>
+<h1>3부. 직무 기술서와 배울 기회<a class="anchor" href="#part-3" aria-label="이 제목 주소">#</a></h1>
 <p>1부와 2부가 인사 쪽(HR) 팀 자신의 일이었다면, 3부부터는 회사의 AI
 전환에서 HR이 맡는 몫이다. 확산 조직이 도구를 들이고 쓰임을 넓힌다면,
 HR은 직무 기술서와 교육, 직원 소통, 노사 협의처럼 인사 제도와 닿는 곳을
@@ -3883,10 +3925,9 @@ HR은 직무 기술서와 교육, 직원 소통, 노사 협의처럼 인사 제�
 사례도 찾지 못했다. 그 빈자리는 이 책의 제안이라고 밝히며 채웠다.</p>
 </section>
 <p><span id="ch012.xhtml"></span></p>
-<section
-id="ch012.xhtml_장.-직무-기술서는-과업-단위로-나눠-ai-검토-업무를-넣어-고친다"
-class="level1">
-<h1>7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다</h1>
+<section id="ch07"
+class="level1"><span id="ch012.xhtml_장.-직무-기술서는-과업-단위로-나눠-ai-검토-업무를-넣어-고친다" class="alias"></span>
+<h1>7장. 직무 기술서는 과업 단위로 나눠 AI 검토 업무를 넣어 고친다<a class="anchor" href="#ch07" aria-label="이 제목 주소">#</a></h1>
 <p>1장에서 HR 팀은 자기 일을 과업 단위로 펼쳐 놓고 AI가 닿는 정도를
 표시해 보았다. 같은 HR 팀 안에서도 결과는 제각각이었다.
 국제노동기구(ILO)의 2025년 노출 지수에서 인사 사무원과 급여 사무원은
@@ -3910,7 +3951,7 @@ Exposure) 등급에 자리했다(Gmyrek 외, ILO 2025). 직함 하나만 놓고 
 자리가 바로 HR의 몫이다(「이 책의 추론」).</p>
 <section id="ch012.xhtml_hr-팀의-과업-지도를-다른-팀의-직무로-넓힌다"
 class="level2">
-<h2>HR 팀의 과업 지도를 다른 팀의 직무로 넓힌다</h2>
+<h2>HR 팀의 과업 지도를 다른 팀의 직무로 넓힌다<a class="anchor" href="#ch012.xhtml_hr-팀의-과업-지도를-다른-팀의-직무로-넓힌다" aria-label="이 제목 주소">#</a></h2>
 <p>1장의 HR 과업 노출 지도는 HR 팀이 자기 과업을 15줄 안쪽으로 적고
 줄마다 AI가 닿는 정도를 표시한 것이었다. HR 팀은 자기 과업을 누구보다 잘
 알았기에 스스로 지도를 그릴 수 있었다. 다른 팀으로 넓힐 때도 출발점은
@@ -3941,7 +3982,7 @@ HRBP의 한 분기가 금방 사라진다. 1장의 지도에서 인사 사무원
 사라져 버린다.</p>
 <figure>
 <img src="media/media/file18.jpg"
-alt="이른 아침 빈 사무실 창가 책상에서 한 사람이 출력한 문서 두 장을 나란히 놓고 연필로 두 문서의 줄 사이를 선으로 잇는다. 창밖은 해가 막 뜨는 하늘이다." />
+alt="이른 아침 빈 사무실 창가 책상에서 한 사람이 출력한 문서 두 장을 나란히 놓고 연필로 두 문서의 줄 사이를 선으로 잇는다. 창밖은 해가 막 뜨는 하늘이다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. HRBP가 팀장이 보낸 과업 목록과 직무 기술서를 나란히
 놓고, 줄마다 짝이 맞는 문장을 찾아 선으로 잇는다. 상상으로 그린
 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -3961,7 +4002,7 @@ AI 때문에 생긴 변화와 그 전부터 쌓여 온 어긋남이 한꺼번에
 </section>
 <section id="ch012.xhtml_노동력-대부분의-과업-일부에-닿는다는-추정"
 class="level2">
-<h2>노동력 대부분의 과업 일부에 닿는다는 추정</h2>
+<h2>노동력 대부분의 과업 일부에 닿는다는 추정<a class="anchor" href="#ch012.xhtml_노동력-대부분의-과업-일부에-닿는다는-추정" aria-label="이 제목 주소">#</a></h2>
 <p>과업 단위로 일을 보는 습관은 새것이 아니다. 컴퓨터가 일터에 들어오던
 시기를 다룬 고전 연구는 컴퓨터화가 정형화된 과업의 수요 감소와
 연관된다고 보고했다(Autor·Levy·Murnane, 2003). 직업 전체가 아니라 직업을
@@ -4009,7 +4050,7 @@ jobs is the most likely impact of GenAI.”라고 적었다. 대부분의 직업
 </section>
 <section id="ch012.xhtml_ai를-들인-사업장이-바꾼-채용-공고의-요구-역량"
 class="level2">
-<h2>AI를 들인 사업장이 바꾼 채용 공고의 요구 역량</h2>
+<h2>AI를 들인 사업장이 바꾼 채용 공고의 요구 역량<a class="anchor" href="#ch012.xhtml_ai를-들인-사업장이-바꾼-채용-공고의-요구-역량" aria-label="이 제목 주소">#</a></h2>
 <p>직무 기술서가 실제로 먼저 바뀌는 곳은 어디일까. 공개 자료로 확인할 수
 있는 곳은 채용 공고다. 미국 온라인 채용 공고 자료(2010~2018)를 분석한
 연구는 AI에 노출된 과업이 많은 사업장이 AI와 무관한 직무의 채용을
@@ -4053,7 +4094,7 @@ AI 노출과 고용·임금 증가 사이에 뚜렷한 관계를 찾지 못했�
 </section>
 <section id="ch012.xhtml_사라지는-과업보다-먼저-적을-새-과업"
 class="level2">
-<h2>사라지는 과업보다 먼저 적을 새 과업</h2>
+<h2>사라지는 과업보다 먼저 적을 새 과업<a class="anchor" href="#ch012.xhtml_사라지는-과업보다-먼저-적을-새-과업" aria-label="이 제목 주소">#</a></h2>
 <p>덴마크 행정 자료와 설문을 엮은 연구는 2026년 3월 개정판 초록에서
 고용주들이 과업을 재조직하며 “new tasks in content generation, AI
 oversight, and AI integration”을 만들어 냈다고
@@ -4149,14 +4190,14 @@ oversight, and AI integration”을 만들어 냈다고
 이동이 결정되는 순간 HR이 그 한 줄을 떠올릴 단서가 하나 더 생긴다.</p>
 <figure>
 <img src="media/media/file19.svg"
-alt="그림 7-1. 과업 분해에서 직무 기술서 문장까지: 세 갈래와 고칠 문장 세 줄" />
+alt="그림 7-1. 과업 분해에서 직무 기술서 문장까지: 세 갈래와 고칠 문장 세 줄" loading="lazy" decoding="async" width="1000" height="560" />
 <figcaption aria-hidden="true"><b>그림 7-1.</b> 과업 분해에서 직무 기술서
 문장까지: 세 갈래와 고칠 문장 세 줄</figcaption>
 </figure>
 </section>
 <section id="ch012.xhtml_fte가-연-몇-시간인지-정해-문서로-내는-일"
 class="level2">
-<h2>1 FTE가 연 몇 시간인지 정해 문서로 내는 일</h2>
+<h2>1 FTE가 연 몇 시간인지 정해 문서로 내는 일<a class="anchor" href="#ch012.xhtml_fte가-연-몇-시간인지-정해-문서로-내는-일" aria-label="이 제목 주소">#</a></h2>
 <p>직무 기술서를 고치다 보면 숫자를 묻는 사람이 반드시 나온다. “그래서
 이 직무에서 몇 명분이 줄었나?” 이 질문은 직무 기술서로 답할 수 있는
 범위를 넘는다. 다만 HR이 피할 수 없는 숫자가 하나 있다.</p>
@@ -4215,7 +4256,7 @@ FTE(전일제 환산 인원)로 환산하는 절차를 세웠다. 그리고 그 
 </section>
 <section id="ch012.xhtml_신입이-맡던-계단이-빠진-경력-사다리"
 class="level2">
-<h2>신입이 맡던 계단이 빠진 경력 사다리</h2>
+<h2>신입이 맡던 계단이 빠진 경력 사다리<a class="anchor" href="#ch012.xhtml_신입이-맡던-계단이-빠진-경력-사다리" aria-label="이 제목 주소">#</a></h2>
 <p>과업 단위로 직무를 들여다보면 또 하나가 눈에 띈다. 줄어드는 과업
 가운데 상당수가 신입이 일을 배우던 과업이라는 점이다. 자료 정리, 첫
 초안, 정형화된 응대 같은 일이다.</p>
@@ -4243,7 +4284,7 @@ Brynjolfsson·Chandar·Chen, 2026-08판). 연구진은 이 수치를 인과 추�
 남기더라도, 이 답은 세 줄 도구의 둘째 줄 옆에 짧게 적어 둔다.</p>
 <figure>
 <img src="media/media/file20.svg"
-alt="그림 7-2. 신입 계단이 빠진 경력 사다리: AI 도구·디지털 워커로 넘어간 아래 계단(가상 예시)" />
+alt="그림 7-2. 신입 계단이 빠진 경력 사다리: AI 도구·디지털 워커로 넘어간 아래 계단(가상 예시)" loading="lazy" decoding="async" width="1000" height="580" />
 <figcaption aria-hidden="true"><b>그림 7-2.</b> 신입 계단이 빠진 경력 사다리:
 AI 도구·디지털 워커로 넘어간 아래 계단(가상 예시)</figcaption>
 </figure>
@@ -4269,7 +4310,7 @@ AI 도구·디지털 워커로 넘어간 아래 계단(가상 예시)</figcaptio
 </section>
 <section id="ch012.xhtml_직무-기술서-문장을-바꾸기-전에-거칠-자리"
 class="level2">
-<h2>직무 기술서 문장을 바꾸기 전에 거칠 자리</h2>
+<h2>직무 기술서 문장을 바꾸기 전에 거칠 자리<a class="anchor" href="#ch012.xhtml_직무-기술서-문장을-바꾸기-전에-거칠-자리" aria-label="이 제목 주소">#</a></h2>
 <p>직무 기술서를 HR이 혼자 고쳐 바로 공지하면 곤란해진다. 문장 하나가
 평가 항목, 직급 기준, 보상, 교육 과정, 노사 협의에 두루 닿기 때문이다.
 그래서 고칠 문장 초안을 만든 다음에는 거칠 자리를 미리 나눠 둔다.</p>
@@ -4355,7 +4396,7 @@ HR이 안건으로 만들어 가져가되 결정은 다른 사람이 하는 일�
 </section>
 <section id="ch012.xhtml_다음-주에-쓸-도구-직무-기술서-고칠-문장-세-줄"
 class="level2">
-<h2>다음 주에 쓸 도구: 직무 기술서 고칠 문장 세 줄</h2>
+<h2>다음 주에 쓸 도구: 직무 기술서 고칠 문장 세 줄<a class="anchor" href="#ch012.xhtml_다음-주에-쓸-도구-직무-기술서-고칠-문장-세-줄" aria-label="이 제목 주소">#</a></h2>
 <p>아래 세 줄의 형식과 작성 시간은 공개된 회사 사례에서 가져온 것이
 아니라 「이 책의 제안」이다.</p>
 <p>한 직무에 세 줄을 적는다. 앞 절에서 말한 대로 새 과업을 먼저
@@ -4425,10 +4466,9 @@ AI 도구로 맡는지, 디지털 워커가 맡는지를 구분해 적는다. �
 </section>
 </section>
 <p><span id="ch013.xhtml"></span></p>
-<section
-id="ch013.xhtml_장.-ai-교육의-효과는-이수율에-더해-ai를-뺀-수행으로-측정한다"
-class="level1">
-<h1>8장. AI 교육의 효과는 이수율에 더해 AI를 뺀 수행으로 측정한다</h1>
+<section id="ch08"
+class="level1"><span id="ch013.xhtml_장.-ai-교육의-효과는-이수율에-더해-ai를-뺀-수행으로-측정한다" class="alias"></span>
+<h1>8장. AI 교육의 효과는 이수율에 더해 AI를 뺀 수행으로 측정한다<a class="anchor" href="#ch08" aria-label="이 제목 주소">#</a></h1>
 <p>가상 장면으로 시작하자. 3월에 전 직원 대상 생성형 AI 기본 과정을
 열었고, 6월 경영 회의에 올라간 교육 결과 보고서는 한 쪽이다. 과정 수,
 대상 인원, 이수 인원, 이수율, 만족도 평균이 표로 정리돼 있다. 이수율
@@ -4441,7 +4481,7 @@ class="level1">
 정하고, 이어서 무엇을 가르칠지, 초보와 숙련자, 만드는 사람과 쓰는 사람,
 신입에게 무엇을 다르게 설계할지를 정하게 된다.</p>
 <section id="ch013.xhtml_이수율만-적힌-교육-보고서" class="level2">
-<h2>이수율만 적힌 교육 보고서</h2>
+<h2>이수율만 적힌 교육 보고서<a class="anchor" href="#ch013.xhtml_이수율만-적힌-교육-보고서" aria-label="이 제목 주소">#</a></h2>
 <p>이수율만 적힌 보고서는 AI 교육 전에도 흔했다. 국책 연구기관이 2025년
 8~11월 전국 166개 기업의 교육훈련 담당자를 조사한 결과가 이를 보여 준다.
 연구기관이 낸 보도자료에 따르면 교육훈련의 다섯 단계 가운데 긍정 응답
@@ -4487,7 +4527,7 @@ AI를 뺀 과제 점수를 나란히 적는다. 그 항목이 왜 필요한지, 
 오래전부터 쌓아 온 것이다.</p>
 <figure>
 <img src="media/media/file21.jpg"
-alt="오전 교육장에서 열 명 남짓한 직원이 닫힌 노트북을 옆에 밀어 두고 종이에 과제를 적는다. 뒤쪽에 교육 담당자 한 사람이 서서 지켜본다." />
+alt="오전 교육장에서 열 명 남짓한 직원이 닫힌 노트북을 옆에 밀어 두고 종이에 과제를 적는다. 뒤쪽에 교육 담당자 한 사람이 서서 지켜본다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. AI 과정을 수료하고 몇 주 뒤, 직원들이 노트북을 닫고 AI
 없이 짧은 과제를 직접 푼다. 상상으로 그린 장면으로, 특정 인물이나 조직이
 아니다.</figcaption>
@@ -4495,7 +4535,7 @@ alt="오전 교육장에서 열 명 남짓한 직원이 닫힌 노트북을 옆�
 </section>
 <section id="ch013.xhtml_만족도-설문과-현업-적용-사이의-거리"
 class="level2">
-<h2>만족도 설문과 현업 적용 사이의 거리</h2>
+<h2>만족도 설문과 현업 적용 사이의 거리<a class="anchor" href="#ch013.xhtml_만족도-설문과-현업-적용-사이의-거리" aria-label="이 제목 주소">#</a></h2>
 <p>HR 담당자 대부분은 교육 평가의 네 단계를 안다. 반응, 학습, 행동,
 결과다. 1959~1960년 미국 교육 담당자 협회지에 연재된 Kirkpatrick의
 글에서 나온 틀로 알려져 있다. 이 틀을 놓고 보면 이수율은 네 단계
@@ -4548,7 +4588,7 @@ class="level2">
 </section>
 <section id="ch013.xhtml_ai와-함께-잘한-과제와-ai를-뺀-뒤-남은-지식"
 class="level2">
-<h2>AI와 함께 잘한 과제와 AI를 뺀 뒤 남은 지식</h2>
+<h2>AI와 함께 잘한 과제와 AI를 뺀 뒤 남은 지식<a class="anchor" href="#ch013.xhtml_ai와-함께-잘한-과제와-ai를-뺀-뒤-남은-지식" aria-label="이 제목 주소">#</a></h2>
 <p>사내 AI 교육 과정을 무작위로 배정하고 수료 몇 주 뒤 AI 없이 수행을
 측정한 연구는 찾지 못했지만, 직장인을 무작위로 나눠 AI를 쓰게 한 뒤 AI
 없이 다시 측정한 실험은 두 편 있다.</p>
@@ -4606,7 +4646,7 @@ AI를 뺀 지식이 갈릴 수 있음을 보여 준다.</p>
 값처럼 쓰지 않는 이유다.</p>
 </section>
 <section id="ch013.xhtml_ai로-배우면-언제나-덜-남는가" class="level2">
-<h2>AI로 배우면 언제나 덜 남는가</h2>
+<h2>AI로 배우면 언제나 덜 남는가<a class="anchor" href="#ch013.xhtml_ai로-배우면-언제나-덜-남는가" aria-label="이 제목 주소">#</a></h2>
 <p>그렇다면 AI를 쓰며 배우는 것 자체가 문제일까. 근거는 한쪽으로 모이지
 않는다. 먼저 교육 내용이 결과를 바꾼 사례부터 보자. BCG 컨설턴트 758명
 실험의 게재본(Organization Science, 2026)은 AI 조건을 둘로 나눴다.
@@ -4748,10 +4788,9 @@ AI 보조에 노출된 뒤 AI 없이 한 대장내시경 검사의 선종 발견
 직장인 실험도 측정 시점은 모두 과제 직후이거나 아예 AI를 빼지 않았다. 몇
 주 뒤의 칸이 비어 있다는 것이 이 표가 보여 주는 가장 큰 빈자리다.</p>
 </section>
-<section
-id="ch013.xhtml_만드는-사람과-쓰는-사람-경력별로-나눈-교육-과정"
+<section id="ch013.xhtml_만드는-사람과-쓰는-사람-경력별로-나눈-교육-과정"
 class="level2">
-<h2>만드는 사람과 쓰는 사람, 경력별로 나눈 교육 과정</h2>
+<h2>만드는 사람과 쓰는 사람, 경력별로 나눈 교육 과정<a class="anchor" href="#ch013.xhtml_만드는-사람과-쓰는-사람-경력별로-나눈-교육-과정" aria-label="이 제목 주소">#</a></h2>
 <p>전 직원에게 같은 과정을 여는 것이 가장 쉽다. 그런데 같은 과정이
 모두에게 같은 것을 남길까. 캐나다 HR 전문지에 실린 글로벌 고용 플랫폼
 기업의 피플서비스 디렉터는 사내 역량 기준을 다시 쓰면서 자동화를 만드는
@@ -4797,7 +4836,7 @@ needs to be like a builder,” 모두가 만드는 사람이 될 필요는 없�
 아래에서도 실습에서 가장 오래 다룰 내용이 이렇게 달라진다.</p>
 <figure>
 <img src="media/media/file22.svg"
-alt="그림 8-1. 역할·경력별 교육 설계: 처음 배우는 사람, 숙련자, 만드는 사람" />
+alt="그림 8-1. 역할·경력별 교육 설계: 처음 배우는 사람, 숙련자, 만드는 사람" loading="lazy" decoding="async" width="1000" height="540" />
 <figcaption aria-hidden="true"><b>그림 8-1.</b> 역할·경력별 교육 설계: 처음
 배우는 사람, 숙련자, 만드는 사람</figcaption>
 </figure>
@@ -4807,10 +4846,9 @@ alt="그림 8-1. 역할·경력별 교육 설계: 처음 배우는 사람, 숙�
 사람 과정 안에서 “처음 다루는 업무”용 확인 과제를 따로 두는 정도면
 충분하다(「이 책의 제안」).</p>
 </section>
-<section
-id="ch013.xhtml_판단력이-중요해졌다는-응답과-전혀-쓰지-않는-사람들"
+<section id="ch013.xhtml_판단력이-중요해졌다는-응답과-전혀-쓰지-않는-사람들"
 class="level2">
-<h2>판단력이 중요해졌다는 응답과 전혀 쓰지 않는 사람들</h2>
+<h2>판단력이 중요해졌다는 응답과 전혀 쓰지 않는 사람들<a class="anchor" href="#ch013.xhtml_판단력이-중요해졌다는-응답과-전혀-쓰지-않는-사람들" aria-label="이 제목 주소">#</a></h2>
 <p>교육을 설계하려면 누가 지금 어떻게 쓰고 있는지부터 알아야 한다. 국내
 자료는 몇 가지가 있다. 국회예산정책처가 2026년 9월 공개한 조사에서
 화이트칼라 중심 57개 직업 재직자 1,512명 가운데 76.1%가 생성형 AI를
@@ -4858,10 +4896,9 @@ class="level2">
 적으면 그 칸은 공개하지 않는다. 이름을 가렸어도 작은 집단에서는 누가
 답했는지 짐작되기 때문이다.</p>
 </section>
-<section
-id="ch013.xhtml_신입에-관한-팀장의-질문을-교육-과정으로-받는-절차"
+<section id="ch013.xhtml_신입에-관한-팀장의-질문을-교육-과정으로-받는-절차"
 class="level2">
-<h2>신입에 관한 팀장의 질문을 교육 과정으로 받는 절차</h2>
+<h2>신입에 관한 팀장의 질문을 교육 과정으로 받는 절차<a class="anchor" href="#ch013.xhtml_신입에-관한-팀장의-질문을-교육-과정으로-받는-절차" aria-label="이 제목 주소">#</a></h2>
 <p>7장에서 HR은 직무 기술서를 고치며 신입이 밟던 계단이 빠진 자리를
 표시했다. 그 표시를 교육 과정으로 받는 것이 이 절의 일이다. 이 문제에는
 생성형 AI 이전의 조직 연구가 하나 있다. 로봇 수술을 도입한 병원들을 2년
@@ -4944,7 +4981,7 @@ AX 리더십 완성」 17장)</td>
 </section>
 <section id="ch013.xhtml_다음-주에-쓸-도구-ai를-뺀-확인-과제"
 class="level2">
-<h2>다음 주에 쓸 도구: AI를 뺀 확인 과제</h2>
+<h2>다음 주에 쓸 도구: AI를 뺀 확인 과제<a class="anchor" href="#ch013.xhtml_다음-주에-쓸-도구-ai를-뺀-확인-과제" aria-label="이 제목 주소">#</a></h2>
 <p>교육 과정 하나마다 수료 4~8주 뒤 AI 없이 해 보는 15분짜리 과제 하나를
 둔다. 4~8주라는 기간은 어느 연구에도 없는 이 책의 설정이다. 앞에서 본
 직장인 실험들은 모두 직후에 측정했고, 교육 담당자들이 시간이 지나면
@@ -4994,7 +5031,7 @@ class="level2">
 직원이 15분 과제를 시험이 아니라 점검으로 받아들인다.</p>
 <figure>
 <img src="media/media/file23.svg"
-alt="그림 8-2. 교육 기록의 네 칸과 측정 시점: 과정 중, 수료일, 수료 4~8주 뒤" />
+alt="그림 8-2. 교육 기록의 네 칸과 측정 시점: 과정 중, 수료일, 수료 4~8주 뒤" loading="lazy" decoding="async" width="1000" height="480" />
 <figcaption aria-hidden="true"><b>그림 8-2.</b> 교육 기록의 네 칸과 측정 시점:
 과정 중, 수료일, 수료 4~8주 뒤</figcaption>
 </figure>
@@ -5014,9 +5051,9 @@ alt="그림 8-2. 교육 기록의 네 칸과 측정 시점: 과정 중, 수료�
 </section>
 </section>
 <p><span id="ch014.xhtml"></span></p>
-<section id="ch014.xhtml_부.-직원-소통-노사-협의-돌아온-질문"
-class="level1">
-<h1>4부. 직원 소통, 노사 협의, 돌아온 질문</h1>
+<section id="part-4"
+class="level1"><span id="ch014.xhtml_부.-직원-소통-노사-협의-돌아온-질문" class="alias"></span>
+<h1>4부. 직원 소통, 노사 협의, 돌아온 질문<a class="anchor" href="#part-4" aria-label="이 제목 주소">#</a></h1>
 <p>직무와 교육이 바뀐다는 말은 직원에게 공지보다 소문으로 먼저 닿는다.
 회사가 아직 정하지 않은 것이 많을수록 인사 쪽(HR)은 입을 열기 어렵고, 그
 사이에 직원들은 빈자리를 짐작으로 채운다. 4부는 HR이 먼저 말하는
@@ -5034,13 +5071,12 @@ class="level1">
 사례는 찾지 못했고, 10장은 그 사실에서 출발한다.</p>
 </section>
 <p><span id="ch015.xhtml"></span></p>
-<section
-id="ch015.xhtml_장.-대체-우려와-숨겨-쓰는-ai에-대해서는-hr이-먼저-말한다"
-class="level1">
-<h1>9장. 대체 우려와 숨겨 쓰는 AI에 대해서는 HR이 먼저 말한다</h1>
+<section id="ch09"
+class="level1"><span id="ch015.xhtml_장.-대체-우려와-숨겨-쓰는-ai에-대해서는-hr이-먼저-말한다" class="alias"></span>
+<h1>9장. 대체 우려와 숨겨 쓰는 AI에 대해서는 HR이 먼저 말한다<a class="anchor" href="#ch09" aria-label="이 제목 주소">#</a></h1>
 <section id="ch015.xhtml_침묵하면-직원들은-더-나쁜-이야기를-지어낸다"
 class="level2">
-<h2>침묵하면 직원들은 더 나쁜 이야기를 지어낸다</h2>
+<h2>침묵하면 직원들은 더 나쁜 이야기를 지어낸다<a class="anchor" href="#ch015.xhtml_침묵하면-직원들은-더-나쁜-이야기를-지어낸다" aria-label="이 제목 주소">#</a></h2>
 <p>2026년 11월 캐나다의 한 HR 행사에서 차량관리 기업의 소속감(belonging)
 담당 부사장이 변화 소통을 두고 이렇게 말했다. “They’re going to make up
 a story, and their story is always worse than whatever the truth is,”
@@ -5075,7 +5111,7 @@ HR 창구(연락처)로 물어 주십시오.” 짧고 밋밋한 문장이다. �
 바로 그 빈자리다(「이 책의 추론」).</p>
 <figure>
 <img src="media/media/file24.jpg"
-alt="저녁 사내 강당에서 수십 명의 직원이 뒷모습으로 앉아 있고, 앞쪽 무대에서 한 사람이 마이크를 들고 말한다. 뒤의 큰 화면은 두 칸으로 나뉘어, 한 칸은 채워진 블록이고 다른 칸은 비어 있다." />
+alt="저녁 사내 강당에서 수십 명의 직원이 뒷모습으로 앉아 있고, 앞쪽 무대에서 한 사람이 마이크를 들고 말한다. 뒤의 큰 화면은 두 칸으로 나뉘어, 한 칸은 채워진 블록이고 다른 칸은 비어 있다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. HR 리더가 전 직원 설명회에서 AI 도입을 두고 정해진
 것과 아직 정하지 않은 것을 나눠 먼저 말한다. 상상으로 그린 장면으로,
 특정 인물이나 조직이 아니다.</figcaption>
@@ -5095,7 +5131,7 @@ alt="저녁 사내 강당에서 수십 명의 직원이 뒷모습으로 앉아 �
 닫는다. 그 침묵이 다시 소문의 재료가 된다.</p>
 <figure>
 <img src="media/media/file25.svg"
-alt="그림 9-1. 침묵과 숨겨 쓰기의 순환: 침묵, 소문, 숨겨 쓰기, 평판 걱정" />
+alt="그림 9-1. 침묵과 숨겨 쓰기의 순환: 침묵, 소문, 숨겨 쓰기, 평판 걱정" loading="lazy" decoding="async" width="1000" height="640" />
 <figcaption aria-hidden="true"><b>그림 9-1.</b> 침묵과 숨겨 쓰기의 순환: 침묵,
 소문, 숨겨 쓰기, 평판 걱정</figcaption>
 </figure>
@@ -5106,7 +5142,7 @@ alt="그림 9-1. 침묵과 숨겨 쓰기의 순환: 침묵, 소문, 숨겨 쓰�
 무엇은 아직 말할 수 없다고 밝히는가.</p>
 </section>
 <section id="ch015.xhtml_년-28에서-40로-오른-실직-우려" class="level2">
-<h2>2024년 28%에서 40%로 오른 실직 우려</h2>
+<h2>2024년 28%에서 40%로 오른 실직 우려<a class="anchor" href="#ch015.xhtml_년-28에서-40로-오른-실직-우려" aria-label="이 제목 주소">#</a></h2>
 <p>인사·조직 자문사 Mercer는 2026년 2월 25일 「Global Talent Trends
 2026」 보도자료를 냈다. 조사는 2025년 9~10월에 했고, 응답자는 경영진·HR
 리더·투자자·직원을 합쳐 약 1만 2천 명이다. 직원 표본만 몇 명인지는
@@ -5141,10 +5177,9 @@ AI가 사람들에게 주는 불안을 가볍게 다룬다는 뜻이다.</p>
 흐름과 비용을 적고, 불안은 HR 창구에 먼저 도착하기 때문이다. 앞 소절의
 고리에서 첫 마디인 침묵은 이 칸이 비어 있을 때 생긴다.</p>
 </section>
-<section
-id="ch015.xhtml_몇-명분의-일이라는-발표-문장을-직원이-읽는-방식"
+<section id="ch015.xhtml_몇-명분의-일이라는-발표-문장을-직원이-읽는-방식"
 class="level2">
-<h2>몇 명분의 일이라는 발표 문장을 직원이 읽는 방식</h2>
+<h2>몇 명분의 일이라는 발표 문장을 직원이 읽는 방식<a class="anchor" href="#ch015.xhtml_몇-명분의-일이라는-발표-문장을-직원이-읽는-방식" aria-label="이 제목 주소">#</a></h2>
 <p>직원의 걱정을 키우는 재료 가운데 하나가 회사 안팎의 인력 발표다.
 “AI가 몇 명분의 일을 한다”는 문장은 보도자료로 나가지만, 직원은 그
 문장을 자기 자리에 대입해 읽는다.</p>
@@ -5294,7 +5329,7 @@ many people behind.”라고 덧붙였다. 생산성과 성과를 높일 잠재�
 </section>
 <section id="ch015.xhtml_ai를-쓰는-사람-가운데-78가-가져온-자기-도구"
 class="level2">
-<h2>AI를 쓰는 사람 가운데 78%가 가져온 자기 도구</h2>
+<h2>AI를 쓰는 사람 가운데 78%가 가져온 자기 도구<a class="anchor" href="#ch015.xhtml_ai를-쓰는-사람-가운데-78가-가져온-자기-도구" aria-label="이 제목 주소">#</a></h2>
 <p>고리의 다음 마디는 숨겨 쓰기다. 회사가 승인하지 않은 AI를 직원이
 개인적으로 들여와 쓰는 것을 이 책은 섀도 AI라고 부른다.</p>
 <p>섀도 AI가 얼마나 퍼져 있는지 보여 주는 수치로 가장 자주 인용되는 것은
@@ -5338,10 +5373,9 @@ negative evaluations regarding their competence and motivation.”라고
 전에 HR 팀 안의 사정부터 같은 기준으로 확인해 두면, 창구의 말에 무게가
 실린다.</p>
 </section>
-<section
-id="ch015.xhtml_디지털-워커-등록이-감시로-들리지-않게-설명하는-일"
+<section id="ch015.xhtml_디지털-워커-등록이-감시로-들리지-않게-설명하는-일"
 class="level2">
-<h2>디지털 워커 등록이 감시로 들리지 않게 설명하는 일</h2>
+<h2>디지털 워커 등록이 감시로 들리지 않게 설명하는 일<a class="anchor" href="#ch015.xhtml_디지털-워커-등록이-감시로-들리지-않게-설명하는-일" aria-label="이 제목 주소">#</a></h2>
 <p>회사가 AI 에이전트를 디지털 워커로 들이기 시작하면 직원이 듣는 말이
 하나 더 생긴다. 에이전트를 등록하고, 소유자를 정하고, 에이전트가 한 일을
 기록한다는 말이다. 이 체계를 설계하는 일은 「디지털 워커의 시대」가
@@ -5402,7 +5436,7 @@ class="level2">
 </section>
 <section id="ch015.xhtml_숨겨-쓰던-ai가-드러난-직원에게-hr이-하는-일"
 class="level2">
-<h2>숨겨 쓰던 AI가 드러난 직원에게 HR이 하는 일</h2>
+<h2>숨겨 쓰던 AI가 드러난 직원에게 HR이 하는 일<a class="anchor" href="#ch015.xhtml_숨겨-쓰던-ai가-드러난-직원에게-hr이-하는-일" aria-label="이 제목 주소">#</a></h2>
 <p>섀도 AI는 언젠가 드러난다. 팀장이 알려 오기도 하고, 정보보호의 점검에
 걸리기도 하고, 직원이 먼저 털어놓기도 한다. 이때 HR이 처음 하는 말이 그
 직원뿐 아니라 옆에서 지켜보는 동료들에게도 신호가 된다.</p>
@@ -5455,10 +5489,9 @@ HR에 가져오는 질문이기도 하다. 신입이 어디까지 AI를 써도 �
 리더십 완성」 17장이 다뤘다. HR 창구가 개인의 질문에 답할 때 기댈 문장은
 그 정책에서 와야 한다.</p>
 </section>
-<section
-id="ch015.xhtml_고용-약속과-공개-원칙의-문장은-누구-이름으로-나가나"
+<section id="ch015.xhtml_고용-약속과-공개-원칙의-문장은-누구-이름으로-나가나"
 class="level2">
-<h2>고용 약속과 공개 원칙의 문장은 누구 이름으로 나가나</h2>
+<h2>고용 약속과 공개 원칙의 문장은 누구 이름으로 나가나<a class="anchor" href="#ch015.xhtml_고용-약속과-공개-원칙의-문장은-누구-이름으로-나가나" aria-label="이 제목 주소">#</a></h2>
 <p>직원이 HR에 묻는 질문 가운데 가장 무거운 것은 결국 “내 일이
 없어지나”다. 이 질문에 대한 답은 HR이 쓸 수 있는 문장과 HR이 서명할 수
 없는 문장으로 갈린다.</p>
@@ -5545,7 +5578,7 @@ HR은 ○월 ○일 이 질문을 경영회의 안건으로 올렸습니다”�
 </section>
 <section id="ch015.xhtml_다음-주에-쓸-도구-직원-질문-다섯과-답할-사람"
 class="level2">
-<h2>다음 주에 쓸 도구: 직원 질문 다섯과 답할 사람</h2>
+<h2>다음 주에 쓸 도구: 직원 질문 다섯과 답할 사람<a class="anchor" href="#ch015.xhtml_다음-주에-쓸-도구-직원-질문-다섯과-답할-사람" aria-label="이 제목 주소">#</a></h2>
 <p>A4 한 장짜리 도구다. 직원이 HR 창구에 물을 것으로 예상되는 질문
 다섯을 적고, 질문마다 네 항목을 채운다. 지금 할 수 있는 답 한 문장, 아직
 답하지 못하는 이유, 답할 사람, 다음 갱신일이다. 질문 다섯은 「이 책의
@@ -5644,7 +5677,7 @@ class="level2">
 정했다.</p>
 <figure>
 <img src="media/media/file26.svg"
-alt="그림 9-2. 직원 질문 다섯과 답할 사람: HR 창구로 들어와 네 칸으로 나뉜다" />
+alt="그림 9-2. 직원 질문 다섯과 답할 사람: HR 창구로 들어와 네 칸으로 나뉜다" loading="lazy" decoding="async" width="1000" height="560" />
 <figcaption aria-hidden="true"><b>그림 9-2.</b> 직원 질문 다섯과 답할 사람: HR
 창구로 들어와 네 칸으로 나뉜다</figcaption>
 </figure>
@@ -5658,13 +5691,12 @@ alt="그림 9-2. 직원 질문 다섯과 답할 사람: HR 창구로 들어와 �
 </section>
 </section>
 <p><span id="ch016.xhtml"></span></p>
-<section
-id="ch016.xhtml_장.-인사-관리-ai-도입이-노사협의회-안건인지-먼저-확인한다"
-class="level1">
-<h1>10장. 인사 관리 AI 도입이 노사협의회 안건인지 먼저 확인한다</h1>
+<section id="ch10"
+class="level1"><span id="ch016.xhtml_장.-인사-관리-ai-도입이-노사협의회-안건인지-먼저-확인한다" class="alias"></span>
+<h1>10장. 인사 관리 AI 도입이 노사협의회 안건인지 먼저 확인한다<a class="anchor" href="#ch10" aria-label="이 제목 주소">#</a></h1>
 <section id="ch016.xhtml_협의-내역을-정부도-갖고-있지-않다"
 class="level2">
-<h2>협의 내역을 정부도 갖고 있지 않다</h2>
+<h2>협의 내역을 정부도 갖고 있지 않다<a class="anchor" href="#ch016.xhtml_협의-내역을-정부도-갖고-있지-않다" aria-label="이 제목 주소">#</a></h2>
 <p>보도에 따르면 고용노동부는 신기술 도입과 관련해 노사협의회에서 협의한
 사항이 제대로 이행되는지 점검하느냐는 질의에 이렇게 답했다. “사업장에서
 협의·의결사항 등의 논의 내역 및 이에 대한 회의록은 신고의무가 없으므로
@@ -5688,7 +5720,7 @@ class="level2">
 있다.</p>
 <figure>
 <img src="media/media/file27.jpg"
-alt="비 오는 오후 긴 회의 테이블 양쪽에 세 사람씩 마주 앉아 있다. 사람마다 앞에 같은 종이 한 장과 물병이 놓여 있고, 창유리에는 빗방울이 맺혀 있다." />
+alt="비 오는 오후 긴 회의 테이블 양쪽에 세 사람씩 마주 앉아 있다. 사람마다 앞에 같은 종이 한 장과 물병이 놓여 있고, 창유리에는 빗방울이 맺혀 있다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 노사협의회 회의에서 회사 쪽 위원과 근로자 쪽 위원이 AI
 도입 계획 한 쪽을 두고 마주 앉는다. 상상으로 그린 장면으로, 특정
 인물이나 조직이 아니다.</figcaption>
@@ -5714,7 +5746,7 @@ alt="비 오는 오후 긴 회의 테이블 양쪽에 세 사람씩 마주 앉�
 </section>
 <section id="ch016.xhtml_근로자참여법-제20조가-협의-사항으로-둔-네-가지"
 class="level2">
-<h2>근로자참여법 제20조가 협의 사항으로 둔 네 가지</h2>
+<h2>근로자참여법 제20조가 협의 사항으로 둔 네 가지<a class="anchor" href="#ch016.xhtml_근로자참여법-제20조가-협의-사항으로-둔-네-가지" aria-label="이 제목 주소">#</a></h2>
 <p>「근로자참여 및 협력증진에 관한 법률」(근로자참여법) 제20조는
 노사협의회가 협의할 사항을 호마다 나열한다. 2026-11 현행 조문 가운데
 인사 관리 AI와 맞닿는 호는 네 개다. 제2호 “근로자의 채용·배치 및
@@ -5739,7 +5771,7 @@ class="level2">
 알아채고 묻는 일은 도구를 들이는 HR이 먼저 할 수 있다.</p>
 <figure>
 <img src="media/media/file28.svg"
-alt="그림 10-1. 협의·교섭·합의의 차이: 누가 마주 앉고, 무엇을 다루고, 법률가는 어떻게 해석하나" />
+alt="그림 10-1. 협의·교섭·합의의 차이: 누가 마주 앉고, 무엇을 다루고, 법률가는 어떻게 해석하나" loading="lazy" decoding="async" width="1000" height="600" />
 <figcaption aria-hidden="true"><b>그림 10-1.</b> 협의·교섭·합의의 차이: 누가
 마주 앉고, 무엇을 다루고, 법률가는 어떻게 해석하나</figcaption>
 </figure>
@@ -5774,7 +5806,7 @@ consultation are associated with better outcomes for workers”라고
 </section>
 <section id="ch016.xhtml_산별-노조-교섭-요구안에-들어간-사전-통보"
 class="level2">
-<h2>산별 노조 교섭 요구안에 들어간 사전 통보</h2>
+<h2>산별 노조 교섭 요구안에 들어간 사전 통보<a class="anchor" href="#ch016.xhtml_산별-노조-교섭-요구안에-들어간-사전-통보" aria-label="이 제목 주소">#</a></h2>
 <p>노사협의회 기록은 비어 있지만, 노동조합 쪽에서는 구체적인 문서가
 나왔다. 보도에 따르면 국내 제조업 산별 노조는 2026년 3월 3일
 정기대의원대회에서 AI 조항을 담은 교섭 요구안을 의결했다(국내 일간지,
@@ -5888,15 +5920,14 @@ AI·사람 상담 성과 비교 금지는 요구할 예정(보도 시점)</td>
 HR이 다루는 인사 관리 AI는 아랫줄에 훨씬 가깝다(「이 책의 추론」).</p>
 <figure>
 <img src="media/media/file29.svg"
-alt="그림 10-2. 2026년 국내 노사의 AI 연표: 3월 산별 노조 요구안부터 8월 말 완성차 임단협까지" />
+alt="그림 10-2. 2026년 국내 노사의 AI 연표: 3월 산별 노조 요구안부터 8월 말 완성차 임단협까지" loading="lazy" decoding="async" width="1000" height="520" />
 <figcaption aria-hidden="true"><b>그림 10-2.</b> 2026년 국내 노사의 AI 연표:
 3월 산별 노조 요구안부터 8월 말 완성차 임단협까지</figcaption>
 </figure>
 </section>
-<section
-id="ch016.xhtml_사무직-ai-에이전트-사용-범위를-노사-협의로-정하자는-노조"
+<section id="ch016.xhtml_사무직-ai-에이전트-사용-범위를-노사-협의로-정하자는-노조"
 class="level2">
-<h2>사무직 AI 에이전트 사용 범위를 노사 협의로 정하자는 노조</h2>
+<h2>사무직 AI 에이전트 사용 범위를 노사 협의로 정하자는 노조<a class="anchor" href="#ch016.xhtml_사무직-ai-에이전트-사용-범위를-노사-협의로-정하자는-노조" aria-label="이 제목 주소">#</a></h2>
 <p>2026년 6월 국내 경제지(국문판과 영문판, 2026-06-25)는 외국계 제조
 기업 한국 법인 노조의 요구를 보도했다. 회사가 사무직에게 제공하는 AI
 에이전트 플랫폼의 사용 범위를 노사 협의로 정하자는 내용이었다. 국문
@@ -5951,10 +5982,9 @@ insecurity,” AI가 노동자 평가나 생산성 분석, 정보 수집에 쓰�
 자리를 회사가 먼저 마련한다면 요구가 교섭 의제로 커지기 전에 대화를
 시작할 수 있다(「이 책의 추론」).</p>
 </section>
-<section
-id="ch016.xhtml_학습용-상담-데이터에-협조하지-않겠다는-고객센터-노조"
+<section id="ch016.xhtml_학습용-상담-데이터에-협조하지-않겠다는-고객센터-노조"
 class="level2">
-<h2>학습용 상담 데이터에 협조하지 않겠다는 고객센터 노조</h2>
+<h2>학습용 상담 데이터에 협조하지 않겠다는 고객센터 노조<a class="anchor" href="#ch016.xhtml_학습용-상담-데이터에-협조하지-않겠다는-고객센터-노조" aria-label="이 제목 주소">#</a></h2>
 <p>국내 경제지(2026-03-18 게재)는 국내 공공기관 고객센터에서 벌어진 일을
 보도했다. 기관이 AI 상담사를 만들려고 학습용 상담 데이터를 모으려 하자
 고객센터 노조가 협조를 거부한 것이다. 기사가 전한 노조의 조건은 “100%
@@ -5998,7 +6028,7 @@ HR과 매우 가깝다. AI를 만들려면 사람이 해 온 일의 기록이 �
 </section>
 <section id="ch016.xhtml_해외-노사가-정한-것은-데이터를-쓰지-않을-곳"
 class="level2">
-<h2>해외 노사가 정한 것은 데이터를 쓰지 않을 곳</h2>
+<h2>해외 노사가 정한 것은 데이터를 쓰지 않을 곳<a class="anchor" href="#ch016.xhtml_해외-노사가-정한-것은-데이터를-쓰지-않을-곳" aria-label="이 제목 주소">#</a></h2>
 <p>해외로 눈을 돌리면 노사가 AI를 두고 실제로 무엇을 협상했는지 보여
 주는 기록이 조금 더 있다. 독일과 노르웨이 통신사 콜센터를 비교한
 연구(Doellgast·Wagner·O’Brady, Transfer, 2023)는 노동자 대표가 원격
@@ -6052,7 +6082,7 @@ from,”이라고 했고, 기사는 노조가 있으면 회사가 AI를 일방�
 </section>
 <section id="ch016.xhtml_노무-담당에게-먼저-묻고-법무로-넘길-것"
 class="level2">
-<h2>노무 담당에게 먼저 묻고 법무로 넘길 것</h2>
+<h2>노무 담당에게 먼저 묻고 법무로 넘길 것<a class="anchor" href="#ch016.xhtml_노무-담당에게-먼저-묻고-법무로-넘길-것" aria-label="이 제목 주소">#</a></h2>
 <p>인사 관리 AI 도입 계획이 생겼을 때 HR은 누구에게 무엇을 먼저 물어야
 할까. 국내 대형 로펌 변호사가 국내 IT 매체에 쓴 칼럼(2026-09-28)이 한
 가지 갈래를 보여 준다. 필자는 AI 도입 결정 자체는 원칙적으로 의무적
@@ -6132,7 +6162,7 @@ class="level2">
 </section>
 <section id="ch016.xhtml_다음-주에-쓸-도구-노사협의회-안건-확인표"
 class="level2">
-<h2>다음 주에 쓸 도구: 노사협의회 안건 확인표</h2>
+<h2>다음 주에 쓸 도구: 노사협의회 안건 확인표<a class="anchor" href="#ch016.xhtml_다음-주에-쓸-도구-노사협의회-안건-확인표" aria-label="이 제목 주소">#</a></h2>
 <p>AI 도입 계획 하나에 한 쪽을 쓰는 표다. 디지털 워커를 두는 계획도 같은
 표로 작성한다. 칸은 여섯 개다.</p>
 <p class="tcap"><b>표 10-2.</b> 노사협의회 안건 확인표 (양식)</p>
@@ -6233,13 +6263,12 @@ with notice requirements for the ‘anticipated use’ of A.I.,” 첨단 장비
 </section>
 </section>
 <p><span id="ch017.xhtml"></span></p>
-<section
-id="ch017.xhtml_장.-팀장들이-들고-온-한-장은-분류해서-다음-분기-안에-회신한다"
-class="level1">
-<h1>11장. 팀장들이 들고 온 한 장은 분류해서 다음 분기 안에 회신한다</h1>
+<section id="ch11"
+class="level1"><span id="ch017.xhtml_장.-팀장들이-들고-온-한-장은-분류해서-다음-분기-안에-회신한다" class="alias"></span>
+<h1>11장. 팀장들이 들고 온 한 장은 분류해서 다음 분기 안에 회신한다<a class="anchor" href="#ch11" aria-label="이 제목 주소">#</a></h1>
 <section id="ch017.xhtml_결정-요청이-쌓이는-hr의-분기-말"
 class="level2">
-<h2>결정 요청이 쌓이는 HR의 분기 말</h2>
+<h2>결정 요청이 쌓이는 HR의 분기 말<a class="anchor" href="#ch017.xhtml_결정-요청이-쌓이는-hr의-분기-말" aria-label="이 제목 주소">#</a></h2>
 <p>현업 팀장이 자기 권한으로 정할 수 없는 결정이 분기 말에 한꺼번에 HR
 책상에 도착하면, HR은 무엇부터 손대야 할까. 그런 결정 요청은 여러
 모양으로 섞여 들어온다. 어떤 도구를 쓸지처럼 IT로 갈 사안, 고지 문구의
@@ -6283,7 +6312,7 @@ data is not the dashboard, it is the decision.”이라고 했다(HRD Canada,
 </section>
 <section id="ch017.xhtml_hr-혼자-다른-부서와-함께-다른-부서로-넘길-사안"
 class="level2">
-<h2>HR 혼자, 다른 부서와 함께, 다른 부서로 넘길 사안</h2>
+<h2>HR 혼자, 다른 부서와 함께, 다른 부서로 넘길 사안<a class="anchor" href="#ch017.xhtml_hr-혼자-다른-부서와-함께-다른-부서로-넘길-사안" aria-label="이 제목 주소">#</a></h2>
 <p>HR로 들어오는 질문의 출처는 크게 셋이다. 첫째는 현업 팀장들이
 분기마다 보내는 한 장이다. 둘째는 현업 팀장들이 AI를 쓰면서 HR에
 가져오는 질문을 이 책이 미리 25개로 정리해 번호를 붙인 것이다. 지원서
@@ -6435,21 +6464,21 @@ IT, 고지 의무의 해석은 법무, 고용 보장 약속은 임원과 노사�
 회의에서 회신 문장까지 바로 적어도 된다.</p>
 <figure>
 <img src="media/media/file30.jpg"
-alt="밤 사무실 회의 테이블 위에 A4 종이들이 세 더미로 나뉘어 있고, 세 사람이 종이를 한 장씩 들고 어느 더미에 놓을지 이야기한다. 열린 노트북 화면에는 흐릿한 표와 작은 금색 점이 보인다." />
+alt="밤 사무실 회의 테이블 위에 A4 종이들이 세 더미로 나뉘어 있고, 세 사람이 종이를 한 장씩 들고 어느 더미에 놓을지 이야기한다. 열린 노트북 화면에는 흐릿한 표와 작은 금색 점이 보인다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 분기 말 분류 회의에서 HR 팀장과 담당자들이 팀장들이
 보낸 한 장을 HR 단독, 공동, 넘길 사안의 세 더미로 나눈다. 상상으로 그린
 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
 </figure>
 <figure>
 <img src="media/media/file31.svg"
-alt="그림 11-1. 한 장 접수 흐름: 도착, 분류, 회신, 상향" />
+alt="그림 11-1. 한 장 접수 흐름: 도착, 분류, 회신, 상향" loading="lazy" decoding="async" width="1000" height="600" />
 <figcaption aria-hidden="true"><b>그림 11-1.</b> 한 장 접수 흐름: 도착, 분류,
 회신, 상향</figcaption>
 </figure>
 </section>
 <section id="ch017.xhtml_정할-사람의-이름을-알려-주는-것도-회신이다"
 class="level2">
-<h2>정할 사람의 이름을 알려 주는 것도 회신이다</h2>
+<h2>정할 사람의 이름을 알려 주는 것도 회신이다<a class="anchor" href="#ch017.xhtml_정할-사람의-이름을-알려-주는-것도-회신이다" aria-label="이 제목 주소">#</a></h2>
 <p>분류를 마치면 회신을 쓴다. 이 책이 회신으로 인정하는 문장은 두
 형태다(「이 책의 제안」). 하나는 결정이다. 예나 아니오, 그리고 이유 한
 줄. 다른 하나는 정할 사람이다. 그 결정을 내릴 사람의 이름과 예상 시기.
@@ -6501,7 +6530,7 @@ class="level2">
 </section>
 <section id="ch017.xhtml_두-분기-동안-답하지-못한-사안이-갈-곳"
 class="level2">
-<h2>두 분기 동안 답하지 못한 사안이 갈 곳</h2>
+<h2>두 분기 동안 답하지 못한 사안이 갈 곳<a class="anchor" href="#ch017.xhtml_두-분기-동안-답하지-못한-사안이-갈-곳" aria-label="이 제목 주소">#</a></h2>
 <p>정할 사람의 이름까지 알려 줬는데 그 사람이 두 분기 동안 정하지 않는
 사안도 생긴다. 보내는 쪽의 규칙대로라면 팀장은 세 번째 분기에 받을
 사람을 한 단계 위로 옮긴다. 「이 책의 제안」은 받는 쪽인 HR이 그보다
@@ -6538,7 +6567,7 @@ class="level2">
 </section>
 <section id="ch017.xhtml_받은-질문을-모아-ai-전략-회의에-들고-가는-hr"
 class="level2">
-<h2>받은 질문을 모아 AI 전략 회의에 들고 가는 HR</h2>
+<h2>받은 질문을 모아 AI 전략 회의에 들고 가는 HR<a class="anchor" href="#ch017.xhtml_받은-질문을-모아-ai-전략-회의에-들고-가는-hr" aria-label="이 제목 주소">#</a></h2>
 <p>한 장을 몇 분기 받다 보면 기록표에 쌓이는 것이 있다. 어느 팀이 무엇을
 물었는지, 어느 부서에서 답이 멈췄는지, 임원에게 올라간 사안이 몇
 건인지다. 이 기록을 1~10장의 처방과 겹쳐 보면 회사의 AI 전환에서 누가
@@ -6561,7 +6590,7 @@ class="level2">
 도구(8장), 사용 범위 방침(9장)이다.</p>
 <figure>
 <img src="media/media/file32.svg"
-alt="그림 11-2. 처방이 받는 쪽에서 모이는 지도: 1~10장의 사안을 다섯 칸에" />
+alt="그림 11-2. 처방이 받는 쪽에서 모이는 지도: 1~10장의 사안을 다섯 칸에" loading="lazy" decoding="async" width="1000" height="638" />
 <figcaption aria-hidden="true"><b>그림 11-2.</b> 처방이 받는 쪽에서 모이는
 지도: 1~10장의 사안을 다섯 칸에</figcaption>
 </figure>
@@ -6625,7 +6654,7 @@ alt="그림 11-2. 처방이 받는 쪽에서 모이는 지도: 1~10장의 사안
 </section>
 <section id="ch017.xhtml_다음-주에-쓸-도구-한-장-접수-기록표"
 class="level2">
-<h2>다음 주에 쓸 도구: 한 장 접수 기록표</h2>
+<h2>다음 주에 쓸 도구: 한 장 접수 기록표<a class="anchor" href="#ch017.xhtml_다음-주에-쓸-도구-한-장-접수-기록표" aria-label="이 제목 주소">#</a></h2>
 <p>받은 사안마다 한 줄을 쓰는 표다. 칸은 여덟 개다.</p>
 <p class="tcap"><b>표 11-2.</b> 한 장 접수 기록표 (양식)</p>
 <div class="tbl"><table style="width:96%;">
@@ -6693,9 +6722,9 @@ class="level2">
 </section>
 </section>
 <p><span id="ch018.xhtml"></span></p>
-<section id="ch018.xhtml_맺음말.-이-책이-찾은-목소리와-찾지-못한-목소리"
-class="level1">
-<h1>맺음말. 이 책이 찾은 목소리와 찾지 못한 목소리</h1>
+<section id="epilogue"
+class="level1"><span id="ch018.xhtml_맺음말.-이-책이-찾은-목소리와-찾지-못한-목소리" class="alias"></span>
+<h1>맺음말. 이 책이 찾은 목소리와 찾지 못한 목소리<a class="anchor" href="#epilogue" aria-label="이 제목 주소">#</a></h1>
 <p>서문에서 말한 빈칸, 팀장들의 질문이 HR에 도착한 뒤의 기준이 없다는 그
 빈칸을 이 책은 얼마나 채웠을까?</p>
 <p>열한 개 장을 지나온 지금, 채운 것과 여전히 빈 것을 나눠 적어 둔다.
@@ -6703,7 +6732,7 @@ class="level1">
 다음에 이 주제를 이어 갈 사람이 어디서 시작하면 되는지 보이게 하려
 한다.</p>
 <section id="ch018.xhtml_인사-담당자-쪽에서-들린-말" class="level2">
-<h2>인사 담당자 쪽에서 들린 말</h2>
+<h2>인사 담당자 쪽에서 들린 말<a class="anchor" href="#ch018.xhtml_인사-담당자-쪽에서-들린-말" aria-label="이 제목 주소">#</a></h2>
 <p>서문에서 밝힌 대로 장마다 배치한 현장 증언은 62건(해외 38, 국내 24),
 노조 요구안·중재 결정·정부 답변·회사 입장 같은 문서는 4건이었다.</p>
 <p>국내 인사 담당자의 목소리는 세 곳에서 들렸다. 이력서 200개를 직접 다
@@ -6726,7 +6755,7 @@ class="level1">
 재료가 될 것이다.</p>
 </section>
 <section id="ch018.xhtml_업무마다-남은-빈칸" class="level2">
-<h2>업무마다 남은 빈칸</h2>
+<h2>업무마다 남은 빈칸<a class="anchor" href="#ch018.xhtml_업무마다-남은-빈칸" aria-label="이 제목 주소">#</a></h2>
 <p>증언 말고도 채우지 못한 것이 있다. 아래 표는 장마다 밝힌 공백을
 업무별로 다시 모은 것이다.</p>
 <p class="tcap"><b>표 E-1.</b> 업무별로 찾은 근거와 찾지 못한 근거</p>
@@ -6820,7 +6849,7 @@ HR 업무에 실제로 들어온 국내 공개 사례도 없었다. 2장의 직�
 요구는 노조 쪽 요구까지만 보도됐다.</p>
 </section>
 <section id="ch018.xhtml_국내-자료가-멈춘-곳" class="level2">
-<h2>국내 자료가 멈춘 곳</h2>
+<h2>국내 자료가 멈춘 곳<a class="anchor" href="#ch018.xhtml_국내-자료가-멈춘-곳" aria-label="이 제목 주소">#</a></h2>
 <p>국내 자료는 여러 곳에서 계획이나 보도 단계에 멈춰 있다. 고용노동부는
 채용 분야 AI 활용 가이드라인을 마련하겠다고 밝혔지만 2026-11 기준으로
 최종본 공개를 확인하지 못했다. 개인정보보호위원회의 생성형 AI 안내서는
@@ -6838,7 +6867,7 @@ HR 업무에 실제로 들어온 국내 공개 사례도 없었다. 2장의 직�
 증언을 읽을 때 이런 쏠림도 함께 감안해 주기를 바란다.</p>
 </section>
 <section id="ch018.xhtml_다음-근거는-hr-팀의-기록" class="level2">
-<h2>다음 근거는 HR 팀의 기록</h2>
+<h2>다음 근거는 HR 팀의 기록<a class="anchor" href="#ch018.xhtml_다음-근거는-hr-팀의-기록" aria-label="이 제목 주소">#</a></h2>
 <p>이 책의 처방 가운데 상당수는 「이 책의 제안」으로 표시되어 있다.
 재검토 표본 20건, 문의 답변 근거표 20행, AI를 뺀 15분 과제, 한 장 접수
 기록표의 회신 두 줄 같은 숫자는 어느 연구에서도 오지 않았다. 이 숫자들이
@@ -6855,18 +6884,18 @@ HR 업무에 실제로 들어온 국내 공개 사례도 없었다. 2장의 직�
 </section>
 </section>
 <p><span id="ch019.xhtml"></span></p>
-<section id="ch019.xhtml_부록" class="level1">
-<h1>부록</h1>
-<section id="ch019.xhtml_부록-a.-도구-11개와-한-달-작성-시간"
-class="level2">
-<h2>부록 A. 도구 11개와 한 달 작성 시간</h2>
+<section id="appendix" class="level1"><span id="ch019.xhtml_부록" class="alias"></span>
+<h1>부록<a class="anchor" href="#appendix" aria-label="이 제목 주소">#</a></h1>
+<section id="appendix-a"
+class="level2"><span id="ch019.xhtml_부록-a.-도구-11개와-한-달-작성-시간" class="alias"></span>
+<h2>부록 A. 도구 11개와 한 달 작성 시간<a class="anchor" href="#appendix-a" aria-label="이 제목 주소">#</a></h2>
 <p>1장부터 11장까지 장 끝에 둔 도구를 한곳에 모았다. 먼저 11개 도구의
 쓰는 법과 시간을 한 표로 정리하고, 이어서 한 달 작성 시간 계산표와
 담당자 쪽 시간을 역할별로 나눈 표를 싣는다. 도구의 시간, 상한, 주기,
 건수 가정은 모두 「이 책의 제안」이며, 합계는 이 책의 계산일 뿐 실제 HR
 팀에서 측정한 값이 아니다.</p>
 <section id="ch019.xhtml_도구-11개-한눈에" class="level3">
-<h3>도구 11개 한눈에</h3>
+<h3>도구 11개 한눈에<a class="anchor" href="#ch019.xhtml_도구-11개-한눈에" aria-label="이 제목 주소">#</a></h3>
 <p class="tcap"><b>표 A-1.</b> 도구 11개의 쓰는 법과 시간</p>
 <div class="tbl"><table style="width:99%;">
 <colgroup>
@@ -7011,7 +7040,7 @@ class="level2">
 </table></div>
 </section>
 <section id="ch019.xhtml_한-달-작성-시간-계산표" class="level3">
-<h3>한 달 작성 시간 계산표</h3>
+<h3>한 달 작성 시간 계산표<a class="anchor" href="#ch019.xhtml_한-달-작성-시간-계산표" aria-label="이 제목 주소">#</a></h3>
 <p>분기에 한 번 쓰는 도구는 작성 시간을 3으로, 반기에 한 번 쓰는 도구는
 6으로 나눠 한 달 값으로 환산했다. 2장 표의 첫 작성 60분과 4장의 도입 전
 쌍 시험 120분은 처음 한 번만 드는 시간이라 월 환산에서 뺐고, 7장의 1 FTE
@@ -7152,7 +7181,7 @@ class="level2">
 </section>
 <section id="ch019.xhtml_담당자-쪽-시간을-역할별로-나누면"
 class="level3">
-<h3>담당자 쪽 시간을 역할별로 나누면</h3>
+<h3>담당자 쪽 시간을 역할별로 나누면<a class="anchor" href="#ch019.xhtml_담당자-쪽-시간을-역할별로-나누면" aria-label="이 제목 주소">#</a></h3>
 <p>담당자 쪽 411분은 한 사람이 혼자 쓰는 시간이 아니다. 아래 표처럼
 역할마다 나뉜다.</p>
 <p class="tcap"><b>표 A-3.</b> 담당자 쪽 한 달 작성 시간의 역할별 합 (이 책의
@@ -7207,9 +7236,9 @@ class="level3">
 보내는 팀이 적은 회사라면 이 줄이 가장 먼저 줄어든다.</p>
 </section>
 </section>
-<section id="ch019.xhtml_부록-b.-hr로-오는-질문과-받는-장"
-class="level2">
-<h2>부록 B. HR로 오는 질문과 받는 장</h2>
+<section id="appendix-b"
+class="level2"><span id="ch019.xhtml_부록-b.-hr로-오는-질문과-받는-장" class="alias"></span>
+<h2>부록 B. HR로 오는 질문과 받는 장<a class="anchor" href="#appendix-b" aria-label="이 제목 주소">#</a></h2>
 <p>11장의 표 11-1에서는 질문을 받는 장 순서로 묶었다. 여기서는 같은
 질문을 번호 순서대로 펼치고, 장마다 무엇이 남는지를 함께 정리한다.
 Q1~Q25는 현업 팀장들이 AI를 쓰면서 HR에 가져오는 질문을 이 책이 25개로
@@ -7483,7 +7512,7 @@ Q1~Q25는 현업 팀장들이 AI를 쓰면서 HR에 가져오는 질문을 이 �
 가운데 근거가 없어 남은 것은 맺음말의 표 E-1에도 모았다. “가리킴”으로 둔
 2개는 따로 답하지 않고 앞 책으로 안내했다.</p>
 <section id="ch019.xhtml_앞-책을-가리킨-자리" class="level3">
-<h3>앞 책을 가리킨 자리</h3>
+<h3>앞 책을 가리킨 자리<a class="anchor" href="#ch019.xhtml_앞-책을-가리킨-자리" aria-label="이 제목 주소">#</a></h3>
 <p>이 책에서 앞 책의 장을 가리킨 곳을 책별로 모았다. 앞 책을 함께
 읽는다면 이 목록이 길잡이가 된다.</p>
 <p class="tcap"><b>표 B-3.</b> 앞 책의 장과 그 장을 가리킨 이 책의 장</p>
@@ -7585,8 +7614,8 @@ Q1~Q25는 현업 팀장들이 AI를 쓰면서 HR에 가져오는 질문을 이 �
 </table></div>
 </section>
 </section>
-<section id="ch019.xhtml_부록-c.-참고문헌" class="level2">
-<h2>부록 C. 참고문헌</h2>
+<section id="appendix-c" class="level2"><span id="ch019.xhtml_부록-c.-참고문헌" class="alias"></span>
+<h2>부록 C. 참고문헌<a class="anchor" href="#appendix-c" aria-label="이 제목 주소">#</a></h2>
 <p>본문과 표에서 인용한 출처만 모았다. 같은 출처는 한 번만 적었다.
 갈래마다 처음 인용한 장의 순서로 적었고, 끝에 인용한 장을 붙였다. 출처
 성격은 대괄호로 적었다. [논문]은 동료 심사를 거쳐 게재된 연구,
@@ -7606,10 +7635,11 @@ Q1~Q25는 현업 팀장들이 AI를 쓰면서 HR에 가져오는 질문을 이 �
 회사·인물·매체 이름이 드러날 수 있는 주소와 제목은 싣지 않는다(출처 표기
 생략: 실명 일반화 원칙). 정부 부처·국가기관의 자료와 법령, 국내 학술
 논문은 이름을 그대로 적었다. 저자의 앞선 책은 C-5에 따로 모았다.</p>
+<p class="cite-how"><b>인용하는 법</b><br />김상기, 『디지털 워커를 맞이하는 HR: 자기 일을 AI와 나누고 회사의 전환을 받아 내는 법』, v1.1.1, 2026-12-09.<br />장을 가리킬 때는 주소 끝에 <code>#ch03</code>처럼 장 번호를 붙이고, 참고문헌 항목은 <code>#ref-20</code>처럼 번호를 붙인다.</p>
 <section id="ch019.xhtml_c-1.-연구" class="level3">
-<h3>C-1. 연구</h3>
+<h3>C-1. 연구<a class="anchor" href="#ch019.xhtml_c-1.-연구" aria-label="이 제목 주소">#</a></h3>
 <ol type="1">
-<li>Humlum, A., Vestergaard, E. Large Language Models, Small Labor
+<li id="ref-1">Humlum, A., Vestergaard, E. Large Language Models, Small Labor
 Market Effects(2026-03 개정판 제목 Still Waters, Rapid Currents: Early
 Labor Market Transformation under Generative AI). NBER Working Paper
 33777, 2025-05(BFI Working Paper 2025-56, 2025-05-09판), 개정
@@ -7618,176 +7648,176 @@ Labor Market Transformation under Generative AI). NBER Working Paper
 href="https://bfi.uchicago.edu/wp-content/uploads/2025/04/BFI_WP_2025-56-3.pdf"
 class="uri" rel="noopener noreferrer" target="_blank">https://bfi.uchicago.edu/wp-content/uploads/2025/04/BFI_WP_2025-56-3.pdf</a>.
 [작업논문] (1·7·8장)</li>
-<li>Ali, D., Rodríguez Velázquez, M. J., Horta Ribeiro, M., Liao, V.,
+<li id="ref-2">Ali, D., Rodríguez Velázquez, M. J., Horta Ribeiro, M., Liao, V.,
 Papakyriakopoulos, O. AI Adoption Across a Multinational Workforce:
 Sociotechnical Conditions for GenAI Acceptance in Human Resources. arXiv
 2606.17887, 2026-06-16. <a href="https://arxiv.org/abs/2606.17887"
 class="uri" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2606.17887</a>. [작업논문] (2장)</li>
-<li>Dutta, D., Mishra, S. K., Tyagi, D. Augmented employee voice and
+<li id="ref-3">Dutta, D., Mishra, S. K., Tyagi, D. Augmented employee voice and
 employee engagement using artificial intelligence-enabled chatbots: a
 field study. The International Journal of Human Resource Management,
 2022-06-16 온라인. <a
 href="https://doi.org/10.1080/09585192.2022.2085525"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1080/09585192.2022.2085525</a>. [논문]
 (2장)</li>
-<li>Harmat, V. The application of the sensemaking perspective for the
+<li id="ref-4">Harmat, V. The application of the sensemaking perspective for the
 examination of employees’ behavioural responses to the HR chatbot.
 Organizacija 56(3): 233-246, 2023-08-01. <a
 href="https://doi.org/10.2478/orga-2023-0016"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.2478/orga-2023-0016</a>. [논문]
 (2장)</li>
-<li>Dell’Acqua, F. Falling Asleep at the Wheel: Human/AI Collaboration
+<li id="ref-5">Dell’Acqua, F. Falling Asleep at the Wheel: Human/AI Collaboration
 in a Field Experiment on HR Recruiters. Harvard Business School
 Laboratory for Innovation Science 작업논문(미게재), 2022(PDF
 2022-07-19). <a
 href="https://www.dropbox.com/scl/fi/c5jdi146erky69csa8gha/Falling_Asleep_at_the_Wheel.pdf?rlkey=ss4vh6bsgzf52xiba8ffx0onc&amp;dl=0"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.dropbox.com/scl/fi/c5jdi146erky69csa8gha/Falling_Asleep_at_the_Wheel.pdf?rlkey=ss4vh6bsgzf52xiba8ffx0onc&amp;dl=0</a>.
 [작업논문] (4장)</li>
-<li>Wilson, K., Caliskan, A. Gender, Race, and Intersectional Bias in
+<li id="ref-6">Wilson, K., Caliskan, A. Gender, Race, and Intersectional Bias in
 Resume Screening via Language Model Retrieval. Proceedings of the
 AAAI/ACM Conference on AI, Ethics, and Society 7: 1578-1590, 2024-10-16.
 성별 결과는 arXiv 2407.20371 v3(2026-08-30)의 정오(2026-08-29)로 바뀌어
 본문에서 쓰지 않았다. <a href="https://doi.org/10.1609/aies.v7i1.31748"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1609/aies.v7i1.31748</a>. [논문]
 (4장)</li>
-<li>Rozado, D. Gender and Positional Biases in LLM-Based Hiring
+<li id="ref-7">Rozado, D. Gender and Positional Biases in LLM-Based Hiring
 Decisions: Evidence from Comparative CV/Résumé Evaluations. PeerJ
 Computer Science 12: e3628, 2026-02-17. 제시 순서 수치는 프리프린트
 arXiv 2505.17049 v2(2025-05-27) 본문 기준. <a
 href="https://doi.org/10.7717/peerj-cs.3628"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.7717/peerj-cs.3628</a>. [논문] (4장)</li>
-<li>Armstrong, L., Liu, A., MacNeil, S., Metaxa, D. The Silicon Ceiling:
+<li id="ref-8">Armstrong, L., Liu, A., MacNeil, S., Metaxa, D. The Silicon Ceiling:
 Auditing GPT’s Race and Gender Biases in Hiring. EAAMO ’24: 1-18,
 2024-10-29. <a href="https://doi.org/10.1145/3689904.3694699"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1145/3689904.3694699</a>. [논문]
 (4장)</li>
-<li>Fabris, A., Baranowska, N., Dennis, M. J., Graus, D., Hacker, P.,
+<li id="ref-9">Fabris, A., Baranowska, N., Dennis, M. J., Graus, D., Hacker, P.,
 Saldivar, J., Zuiderveen Borgesius, F., Biega, A. J. Fairness and Bias
 in Algorithmic Hiring: A Multidisciplinary Survey. ACM Transactions on
 Intelligent Systems and Technology 16(1): 1-54, 2025-01-03. <a
 href="https://doi.org/10.1145/3696457"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1145/3696457</a>. [논문] (4장)</li>
-<li>Wright, L., Muenster, R. M., Vecchione, B., Qu, T., Cai, P., Smith,
+<li id="ref-10">Wright, L., Muenster, R. M., Vecchione, B., Qu, T., Cai, P., Smith,
 A., COMM/INFO 2450 Student Investigators, Metcalf, J., Matias, J. N.
 Null Compliance: NYC Local Law 144 and the Challenges of Algorithm
 Accountability. FAccT ’24: 1701-1713, 2024-06-03. <a
 href="https://doi.org/10.1145/3630106.3658998"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1145/3630106.3658998</a>. [논문]
 (4장)</li>
-<li>Groves, L., Metcalf, J., Kennedy, A., Vecchione, B., Strait, A.
+<li id="ref-11">Groves, L., Metcalf, J., Kennedy, A., Vecchione, B., Strait, A.
 Auditing Work: Exploring the New York City algorithmic bias audit
 regime. FAccT ’24: 1107-1120, 2024-06-03. <a
 href="https://doi.org/10.1145/3630106.3658959"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1145/3630106.3658959</a>. [논문]
 (4장)</li>
-<li>Raghavan, M., Barocas, S., Kleinberg, J., Levy, K. Mitigating Bias
+<li id="ref-12">Raghavan, M., Barocas, S., Kleinberg, J., Levy, K. Mitigating Bias
 in Algorithmic Hiring: Evaluating Claims and Practices. FAT* ’20, 2020.
 <a href="https://doi.org/10.1145/3351095.3372828"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1145/3351095.3372828</a>. [논문]
 (4장)</li>
-<li>Wiles, E., Munyikwa, Z., Horton, J. J. Algorithmic Writing
+<li id="ref-13">Wiles, E., Munyikwa, Z., Horton, J. J. Algorithmic Writing
 Assistance on Jobseekers’ Resumes Increases Hires. Management Science
 71(12): 10144-10164, 2025-12(작업논문 NBER w30886, 2023-01, 개정
 2023-10). <a href="https://doi.org/10.1287/mnsc.2024.04528"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1287/mnsc.2024.04528</a>. [논문, 생성형
 AI 이전] (5장)</li>
-<li>Galdin, A., Silbert, J. Making Talk Cheap: Generative AI and Labor
+<li id="ref-14">Galdin, A., Silbert, J. Making Talk Cheap: Generative AI and Labor
 Market Signaling. arXiv 2511.08785, 2025-11-11. <a
 href="https://arxiv.org/abs/2511.08785"
 class="uri" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2511.08785</a>. [작업논문] (5장)</li>
-<li>Cui, J., Dias, G., Ye, J. Signaling in the Age of AI: Evidence from
+<li id="ref-15">Cui, J., Dias, G., Ye, J. Signaling in the Age of AI: Evidence from
 Cover Letters. arXiv 2509.25054 v3, 2026-11-10(v1 2025-09-29). <a
 href="https://arxiv.org/abs/2509.25054"
 class="uri" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2509.25054</a>. [작업논문] (5장)</li>
-<li>김재철, 정다정, 강민균, 정지우, 허창구. 채용시장의 뉴노멀, 비대면
+<li id="ref-16">김재철, 정다정, 강민균, 정지우, 허창구. 채용시장의 뉴노멀, 비대면
 면접에서 투명성과 경고메시지의 활용: 지원자 반응 및 응답왜곡에 미치는
 영향. 한국심리학회지: 산업 및 조직 35(2): 155-185, 2022-05-31. <a
 href="https://doi.org/10.24230/kjiop.v35i2.155-185"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.24230/kjiop.v35i2.155-185</a>. [논문]
 (5장)</li>
-<li>정예슬, 박지영. 채용 과정에서 인공지능 기술 적용이 조직 매력도에
+<li id="ref-17">정예슬, 박지영. 채용 과정에서 인공지능 기술 적용이 조직 매력도에
 미치는 영향: 언제 왜 조직 매력도를 향상시키는가? 한국심리학회지: 산업 및
 조직 36(4): 611-642, 2023. <a
 href="https://doi.org/10.24230/kjiop.v36i4.611-642"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.24230/kjiop.v36i4.611-642</a>. [논문]
 (5장)</li>
-<li>(제1저자 미확인), 원동욱, 강신형, 박지성. AI 채용시스템과 공정성
+<li id="ref-18">(제1저자 미확인), 원동욱, 강신형, 박지성. AI 채용시스템과 공정성
 인식: 최신 연구 리뷰와 향후 연구 과제. 아태비즈니스연구 16(2): 227-256,
 2025-06-30. <a href="https://doi.org/10.32599/apjb.16.2.202506.227"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.32599/apjb.16.2.202506.227</a>. [논문,
 리뷰 요약 경유] (5장)</li>
-<li>Jabarian, B., Henkel, L. Voice AI in Firms: A Natural Field
+<li id="ref-19">Jabarian, B., Henkel, L. Voice AI in Firms: A Natural Field
 Experiment on Automated Job Interviews. arXiv 2607.28222 v2,
 2026-09-11(v1 2026-07-30, 두 판 수치 같음). <a
 href="https://arxiv.org/abs/2607.28222"
 class="uri" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2607.28222</a>. [작업논문] (5장)</li>
-<li>Wan, Y., Pu, G., Sun, J., Garimella, A., Chang, K.-W., Peng, N.
+<li id="ref-20">Wan, Y., Pu, G., Sun, J., Garimella, A., Chang, K.-W., Peng, N.
 “Kelly is a Warm Person, Joseph is a Role Model”: Gender Biases in
 LLM-Generated Reference Letters. Findings of EMNLP 2023. arXiv
 2310.09219 v5, 2023-12-01. <a href="https://arxiv.org/abs/2310.09219"
 class="uri" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2310.09219</a>. [논문] (6장)</li>
-<li>Newman, D. T., Fast, N. J., Harmon, D. J. When eliminating bias
+<li id="ref-21">Newman, D. T., Fast, N. J., Harmon, D. J. When eliminating bias
 isn’t fair: Algorithmic reductionism and procedural justice in human
 resource decisions. Organizational Behavior and Human Decision Processes
 160: 149-167, 2020-09. <a
 href="https://doi.org/10.1016/j.obhdp.2020.03.008"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.obhdp.2020.03.008</a>. [논문,
 생성형 AI 이전] (6장)</li>
-<li>Kellogg, K. C., Valentine, M. A., Christin, A. Algorithms at Work:
+<li id="ref-22">Kellogg, K. C., Valentine, M. A., Christin, A. Algorithms at Work:
 The New Contested Terrain of Control. Academy of Management Annals
 14(1): 366-410, 2020-01. <a
 href="https://doi.org/10.5465/annals.2018.0174"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.5465/annals.2018.0174</a>. [논문, 생성형
 AI 이전] (6·10장)</li>
-<li>Autor, D. H., Levy, F., Murnane, R. J. The Skill Content of Recent
+<li id="ref-23">Autor, D. H., Levy, F., Murnane, R. J. The Skill Content of Recent
 Technological Change: An Empirical Exploration. The Quarterly Journal of
 Economics 118(4): 1279-1333, 2003-11. <a
 href="https://doi.org/10.1162/003355303322552801"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1162/003355303322552801</a>. [논문]
 (7장)</li>
-<li>Eloundou, T., Manning, S., Mishkin, P., Rock, D. GPTs are GPTs:
+<li id="ref-24">Eloundou, T., Manning, S., Mishkin, P., Rock, D. GPTs are GPTs:
 Labor market impact potential of LLMs. Science 384(6702): 1306-1308,
 2024-06-21(작업논문판 arXiv 2303.10130 v5, 2023-08-21). 본문의 80%·19%는
 2023 작업논문판, 1.8%·46% 남짓은 Science 판 수치. <a
 href="https://doi.org/10.1126/science.adj0998"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1126/science.adj0998</a>. [논문]
 (7장)</li>
-<li>Acemoglu, D., Autor, D., Hazell, J., Restrepo, P. Artificial
+<li id="ref-25">Acemoglu, D., Autor, D., Hazell, J., Restrepo, P. Artificial
 Intelligence and Jobs: Evidence from Online Vacancies. Journal of Labor
 Economics 40(S1): S293-S340, 2022-04(작업논문 NBER w28257). <a
 href="https://doi.org/10.1086/718327"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1086/718327</a>. [논문, 생성형 AI 이전]
 (7장)</li>
-<li>Brynjolfsson, E., Chandar, B., Chen, R. Canaries in the Coal Mine?
+<li id="ref-26">Brynjolfsson, E., Chandar, B., Chen, R. Canaries in the Coal Mine?
 Six Facts about the Recent Employment Effects of Artificial
 Intelligence. 스탠퍼드 디지털경제연구소 작업논문, 2026-08-12판(첫 판
 2025-08). [작업논문] (7장)</li>
-<li>Kirkpatrick, D. L. Techniques for evaluating training programs.
+<li id="ref-27">Kirkpatrick, D. L. Techniques for evaluating training programs.
 Journal of the American Society of Training Directors 13(11)~14(1),
 1959~1960(4회 연재). 원문 미열람, Alliger 외(1997) 초록으로 간접 확인.
 [논문, 원문 미열람] (8장)</li>
-<li>Alliger, Tannenbaum, Bennett, Traver, Shotland. A Meta-Analysis of
+<li id="ref-28">Alliger, Tannenbaum, Bennett, Traver, Shotland. A Meta-Analysis of
 the Relations Among Training Criteria. Personnel Psychology 50(2):
 341-358, 1997. <a
 href="https://doi.org/10.1111/j.1744-6570.1997.tb00911.x"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1111/j.1744-6570.1997.tb00911.x</a>.
 [논문] (8장)</li>
-<li>Arthur, Bennett, Edens, Bell. Effectiveness of training in
+<li id="ref-29">Arthur, Bennett, Edens, Bell. Effectiveness of training in
 organizations: A meta-analysis of design and evaluation features.
 Journal of Applied Psychology 88(2): 234-245, 2003. <a
 href="https://doi.org/10.1037/0021-9010.88.2.234"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1037/0021-9010.88.2.234</a>. [논문]
 (8장)</li>
-<li>Saks, Belcourt. An investigation of training activities and transfer
+<li id="ref-30">Saks, Belcourt. An investigation of training activities and transfer
 of training in organizations. Human Resource Management 45(4): 629-648,
 2006. <a href="https://doi.org/10.1002/hrm.20135"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/hrm.20135</a>. [논문] (8장)</li>
-<li>Blume, Ford, Baldwin, Huang. Transfer of Training: A Meta-Analytic
+<li id="ref-31">Blume, Ford, Baldwin, Huang. Transfer of Training: A Meta-Analytic
 Review. Journal of Management 36(4): 1065-1105, 2010(온라인 2009-12-16).
 <a href="https://doi.org/10.1177/0149206309352880"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1177/0149206309352880</a>. [논문]
 (8장)</li>
-<li>Wiles, E., Krayer, L., Abbadi, M., Awasthi, U., Kennedy, R.,
+<li id="ref-32">Wiles, E., Krayer, L., Abbadi, M., Awasthi, U., Kennedy, R.,
 Mishkin, P., Sack, D., Candelon, F. Generative AI and the temporary
 upskilling of knowledge workers. Nature Human Behaviour, 2026-10-26
 온라인(권호 미배정). <a
@@ -7803,14 +7833,14 @@ class="uri" rel="noopener noreferrer" target="_blank">https://emmawiles.github.i
 href="https://www.bcg.com/publications/2024/gen-ai-increases-productivity-and-expands-capabilities"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.bcg.com/publications/2024/gen-ai-increases-productivity-and-expands-capabilities</a>.
 [논문, 수치는 작업논문판, 자문사·벤더 소속 저자 포함] (8장)</li>
-<li>Shen, J. H., Tamkin, A. How AI Impacts Skill Formation. arXiv
+<li id="ref-33">Shen, J. H., Tamkin, A. How AI Impacts Skill Formation. arXiv
 2601.20245, v1 2026-01-28, v2 2026-02-01. <a
 href="https://arxiv.org/abs/2601.20245"
 class="uri" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2601.20245</a>. 연구 블로그 요약 <a
 href="https://www.anthropic.com/research/AI-assistance-coding-skills"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.anthropic.com/research/AI-assistance-coding-skills</a>,
 2026-01-29. [작업논문, 벤더 소속 저자] (8장)</li>
-<li>Dell’Acqua, F., McFowland III, E., Mollick, E., Lifshitz, H.,
+<li id="ref-34">Dell’Acqua, F., McFowland III, E., Mollick, E., Lifshitz, H.,
 Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., Lakhani, K. R.
 Navigating the Jagged Technological Frontier: Field Experimental
 Evidence of the Effects of Artificial Intelligence on Knowledge Worker
@@ -7820,64 +7850,64 @@ Productivity and Quality. Organization Science 37(2): 403-423,
 href="https://doi.org/10.1287/orsc.2025.21838"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1287/orsc.2025.21838</a>. [논문]
 (8장)</li>
-<li>Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S.,
+<li id="ref-35">Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S.,
 Banks, R., Wilson, N. The Impact of Generative AI on Critical Thinking:
 Self-Reported Reductions in Cognitive Effort and Confidence Effects From
 a Survey of Knowledge Workers. CHI 2025, 2025-04-25. <a
 href="https://doi.org/10.1145/3706598.3713778"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1145/3706598.3713778</a>. [논문, 벤더
 소속 저자 포함] (8장)</li>
-<li>Contractor, Reyes. Experimental Evidence on the Learning Impact of
+<li id="ref-36">Contractor, Reyes. Experimental Evidence on the Learning Impact of
 Generative AI. arXiv 2607.08849 v2, 2026-10-04(v1 2026-07-09). <a
 href="https://arxiv.org/abs/2607.08849"
 class="uri" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2607.08849</a>. [작업논문] (8장)</li>
-<li>Fan 외. Beware of metacognitive laziness: Effects of generative
+<li id="ref-37">Fan 외. Beware of metacognitive laziness: Effects of generative
 artificial intelligence on learning motivation, processes, and
 performance. British Journal of Educational Technology, 2024-12-10. <a
 href="https://doi.org/10.1111/bjet.13544"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1111/bjet.13544</a>. [논문] (8장)</li>
-<li>Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., Mariman,
+<li id="ref-38">Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., Mariman,
 R. Generative AI without guardrails can harm learning: Evidence from
 high school mathematics. PNAS 122(26): e2422633122, 2025-06-25(정오표
 2025-08-26). <a href="https://doi.org/10.1073/pnas.2422633122"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1073/pnas.2422633122</a>. [논문]
 (8장)</li>
-<li>Budzyń, K. 외(교신 Romańczyk, M.). Endoscopist deskilling risk after
+<li id="ref-39">Budzyń, K. 외(교신 Romańczyk, M.). Endoscopist deskilling risk after
 exposure to artificial intelligence in colonoscopy: a multicentre,
 observational study. The Lancet Gastroenterology &amp; Hepatology
 10(10): 896-903, 2025-10(온라인 2025-08-12). <a
 href="https://doi.org/10.1016/S2468-1253(25)00133-5"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/S2468-1253(25)00133-5</a>. [논문]
 (8장)</li>
-<li>Pedersen, T. A., Mori, Y., Botteri, E. 외. Learning and deskilling
+<li id="ref-40">Pedersen, T. A., Mori, Y., Botteri, E. 외. Learning and deskilling
 effects of artificial intelligence in colonoscopy among endoscopists
 with different levels of experience: a pragmatic, prospective trial.
 Endoscopy 58(9): 1003-1014, 2026-09(온라인 2026-06-03). <a
 href="https://doi.org/10.1055/a-2858-7084"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1055/a-2858-7084</a>. 공개 접근(CC BY
 4.0), 초록 기준. [논문] (8장)</li>
-<li>Brynjolfsson, E., Li, D., Raymond, L. Generative AI at Work. The
+<li id="ref-41">Brynjolfsson, E., Li, D., Raymond, L. Generative AI at Work. The
 Quarterly Journal of Economics 140(2): 889-942, 2025-02-04. <a
 href="https://doi.org/10.1093/qje/qjae044"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1093/qje/qjae044</a>. [논문] (8장)</li>
-<li>Cui, Demirer, Jaffe, Musolff, Peng, Salz. The Effects of Generative
+<li id="ref-42">Cui, Demirer, Jaffe, Musolff, Peng, Salz. The Effects of Generative
 AI on High-Skilled Work: Evidence from Three Field Experiments with
 Software Developers. 작업논문, 2025-06판. AEA RCT Registry
 AEARCTR-0014530. <a
 href="https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf</a>.
 [작업논문, 벤더 소속 저자 포함] (8장)</li>
-<li>Beane. Shadow Learning: Building Robotic Surgical Skill When
+<li id="ref-43">Beane. Shadow Learning: Building Robotic Surgical Skill When
 Approved Means Fail. Administrative Science Quarterly, 2019(온라인
 2018-01-09). <a href="https://doi.org/10.1177/0001839217751692"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1177/0001839217751692</a>. [논문, 생성형
 AI 이전] (8장)</li>
-<li>Reif, J. A., Larrick, R. P., Soll, J. B. Evidence of a social
+<li id="ref-44">Reif, J. A., Larrick, R. P., Soll, J. B. Evidence of a social
 evaluation penalty for using AI. PNAS 122(19): e2426766122, 2025-05-08.
 <a href="https://doi.org/10.1073/pnas.2426766122"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1073/pnas.2426766122</a>. [논문]
 (9장)</li>
-<li>Doellgast, V., Wagner, I., O’Brady, S. Negotiating limits on
+<li id="ref-45">Doellgast, V., Wagner, I., O’Brady, S. Negotiating limits on
 algorithmic management in digitalised services: cases from Germany and
 Norway. Transfer: European Review of Labour and Research 29(1): 105-120,
 2023(온라인 2022-12-23). 영상 감시·음성 분석 제한 내용은 연구자 소속
@@ -7888,22 +7918,22 @@ AI 이전] (10장)</li>
 </ol>
 </section>
 <section id="ch019.xhtml_c-2.-조사통계공식-문서판결규정" class="level3">
-<h3>C-2. 조사·통계·공식 문서·판결·규정</h3>
+<h3>C-2. 조사·통계·공식 문서·판결·규정<a class="anchor" href="#ch019.xhtml_c-2.-조사통계공식-문서판결규정" aria-label="이 제목 주소">#</a></h3>
 <ol start="46" type="1">
-<li>Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A.,
+<li id="ref-46">Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A.,
 Nafradi, B., Rosłaniec, K., Troszyński, M. Generative AI and Jobs: A
 Refined Global Index of Occupational Exposure. ILO Working Paper 140,
 2025-05-20. <a href="https://doi.org/10.54394/HETP0387"
 class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.54394/HETP0387</a>. [1차, 국제기구]
 (1·7장)</li>
-<li>고용노동부·한국고용정보원. 「2025년 기업 채용동향조사」 AI 채용 결과
+<li id="ref-47">고용노동부·한국고용정보원. 「2025년 기업 채용동향조사」 AI 채용 결과
 보도자료 “인공지능(AI) 활용한 채용도 똑똑하고 공정하게!”,
 2025-11-28(조사 2025-08-01~09-01, 매출 500대 기업 응답 396곳, 「채용분야
 인공지능 활용 가이드라인」 마련 계획 포함). <a
 href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18662"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18662</a>.
 [1차] (1·3·5장)</li>
-<li>SHRM. The State of AI in HR 2026. 2026-03-31(조사 2025-12, 표본은
+<li id="ref-48">SHRM. The State of AI in HR 2026. 2026-03-31(조사 2025-12, 표본은
 서론 1,908명·방법론 1,722명으로 엇갈림, 가중치 없음). <a
 href="https://www.shrm.org/topics-tools/research/state-of-ai-hr-2026"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.shrm.org/topics-tools/research/state-of-ai-hr-2026</a>.
@@ -7912,11 +7942,11 @@ class="uri" rel="noopener noreferrer" target="_blank">https://www.shrm.org/topic
 href="https://www.shrm.org/executive-network/insights/state-of-ai-hr-2026-5-critical-insights-chros"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.shrm.org/executive-network/insights/state-of-ai-hr-2026-5-critical-insights-chros</a>.
 [1차, 직무 협회] (1·8·11장)</li>
-<li>개인정보 보호법 제37조의2(자동화된 결정에 대한 정보주체의 권리 등),
+<li id="ref-49">개인정보 보호법 제37조의2(자동화된 결정에 대한 정보주체의 권리 등),
 2024-03-15 시행. 시행령 제44조의3, 법 제75조 제2항 제24호 함께 대조.
 2026-11 현행 기준. 국가법령정보센터 <a href="https://www.law.go.kr"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.law.go.kr</a>. [1차, 법령] (1·3·4·10장)</li>
-<li>인공지능 발전과 신뢰 기반 조성 등에 관한 기본법(법률 제20676호,
+<li id="ref-50">인공지능 발전과 신뢰 기반 조성 등에 관한 기본법(법률 제20676호,
 2025-01-21 제정, 2026-01-22 시행, 현행 표시 법률 제21311호) 제2조 제4호.
 개정 법률 제22076호(2026-10-20 개정, 2027-04-21 시행)의 해당 사목 변경
 여부는 미확인. 한국법제연구원 <a
@@ -7924,34 +7954,34 @@ href="https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=71019"
 class="uri" rel="noopener noreferrer" target="_blank">https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=71019</a>,
 국가법령정보센터 <a href="https://www.law.go.kr"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.law.go.kr</a>. [1차, 법령] (1·3·6장)</li>
-<li>IBM. AskHR case study. 날짜 표기 없음(수치 2024 기준). <a
+<li id="ref-51">IBM. AskHR case study. 날짜 표기 없음(수치 2024 기준). <a
 href="https://www.ibm.com/case-studies/ibm-askhr"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.ibm.com/case-studies/ibm-askhr</a>. [1차, 회사
 자체 발표] (2장)</li>
-<li>Hirning, D. Accelerating employee services at Microsoft with the
+<li id="ref-52">Hirning, D. Accelerating employee services at Microsoft with the
 Employee Self-Service agent. Microsoft Inside Track, 2025-11-13. <a
 href="https://www.microsoft.com/insidetrack/blog/accelerating-employee-services-at-microsoft-with-the-employee-self-service-agent"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.microsoft.com/insidetrack/blog/accelerating-employee-services-at-microsoft-with-the-employee-self-service-agent</a>.
 [1차, 회사 자체 발표] (2장)</li>
-<li>Carroll, I., Curry, S. McHire 보안 결함 공개 글, 2025-07(신고
+<li id="ref-53">Carroll, I., Curry, S. McHire 보안 결함 공개 글, 2025-07(신고
 2025-06-30, 해결 확인 2025-07-01). 규모(사람 수인지 지원 건수인지)를
 달리 적은 보도는 원문 미확인. <a href="https://ian.sh/mcdonalds"
 class="uri" rel="noopener noreferrer" target="_blank">https://ian.sh/mcdonalds</a>. [1차, 보안 연구자 공개 글]
 (3장)</li>
-<li>개인정보보호위원회. 자동화된 결정에 관한 안내서(정식 제목은 리서치
+<li id="ref-54">개인정보보호위원회. 자동화된 결정에 관한 안내서(정식 제목은 리서치
 기록에 없음), 2024-09-26. 원문 미열람, 발표 보도(C-4)와 국내 로펌
 해설(C-4) 경유. [1차, 보도 기준] (3장)</li>
-<li>개인정보보호위원회. 생성형 인공지능(AI) 개발·활용을 위한 개인정보
+<li id="ref-55">개인정보보호위원회. 생성형 인공지능(AI) 개발·활용을 위한 개인정보
 처리 안내서, 2025-08-06. 원문 미열람, 발표 보도(C-4)로 존재만 확인.
 [1차, 보도 기준] (3장)</li>
-<li>국회. 채용절차법 일부개정법률안 제2200330호(2024-06-11
+<li id="ref-56">국회. 채용절차법 일부개정법률안 제2200330호(2024-06-11
 발의)·제2200370호(2024-06-12 발의), 2024-09-09 상정·소위원회 회부.
 근로기준법 일부개정법률안 제2219438호(2026-06-23 발의), 2026-09-01
 상정·소위원회 회부. 국민참여입법센터 의안 상세(제안이유 포함). 2026-11
 계류 기준. [1차, 의안] (3·5장)</li>
-<li>한국고용정보원. 인공지능 채용 가이드라인(안), 2024-12. 주소는 리서치
+<li id="ref-57">한국고용정보원. 인공지능 채용 가이드라인(안), 2024-12. 주소는 리서치
 기록에 없음. [1차] (3·5장)</li>
-<li>European Union. Regulation (EU) 2026/1744(AI Act 일부 개정, Digital
+<li id="ref-58">European Union. Regulation (EU) 2026/1744(AI Act 일부 개정, Digital
 Omnibus on AI), 2026-07-08 채택, OJ L 2026-07-24 게재, 2026-07-27 발효.
 Regulation (EU) 2024/1689(AI Act) 제4조·제5조 1항 f·제26조 7항·부속서
 III 4항 기준. EUR-Lex 본문으로 대조(주소는 리서치 기록에 없음). 해설
@@ -7960,30 +7990,30 @@ Lewis Silkin, The Digital Omnibus on AI enters into force today,
 href="https://www.lewissilkin.com/insights/2026/07/27/the-digital-omnibus-on-ai-enters-into-force-today"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.lewissilkin.com/insights/2026/07/27/the-digital-omnibus-on-ai-enters-into-force-today</a>.
 [1차, 2차 해설] (3·5·6·8·10장)</li>
-<li>Foley &amp; Lardner. Illinois Takes Aim at Artificial Intelligence
+<li id="ref-59">Foley &amp; Lardner. Illinois Takes Aim at Artificial Intelligence
 in Employment. 2025-02-11. <a
 href="https://www.foley.com/insights/publications/2025/02/illinois-takes-aim-artificial-intelligence-employment/"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.foley.com/insights/publications/2025/02/illinois-takes-aim-artificial-intelligence-employment/</a>.
 일리노이 Public Act 103-0804(2024-08-09 서명, 2026-01-01 시행)는 주의회
 목록 제목과 복수 해설로 대조, 주의회 원문 미열람. [2차 해설, 법령 원문
 미열람] (3·5장)</li>
-<li>Colorado General Assembly. SB26-189(Automated Decision-Making
+<li id="ref-60">Colorado General Assembly. SB26-189(Automated Decision-Making
 Technology), 2026-05-14 서명. <a
 href="https://leg.colorado.gov/bills/SB26-189"
 class="uri" rel="noopener noreferrer" target="_blank">https://leg.colorado.gov/bills/SB26-189</a>. [1차, 법령]
 (3·5장)</li>
-<li>California Civil Rights Department. Civil Rights Council Secures
+<li id="ref-61">California Civil Rights Department. Civil Rights Council Secures
 Approval for Regulations to Protect Against Employment Discrimination
 Related to Artificial Intelligence. 2025-06-30(규정 2025-10-01 시행). <a
 href="https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence/"
 class="uri" rel="noopener noreferrer" target="_blank">https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence/</a>.
 [1차] (3·4장)</li>
-<li>U.S. Equal Employment Opportunity Commission. iTutorGroup to Pay
+<li id="ref-62">U.S. Equal Employment Opportunity Commission. iTutorGroup to Pay
 $365,000 to Settle EEOC Discriminatory Hiring Suit. 2023-09-11. <a
 href="https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit</a>.
 [1차] (4장)</li>
-<li>Office of the New York State Comptroller. Enforcement of Local Law
+<li id="ref-63">Office of the New York State Comptroller. Enforcement of Local Law
 144, Report 2024-N-6. 2025-12-02(감사 기간 2023-07~2025-06). <a
 href="https://www.osc.ny.gov/state-agencies/audits/2025/12/02/enforcement-local-law-144-automated-employment-decision-tools"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.osc.ny.gov/state-agencies/audits/2025/12/02/enforcement-local-law-144-automated-employment-decision-tools</a>.
@@ -7991,7 +8021,7 @@ PDF <a
 href="https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-24n6.pdf"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-24n6.pdf</a>(웹
 보관본으로 열람). [1차, 정부 감사] (4장)</li>
-<li>U.S. District Court N.D. Cal. Mobley v. Workday, Inc.,
+<li id="ref-64">U.S. District Court N.D. Cal. Mobley v. Workday, Inc.,
 No. 3:23-cv-00770-RFL. Dkt. 128(2025-05-16) <a
 href="https://cases.justia.com/federal/district-courts/california/candce/3:2023cv00770/408645/128/0.pdf"
 class="uri" rel="noopener noreferrer" target="_blank">https://cases.justia.com/federal/district-courts/california/candce/3:2023cv00770/408645/128/0.pdf</a>,
@@ -8006,76 +8036,76 @@ class="uri" rel="noopener noreferrer" target="_blank">https://storage.courtliste
 href="https://www.warden-ai.com/warden-watch/litigations/mobley-v-workday-inc"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.warden-ai.com/warden-watch/litigations/mobley-v-workday-inc</a>(벤더).
 [1차, 법원 문서] (4장)</li>
-<li>감사원. 공공기관 AI 면접 운영 관련 주의 요구(AI 면접 담당 직원 3명),
+<li id="ref-65">감사원. 공공기관 AI 면접 운영 관련 주의 요구(AI 면접 담당 직원 3명),
 2021-03-16. 원문 미열람, 보도 대조(C-4). [1차, 보도 기준] (5장)</li>
-<li>Paradox. Chipotle’s fresh new way to reduce time to hire.
+<li id="ref-66">Paradox. Chipotle’s fresh new way to reduce time to hire.
 2024-11-01(수정 2025-02-28). <a
 href="https://www.paradox.ai/blog/chipotles-fresh-new-way-to-reduce-time-to-hire-by-up-to-75"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.paradox.ai/blog/chipotles-fresh-new-way-to-reduce-time-to-hire-by-up-to-75</a>.
 [벤더] (5장)</li>
-<li>고용노동부·한국고용정보원. 2023년 하반기 기업 채용동향조사 보도자료,
+<li id="ref-67">고용노동부·한국고용정보원. 2023년 하반기 기업 채용동향조사 보도자료,
 2024-03-24(응답 315곳, 조사 2023-11-20~12-22, 1회성 시험 조사,
 국가승인통계 아님). 고용노동부 누리집 보도자료 첨부 PDF(news_seq=16352).
 [1차] (5장)</li>
-<li>Walker, P., Orjales, J. Is it possible to build responsible AI tools
+<li id="ref-68">Walker, P., Orjales, J. Is it possible to build responsible AI tools
 in Human Resources? 영국 정부 디지털서비스(GDS) Data in government
 블로그, 2025-05-27. <a
 href="https://dataingovernment.blog.gov.uk/2025/05/27/is-it-possible-to-build-responsible-ai-tools-in-human-resources"
 class="uri" rel="noopener noreferrer" target="_blank">https://dataingovernment.blog.gov.uk/2025/05/27/is-it-possible-to-build-responsible-ai-tools-in-human-resources</a>.
 [1차, 정부 블로그] (6장)</li>
-<li>근로자참여 및 협력증진에 관한 법률 제20조(협의 사항). 이 조의 최종
+<li id="ref-69">근로자참여 및 협력증진에 관한 법률 제20조(협의 사항). 이 조의 최종
 개정 법률 제16320호(2019-07-17 시행), 법 전체 법률 제18927호(2022-12-11
 시행) 표시. 2026-11 현행 기준. 국가법령정보센터 <a
 href="https://www.law.go.kr" class="uri" rel="noopener noreferrer" target="_blank">https://www.law.go.kr</a>.
 [1차, 법령] (7·10장)</li>
-<li>한국직업능력연구원. 「기업 성과 향상을 위한 교육훈련 유효성 증진
+<li id="ref-70">한국직업능력연구원. 「기업 성과 향상을 위한 교육훈련 유효성 증진
 전략」 보도자료(보고서 PDF 첨부), 2026-10-15(조사 2025-08-25~11-27,
 166개 기업 교육훈련 담당자). 보도자료 배포 서비스 경유, 보고서 본문 표는
 미대조. [1차, 보도자료 기준] (8장)</li>
-<li>BCG. AI at Work 2025: Momentum Builds, but Gaps Remain. 2025-06-26.
+<li id="ref-71">BCG. AI at Work 2025: Momentum Builds, but Gaps Remain. 2025-06-26.
 <a
 href="https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain</a>.
 [1차, 자문사 조사] (8장)</li>
-<li>국회예산정책처 인구전략분석과. 생성형 AI의 노동시장 영향,
+<li id="ref-72">국회예산정책처 인구전략분석과. 생성형 AI의 노동시장 영향,
 2026-09-18. 보도자료 <a
 href="https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9436"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9436</a>.
 조사 기간·문항 원문은 미확인. [1차] (8장)</li>
-<li>한국노동연구원. 월간 노동리뷰 2026-04(2025년 경영자단체 회원사
+<li id="ref-73">한국노동연구원. 월간 노동리뷰 2026-04(2025년 경영자단체 회원사
 110곳·근로자 3,227명 조사). 원문 미열람, 보도 기준(C-4). [1차, 보도
 기준] (8장)</li>
-<li>한국고용정보원. 고용이슈 2026 여름호(사업체 2,297곳 실태조사),
+<li id="ref-74">한국고용정보원. 고용이슈 2026 여름호(사업체 2,297곳 실태조사),
 고용노동부 누리집 보도자료, 2026-08-31. <a
 href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19850"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19850</a>.
 [1차] (8장)</li>
-<li>Gartner. HR 리더 대상 AI 도구 가치 조사 보도자료(원제 생략).
+<li id="ref-75">Gartner. HR 리더 대상 AI 도구 가치 조사 보도자료(원제 생략).
 2025-10-28(조사 2025-07, HR 리더 114명). 재게재본 <a
 href="https://prwire.com.au/pr/125093/"
 class="uri" rel="noopener noreferrer" target="_blank">https://prwire.com.au/pr/125093/</a>. [1차, 리서치 회사,
 재게재본] (8장)</li>
-<li>Mercer. Global Talent Trends 2026 보도자료, 2026-02-25(조사
+<li id="ref-76">Mercer. Global Talent Trends 2026 보도자료, 2026-02-25(조사
 2025-09~10, 경영진·HR 리더·투자자·직원 약 1만 2천 명). <a
 href="https://mercer.com/about/newsroom/mercer-s-global-talent-trends-2026-report"
 class="uri" rel="noopener noreferrer" target="_blank">https://mercer.com/about/newsroom/mercer-s-global-talent-trends-2026-report</a>.
 [1차, 자문사 조사] (9장)</li>
-<li>Klarna. Klarna AI assistant handles two-thirds of customer service
+<li id="ref-77">Klarna. Klarna AI assistant handles two-thirds of customer service
 chats in its first month. 2024-02-27. <a
 href="https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/</a>.
 [1차, 회사 자체 발표] (9장)</li>
-<li>CIPD. Labour Market Outlook 2025 가을(YouGov 수행, 2025-09-19~10-14,
+<li id="ref-78">CIPD. Labour Market Outlook 2025 가을(YouGov 수행, 2025-09-19~10-14,
 고용주 2,019곳). 보도자료 <a
 href="https://www.cipd.org/en/about/press-releases/one-in-six-employers-say-ai-shrink-headcount-autumn-labour-market-outlook/"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.cipd.org/en/about/press-releases/one-in-six-employers-say-ai-shrink-headcount-autumn-labour-market-outlook/</a>(리서치
 때 접속 403), 보고서 PDF로 대조. [1차, 직무 협회] (9장)</li>
-<li>Microsoft·LinkedIn. 2024 Work Trend Index. 2024-05-08(조사 Edelman,
+<li id="ref-79">Microsoft·LinkedIn. 2024 Work Trend Index. 2024-05-08(조사 Edelman,
 2024-02-15~03-28, 31개 시장 3만 1천 명). <a
 href="https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part</a>.
 [벤더 조사] (9장)</li>
-<li>Lane, M., Williams, M., Broecke, S. The impact of AI on the
+<li id="ref-80">Lane, M., Williams, M., Broecke, S. The impact of AI on the
 workplace: Main findings from the OECD AI surveys of employers and
 workers. OECD Social, Employment and Migration Working Papers
 No. 288(번호는 검색 결과 경유), 2023-03-27. <a
@@ -8086,227 +8116,226 @@ class="uri" rel="noopener noreferrer" target="_blank">https://doi.org/10.1787/ea
 </section>
 <section id="ch019.xhtml_c-3.-해외-언론-보도와-현장-증언"
 class="level3">
-<h3>C-3. 해외 언론 보도와 현장 증언</h3>
+<h3>C-3. 해외 언론 보도와 현장 증언<a class="anchor" href="#ch019.xhtml_c-3.-해외-언론-보도와-현장-증언" aria-label="이 제목 주소">#</a></h3>
 <ol start="81" type="1">
-<li>Maurer, R. IBM Embraces AI, Reduces HR Roles. SHRM, 2025-05-12(Wall
+<li id="ref-81">Maurer, R. IBM Embraces AI, Reduces HR Roles. SHRM, 2025-05-12(Wall
 Street Journal 인터뷰 경유, WSJ 원문 미열람). <a
 href="https://www.shrm.org/topics-tools/flagships/ai-hi/ibm-embraces-ai--reduces-hr-roles"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.shrm.org/topics-tools/flagships/ai-hi/ibm-embraces-ai--reduces-hr-roles</a>.
 [2차, 협회 매체] (1·9장)</li>
-<li>Yahoo Finance(The Telegraph 기사 재게재), HR 업무 자동화와 HR의 앞날
+<li id="ref-82">Yahoo Finance(The Telegraph 기사 재게재), HR 업무 자동화와 HR의 앞날
 기사, 2026-05-23. <a
 href="https://finance.yahoo.com/sectors/technology/articles/ai-could-end-hr-080000887.html"
 class="uri" rel="noopener noreferrer" target="_blank">https://finance.yahoo.com/sectors/technology/articles/ai-could-end-hr-080000887.html</a>.
 [2차, 현장 인터뷰] (1장)</li>
-<li>HRD Australia, AI가 HR 관리에서 대신할 곳과 대신하지 못할 곳 기사,
+<li id="ref-83">HRD Australia, AI가 HR 관리에서 대신할 곳과 대신하지 못할 곳 기사,
 2026-08-21. <a
 href="https://www.hcamag.com/au/news/general/where-ai-will-and-will-not-replace-hr-management/587067"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.hcamag.com/au/news/general/where-ai-will-and-will-not-replace-hr-management/587067</a>.
 [2차, 현장 인터뷰] (1장)</li>
-<li>The Irish Times(Financial Times 기사 재게재), HR에서 사람을 AI로
+<li id="ref-84">The Irish Times(Financial Times 기사 재게재), HR에서 사람을 AI로
 바꾸는 흐름 기사, 2025-09-11. <a
 href="https://www.irishtimes.com/business/work/2025/09/11/ais-replacement-of-humans-in-hr-is-emblematic-of-what-could-happen-across-the-workplace"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.irishtimes.com/business/work/2025/09/11/ais-replacement-of-humans-in-hr-is-emblematic-of-what-could-happen-across-the-workplace</a>.
 [2차, 현장 인터뷰와 간접 전언] (1·2장)</li>
-<li>Fortune, IBM CHRO의 HR 챗봇 도입 회고 인터뷰 기사, 2024-07-12. <a
+<li id="ref-85">Fortune, IBM CHRO의 HR 챗봇 도입 회고 인터뷰 기사, 2024-07-12. <a
 href="https://fortune.com/2024/07/12/ibm-chro-ai-chatbot-rollout-strategy-lessons/"
 class="uri" rel="noopener noreferrer" target="_blank">https://fortune.com/2024/07/12/ibm-chro-ai-chatbot-rollout-strategy-lessons/</a>.
 [2차, 회사 측 회고] (2장)</li>
-<li>DataCenterKnowledge(Bloomberg 기사 재게재), 자동화된 HR 창구와
+<li id="ref-86">DataCenterKnowledge(Bloomberg 기사 재게재), 자동화된 HR 창구와
 물류센터 근로자의 병가 처리 기사, 2020-06-05. <a
 href="https://www.datacenterknowledge.com/hyperscalers/amazon-s-heavily-automated-hr-leaves-workers-in-sick-leave-limbo"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.datacenterknowledge.com/hyperscalers/amazon-s-heavily-automated-hr-leaves-workers-in-sick-leave-limbo</a>.
 [2차, 현장 인터뷰, 생성형 AI 이전] (2장)</li>
-<li>Personnel Today, 영국 로펌의 직원 AI 사용 제한 기사(BBC 보도 경유),
+<li id="ref-87">Personnel Today, 영국 로펌의 직원 AI 사용 제한 기사(BBC 보도 경유),
 2025-02-12. <a
 href="https://www.personneltoday.com/hr/law-firm-hill-dickinson-limits-employees-ai-usage/"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.personneltoday.com/hr/law-firm-hill-dickinson-limits-employees-ai-usage/</a>.
 [2차] (3장)</li>
-<li>The Star(Bloomberg 기사 재게재), AI 이력서와 기업의 시험·추천 채용
+<li id="ref-88">The Star(Bloomberg 기사 재게재), AI 이력서와 기업의 시험·추천 채용
 기사, 2026-08-24. <a
 href="https://www.thestar.com.my/tech/tech-news/2026/08/24/picture-perfect-ai-resumes-push-firms-back-to-tests-referrals"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.thestar.com.my/tech/tech-news/2026/08/24/picture-perfect-ai-resumes-push-firms-back-to-tests-referrals</a>.
 [2차, 현장 인터뷰] (4장)</li>
-<li>People Management, AI 생성 지원서 의심과 채용 기사, 2026-11-20. <a
+<li id="ref-89">People Management, AI 생성 지원서 의심과 채용 기사, 2026-11-20. <a
 href="https://www.peoplemanagement.co.uk/article/1975768/nine-10-businesses-rejected-genuine-candidates-suspected-fake-ai-generated-applications-survey-finds"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.peoplemanagement.co.uk/article/1975768/nine-10-businesses-rejected-genuine-candidates-suspected-fake-ai-generated-applications-survey-finds</a>.
 [2차, 현장 인터뷰, 같은 기사의 벤더 조사 수치는 쓰지 않음] (4장)</li>
-<li>HRD US, AI와 임원 서치펌 기사, 2026-09-15. <a
+<li id="ref-90">HRD US, AI와 임원 서치펌 기사, 2026-09-15. <a
 href="https://www.hcamag.com/us/specialization/recruitment/will-ai-replace-headhunters/589846"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.hcamag.com/us/specialization/recruitment/will-ai-replace-headhunters/589846</a>.
 [2차, 현장 인터뷰] (4장)</li>
-<li>Collins, J. Dell’Acqua(2022) 실험의 효과 크기를 비판한 블로그 글,
+<li id="ref-91">Collins, J. Dell’Acqua(2022) 실험의 효과 크기를 비판한 블로그 글,
 2024-12-05. 제목·주소는 리서치 기록에 없음. [커뮤니티, 경제학자 블로그]
 (4장)</li>
-<li>Dastin, J. Amazon scraps secret AI recruiting tool that showed bias
+<li id="ref-92">Dastin, J. Amazon scraps secret AI recruiting tool that showed bias
 against women. Reuters(Euronews 재게재), 2018-10-10. <a
 href="https://www.euronews.com/2018/10/10/amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.euronews.com/2018/10/10/amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women</a>.
 [2차] (4장)</li>
-<li>The Star(The New York Times 기사 재게재), AI로 만든 지원서와 채용
+<li id="ref-93">The Star(The New York Times 기사 재게재), AI로 만든 지원서와 채용
 기사, 2025-06-24. <a
 href="https://www.thestar.com.my/tech/tech-news/2025/06/24/ai-sludge-has-entered-the-job-search"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.thestar.com.my/tech/tech-news/2025/06/24/ai-sludge-has-entered-the-job-search</a>.
 [2차, 현장 인터뷰] (5장)</li>
-<li>Inquirer.com, 자기소개서와 AI 시대의 지원 서류 기사, 2026-10-25. <a
+<li id="ref-94">Inquirer.com, 자기소개서와 AI 시대의 지원 서류 기사, 2026-10-25. <a
 href="https://www.inquirer.com/business/resume-cover-letter-job-application-hiring-company-managers-ai-20261024.html"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.inquirer.com/business/resume-cover-letter-job-application-hiring-company-managers-ai-20261024.html</a>.
 [2차, 현장 인터뷰와 협회장 공적 발언] (5장)</li>
-<li>Canadian HR Reporter, 화상 면접 지원자의 AI 사용 기사, 2026-08-26.
+<li id="ref-95">Canadian HR Reporter, 화상 면접 지원자의 AI 사용 기사, 2026-08-26.
 <a
 href="https://www.hrreporter.com/news/hr-news/are-your-job-candidates-using-ai-in-video-interviews/394823"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.hrreporter.com/news/hr-news/are-your-job-candidates-using-ai-in-video-interviews/394823</a>.
 [2차, 현장 인터뷰] (5장)</li>
-<li>Yahoo News(Los Angeles Times 기사 재게재), 구직자의 AI 도구 사용
+<li id="ref-96">Yahoo News(Los Angeles Times 기사 재게재), 구직자의 AI 도구 사용
 기사, 2025-04-11. <a
 href="https://www.yahoo.com/news/job-seekers-turn-ai-tools-100059362.html"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.yahoo.com/news/job-seekers-turn-ai-tools-100059362.html</a>.
 [2차, 현장 인터뷰] (5장)</li>
-<li>Fortune(HR Brew 기사 재게재), 딥페이크 면접 지원자 기사, 2025-04-01.
+<li id="ref-97">Fortune(HR Brew 기사 재게재), 딥페이크 면접 지원자 기사, 2025-04-01.
 <a
 href="https://fortune.com/2025/04/01/recruiter-deepfake-interview-tricked/"
 class="uri" rel="noopener noreferrer" target="_blank">https://fortune.com/2025/04/01/recruiter-deepfake-interview-tricked/</a>.
 [2차, 현장 인터뷰] (5장)</li>
-<li>HRD Canada, HRFest Canada 2026 행사 보도, 2026-11-12. <a
+<li id="ref-98">HRD Canada, HRFest Canada 2026 행사 보도, 2026-11-12. <a
 href="https://www.hcamag.com/ca/specialization/leadership/hrfest-canada-2026-wraps-with-ai-trust-and-leadership-in-focus/597190"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.hcamag.com/ca/specialization/leadership/hrfest-canada-2026-wraps-with-ai-trust-and-leadership-in-focus/597190</a>.
 [2차, 행사 발언] (5·9·11장)</li>
-<li>SHRM, 지원자 기만과 고용주 위험 기사, 2026-10(발행일은 2차 확인). <a
+<li id="ref-99">SHRM, 지원자 기만과 고용주 위험 기사, 2026-10(발행일은 2차 확인). <a
 href="https://www.shrm.org/in/topics-tools/news/talent-acquisition/candidate-deception-poses-growing-risk-for-employers"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.shrm.org/in/topics-tools/news/talent-acquisition/candidate-deception-poses-growing-risk-for-employers</a>.
 [2차, 협회 매체, 현장 인터뷰] (5장)</li>
-<li>Crist, C. CVS settles lawsuit over using AI-based lie detector. HR
+<li id="ref-100">Crist, C. CVS settles lawsuit over using AI-based lie detector. HR
 Dive, 2024-07-24. <a
 href="https://www.hrdive.com/news/cvs-settles-lawsuit-over-using-ai-based-lie-detector/722249/"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.hrdive.com/news/cvs-settles-lawsuit-over-using-ai-based-lie-detector/722249/</a>.
 [2차] (5장)</li>
-<li>Marr, B. The Amazing Ways How Unilever Uses Artificial Intelligence
+<li id="ref-101">Marr, B. The Amazing Ways How Unilever Uses Artificial Intelligence
 to Recruit &amp; Train Thousands of Employees. 2021-07-02(내용은
 2017~2019 무렵). <a
 href="https://bernardmarr.com/the-amazing-ways-how-unilever-uses-artificial-intelligence-to-recruit-train-thousands-of-employees/"
 class="uri" rel="noopener noreferrer" target="_blank">https://bernardmarr.com/the-amazing-ways-how-unilever-uses-artificial-intelligence-to-recruit-train-thousands-of-employees/</a>.
 [2차, 자문가 칼럼] (5장)</li>
-<li>EPIC. HireVue, facing FTC complaint from EPIC, halts use of facial
+<li id="ref-102">EPIC. HireVue, facing FTC complaint from EPIC, halts use of facial
 recognition. 2021-01-12. 원문은 접속하지 못해 보도로 확인. <a
 href="https://epic.org/hirevue-facing-ftc-complaint-from-epic-halts-use-of-facial-recognition/"
 class="uri" rel="noopener noreferrer" target="_blank">https://epic.org/hirevue-facing-ftc-complaint-from-epic-halts-use-of-facial-recognition/</a>.
 [2차, 시민단체 글, 원문 미확인] (5장)</li>
-<li>HR Source, HR 핫라인 문답(성과 평가를 AI로 써도 되는가), 2024-05-07.
+<li id="ref-103">HR Source, HR 핫라인 문답(성과 평가를 AI로 써도 되는가), 2024-05-07.
 <a
 href="https://www.hrsource.org/maimis/HRS/Articles/2024/05/07/Hot_line__Topics__Can_AI_Write_Performance_Reviews_.aspx"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.hrsource.org/maimis/HRS/Articles/2024/05/07/Hot_line__Topics__Can_AI_Write_Performance_Reviews_.aspx</a>.
 [커뮤니티, 고용주 협회 핫라인 문답] (6장)</li>
-<li>Pinsent Masons Out-Law, AI로 쓴 고충 신청서와 영국 고용주 기사(로펌
+<li id="ref-104">Pinsent Masons Out-Law, AI로 쓴 고충 신청서와 영국 고용주 기사(로펌
 자사 동영상 녹취), 2026-11-05. <a
 href="https://www.pinsentmasons.com/out-law/news/uk-employers-tackle-growing-risks-from-ai-generated-grievances"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.pinsentmasons.com/out-law/news/uk-employers-tackle-growing-risks-from-ai-generated-grievances</a>.
 [2차, 로펌 콘텐츠] (6장)</li>
-<li>Askew, S. AI로 쓴 고충 신청서 기고. Personnel Today, 2026-10-06. <a
+<li id="ref-105">Askew, S. AI로 쓴 고충 신청서 기고. Personnel Today, 2026-10-06. <a
 href="https://www.personneltoday.com/hr/ai-generated-grievances-a-growing-headache-for-hr-professionals/"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.personneltoday.com/hr/ai-generated-grievances-a-growing-headache-for-hr-professionals/</a>.
 [2차, 로펌 변호사 기고] (6장)</li>
-<li>Personnel Today, 컨설팅 기업의 승진 심사와 AI 도구 사용 연계
+<li id="ref-106">Personnel Today, 컨설팅 기업의 승진 심사와 AI 도구 사용 연계
 기사(Financial Times 보도 경유), 2026-02-19. <a
 href="https://www.personneltoday.com/hr/accenture-links-promotion-prospects-to-employees-use-of-ai/"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.personneltoday.com/hr/accenture-links-promotion-prospects-to-employees-use-of-ai/</a>.
 [2차] (6장)</li>
-<li>Canadian HR Reporter, HR 업무 전반에 깔린 AI 기사, 2026-10-19. <a
+<li id="ref-107">Canadian HR Reporter, HR 업무 전반에 깔린 AI 기사, 2026-10-19. <a
 href="https://www.hrreporter.com/focus-areas/automation-ai/it-basically-underlies-everything-we-do-in-hr/395039"
 class="uri" rel="noopener noreferrer" target="_blank">https://www.hrreporter.com/focus-areas/automation-ai/it-basically-underlies-everything-we-do-in-hr/395039</a>.
 [2차, 현장 인터뷰, 화자 회사는 HR 관련 서비스 기업] (8장)</li>
-<li>TechCrunch, Duolingo CEO says controversial AI memo was
+<li id="ref-108">TechCrunch, Duolingo CEO says controversial AI memo was
 misunderstood(New York Times 인터뷰 인용), 2025-08-17. <a
 href="https://techcrunch.com/2025/08/17/duolingo-ceo-says-controversial-ai-memo-was-misunderstood"
 class="uri" rel="noopener noreferrer" target="_blank">https://techcrunch.com/2025/08/17/duolingo-ceo-says-controversial-ai-memo-was-misunderstood</a>.
 [2차, 회사 공적 발언] (9장)</li>
-<li>HRreview, AI job fears grow as employers predict workforce cuts(CIPD
+<li id="ref-109">HRreview, AI job fears grow as employers predict workforce cuts(CIPD
 조사 보도), 2025-11-17. <a
 href="https://hrreview.co.uk/spotlight/ai-job-fears-grow-as-employers-predict-workforce-cuts/384947"
 class="uri" rel="noopener noreferrer" target="_blank">https://hrreview.co.uk/spotlight/ai-job-fears-grow-as-employers-predict-workforce-cuts/384947</a>.
 [2차] (9장)</li>
-<li>Maurer, R. Lattice scraps plans to treat AI bots as employees after
+<li id="ref-110">Maurer, R. Lattice scraps plans to treat AI bots as employees after
 backlash. SHRM, 2024-07-16(Lattice의 발표 2024-07-09, 철회 2024-07-12).
 <a
 href="https://shrm.org/topics-tools/news/technology/lattice-scraps-plans-to-treat-ai-bots-as-employees-after-backlash"
 class="uri" rel="noopener noreferrer" target="_blank">https://shrm.org/topics-tools/news/technology/lattice-scraps-plans-to-treat-ai-bots-as-employees-after-backlash</a>.
 [2차, 협회 매체] (9장)</li>
-<li>CalMatters, 노동조합의 AI 대응 전략 기사, 2025-01-16. <a
+<li id="ref-111">CalMatters, 노동조합의 AI 대응 전략 기사, 2025-01-16. <a
 href="https://calmatters.org/economy/technology/2025/01/unions-plot-ai-strategy/"
 class="uri" rel="noopener noreferrer" target="_blank">https://calmatters.org/economy/technology/2025/01/unions-plot-ai-strategy/</a>.
 [2차, 현장 인터뷰와 노조 공적 발언, 같은 기사에 회사 측 반론 실림]
 (9·10장)</li>
-<li>Global News, 온타리오주 공공부문 노조의 직장 AI 보호 장치 요구와
+<li id="ref-112">Global News, 온타리오주 공공부문 노조의 직장 AI 보호 장치 요구와
 병원 노사 중재 결정 기사, 2026-10-20. <a
 href="https://globalnews.ca/news/12107810/ontario-public-sector-unions-workplace-ai-safeguards/"
 class="uri" rel="noopener noreferrer" target="_blank">https://globalnews.ca/news/12107810/ontario-public-sector-unions-workplace-ai-safeguards/</a>.
 [2차, 노조 공적 발언, 결정문 원문 미확인] (10장)</li>
 </ol>
 </section>
-<section
-id="ch019.xhtml_c-4.-국내-언론-보도와-현장-증언-출처-표기-생략-실명-일반화-원칙"
+<section id="ch019.xhtml_c-4.-국내-언론-보도와-현장-증언-출처-표기-생략-실명-일반화-원칙"
 class="level3">
 <h3>C-4. 국내 언론 보도와 현장 증언 (출처 표기 생략: 실명 일반화
-원칙)</h3>
+원칙)<a class="anchor" href="#ch019.xhtml_c-4.-국내-언론-보도와-현장-증언-출처-표기-생략-실명-일반화-원칙" aria-label="이 제목 주소">#</a></h3>
 <ol start="113" type="1">
-<li>국내 일간지, 온라인 상거래 기업 인사실장의 HR 문의 챗봇 인터뷰 기사,
+<li id="ref-113">국내 일간지, 온라인 상거래 기업 인사실장의 HR 문의 챗봇 인터뷰 기사,
 2026-03-16. [2차] (2장)</li>
-<li>국내 경제지, 공공기관 고객센터 노조의 AI 학습 데이터 협조 거부
+<li id="ref-114">국내 경제지, 공공기관 고객센터 노조의 AI 학습 데이터 협조 거부
 기사(2026-03-17 관련 보도 포함), 2026-03-18. [2차] (2·10장)</li>
-<li>국내 IT 전문 매체, 개인정보보호위원회 자동화된 결정 안내서 발표
+<li id="ref-115">국내 IT 전문 매체, 개인정보보호위원회 자동화된 결정 안내서 발표
 보도, 2024-09-26. [2차] (3장)</li>
-<li>국내 로펌 해설 자료(개인정보 보호법 제37조의2), 2024-10-29. [2차,
+<li id="ref-116">국내 로펌 해설 자료(개인정보 보호법 제37조의2), 2024-10-29. [2차,
 로펌 해설] (3장)</li>
-<li>국내 언론, 개인정보보호위원회 생성형 AI 개인정보 처리 안내서 발표
+<li id="ref-117">국내 언론, 개인정보보호위원회 생성형 AI 개인정보 처리 안내서 발표
 보도, 2025-08-06. [2차] (3장)</li>
-<li>국내 지역 일간지, AI 기본법 고영향 영역 해설 기사(인사평가가
+<li id="ref-118">국내 지역 일간지, AI 기본법 고영향 영역 해설 기사(인사평가가
 포함됐다는 서술은 법률 원문과 어긋남), 2026-09-24. [2차] (3장)</li>
-<li>국내 IT 전문지, 채용 AI 관련 국회 계류 법안과 정부 가이드라인 진행
+<li id="ref-119">국내 IT 전문지, 채용 AI 관련 국회 계류 법안과 정부 가이드라인 진행
 상황 기사, 2026-08-07. [2차] (3장)</li>
-<li>국내 경제지, HR 솔루션 기업 채용 전략 세미나와 인사 담당자·채용
+<li id="ref-120">국내 경제지, HR 솔루션 기업 채용 전략 세미나와 인사 담당자·채용
 컨설턴트 발언 기사, 2026-07-30. [2차, 벤더 행사 맥락] (4장)</li>
-<li>국내 경제지 영문판, 감사원의 공공기관 AI 면접 운영 지적 기사,
+<li id="ref-121">국내 경제지 영문판, 감사원의 공공기관 AI 면접 운영 지적 기사,
 2021-03-16. [2차] (5장)</li>
-<li>국내 공익 전문 매체, 공공기관 AI 면접 운영과 이후 채용 변화 기사,
+<li id="ref-122">국내 공익 전문 매체, 공공기관 AI 면접 운영과 이후 채용 변화 기사,
 2021-10-05. [2차] (5장)</li>
-<li>국내 법률가 단체·디지털 인권 단체, 공공기관 AI 면접 정보공개
+<li id="ref-123">국내 법률가 단체·디지털 인권 단체, 공공기관 AI 면접 정보공개
 청구·소송 결과 성명, 2022-07-07. [1차, 시민단체 성명] (5장)</li>
-<li>국내 경제 주간지, 공공기관 AI 면접 정보공개 청구와 기관 답변 기사,
+<li id="ref-124">국내 경제 주간지, 공공기관 AI 면접 정보공개 청구와 기관 답변 기사,
 2021-09-01. [2차] (5장)</li>
-<li>국내 인터넷 신문, 취업준비생의 AI 면접 경험 기사, 2021-10-18. [2차,
+<li id="ref-125">국내 인터넷 신문, 취업준비생의 AI 면접 경험 기사, 2021-10-18. [2차,
 현장 인터뷰] (5장)</li>
-<li>국내 뉴스 통신사, 대기업 계열사·공기업 14곳의 AI 작성 자기소개서
+<li id="ref-126">국내 뉴스 통신사, 대기업 계열사·공기업 14곳의 AI 작성 자기소개서
 판별·감점 방침 기사, 2025-09-29. [2차, 본문은 집계로만 인용] (5장)</li>
-<li>국내 경제 매거진, 공공기관 채용정보박람회(2026-01-27~29) AI 면접
+<li id="ref-127">국내 경제 매거진, 공공기관 채용정보박람회(2026-01-27~29) AI 면접
 체험관 구직자 인터뷰 기사, 2026-03-03. [2차, 현장 인터뷰] (5장)</li>
-<li>국내 뉴스 통신사, 인사혁신처 중앙징계위원회 회의록·의결서 초안 AI
+<li id="ref-128">국내 뉴스 통신사, 인사혁신처 중앙징계위원회 회의록·의결서 초안 AI
 보도, 2026-07-12. [2차, 단일 보도] (6장)</li>
-<li>국내 뉴스 통신사, 한국노동연구원 월간 노동리뷰(2026-04) 조사 결과
+<li id="ref-129">국내 뉴스 통신사, 한국노동연구원 월간 노동리뷰(2026-04) 조사 결과
 보도, 2026-05-05. [2차] (8장)</li>
-<li>국내 경제지, HR 포럼 연사로 예정된 경영학 교수의 행사 전 인터뷰
+<li id="ref-130">국내 경제지, HR 포럼 연사로 예정된 경영학 교수의 행사 전 인터뷰
 기사, 2026-06-17. [2차, 전문가 발언] (8·9장)</li>
-<li>국내 시사주간지, 국내 AI 관련 노사 합의와 현장 반응
+<li id="ref-131">국내 시사주간지, 국내 AI 관련 노사 합의와 현장 반응
 기사(국회의원실을 거친 고용노동부 답변, 노동법 변호사·노조·사측 발언),
 2026-09-14. [2차, 현장 인터뷰] (10장)</li>
-<li>국내 일간지, 제조업 산별 노조 2026 교섭 요구안과 경영자단체 반응
+<li id="ref-132">국내 일간지, 제조업 산별 노조 2026 교섭 요구안과 경영자단체 반응
 기사, 2026-03-03. [2차, 요구안 원문 미확인] (10장)</li>
-<li>국내 경제지 국문판·영문판, 외국계 제조 기업 한국 법인 노조의 사무직
+<li id="ref-133">국내 경제지 국문판·영문판, 외국계 제조 기업 한국 법인 노조의 사무직
 AI 에이전트 사용 범위 협의 요구 기사, 2026-06-25. [2차, 영문판 인용은 이
 책이 옮김] (10장)</li>
-<li>국내 IT 매체, 국내 대형 로펌 변호사 칼럼(AI 도입과 단체교섭 대상),
+<li id="ref-134">국내 IT 매체, 국내 대형 로펌 변호사 칼럼(AI 도입과 단체교섭 대상),
 2026-09-28. [2차, 칼럼] (10장)</li>
 </ol>
 </section>
 <section id="ch019.xhtml_c-5.-저자의-앞선-책" class="level3">
-<h3>C-5. 저자의 앞선 책</h3>
+<h3>C-5. 저자의 앞선 책<a class="anchor" href="#ch019.xhtml_c-5.-저자의-앞선-책" aria-label="이 제목 주소">#</a></h3>
 <ol start="135" type="1">
-<li>김상기. 「디지털 워커의 시대」. (2·3·7·8·9·10·11장)</li>
-<li>김상기. 「코드 너머 AX 리더십 완성」, v1.3.0.
+<li id="ref-135">김상기. 「디지털 워커의 시대」. (2·3·7·8·9·10·11장)</li>
+<li id="ref-136">김상기. 「코드 너머 AX 리더십 완성」, v1.3.0.
 (2·3·6·7·8·9·10·11장)</li>
 </ol>
 </section>
 </section>
-<section id="ch019.xhtml_저자-소개" class="level2">
-<h2>저자 소개</h2>
+<section id="author" class="level2"><span id="ch019.xhtml_저자-소개" class="alias"></span>
+<h2>저자 소개<a class="anchor" href="#author" aria-label="이 제목 주소">#</a></h2>
 <p><strong>김상기.</strong> DevRel을 했고 지금은 AX를 한다. 데브챗
 커뮤니티 출신 일곱 명이 함께 쓴 『코드 너머, 회사보다 오래 남을
 개발자』(한빛미디어, 2025)의 공저자 중 한 사람이다. 2026년 4월 말부터
@@ -8324,8 +8353,8 @@ AI 에이전트 사용 범위 협의 요구 기사, 2026-06-25. [2차, 영문판
 href="https://ksangki.vercel.app" rel="noopener noreferrer" target="_blank">ksangki.vercel.app</a></li>
 </ul>
 </section>
-<section id="ch019.xhtml_판권" class="level2">
-<h2>판권</h2>
+<section id="colophon" class="level2"><span id="ch019.xhtml_판권" class="alias"></span>
+<h2>판권<a class="anchor" href="#colophon" aria-label="이 제목 주소">#</a></h2>
 <p><strong>디지털 워커를 맞이하는 HR: 자기 일을 AI와 나누고 회사의
 전환을 받아 내는 법</strong></p>
 <p><strong>판본:</strong> v1.1.1 <strong>발행일:</strong> 2026-11-28
@@ -8344,7 +8373,7 @@ v1.0.1(2026-11-28) 정오판. 8장 BCG 컨설턴트 실험(Wiles 외)을 게재�
 적었다. v1.0.0(2026-11-28) 초판. 자율 모드로 만든 초안(2026-11-22)에
 통권 수락 검수와 교차 검토(Codex)를 반영하고 저자가 확정했다.</p>
 <section id="ch019.xhtml_제작-고지" class="level3">
-<h3>제작 고지</h3>
+<h3>제작 고지<a class="anchor" href="#ch019.xhtml_제작-고지" aria-label="이 제목 주소">#</a></h3>
 <p>이 책은 자율 모드로 만들었다. 저자는 HR 쪽에 특화한 책을 쓰자는
 방향과, HR 팀의 자기 업무와 회사의 AI 전환을 돕는 HR을 한 권에 담는다는
 초점, 그리고 제목을 정했다. 리서치와 계획, 저술, 검수는 book-writer
@@ -8362,7 +8391,7 @@ v1.0.1(2026-11-28) 정오판. 8장 BCG 컨설턴트 실험(Wiles 외)을 게재�
 않았다.</p>
 </section>
 <section id="ch019.xhtml_라이선스" class="level3">
-<h3>라이선스</h3>
+<h3>라이선스<a class="anchor" href="#ch019.xhtml_라이선스" aria-label="이 제목 주소">#</a></h3>
 <p>이 책은 <strong>CC BY-NC-SA 4.0</strong> 라이선스로 배포된다(<a
 href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener noreferrer" target="_blank">Creative
 Commons 저작자표시-비영리-동일조건변경허락 4.0 국제</a>).</p>
@@ -8375,12 +8404,54 @@ Commons 저작자표시-비영리-동일조건변경허락 4.0 국제</a>).</p>
 </ul>
 </section>
 <section id="ch019.xhtml_출처" class="level3">
-<h3>출처</h3>
+<h3>출처<a class="anchor" href="#ch019.xhtml_출처" aria-label="이 제목 주소">#</a></h3>
 <p>이 책은 <a
 href="https://github.com/tobyilee/book-writer" rel="noopener noreferrer" target="_blank">book-writer</a> 하네스
 v2.4.0으로 만들었다.</p>
 </section>
 </section>
 </section>
+<script>
+(function(){
+var d=document,root=d.documentElement,bar=d.getElementById('read-progress');
+var toc=d.getElementById('reader-toc'),shade=d.getElementById('reader-shade'),bToc=d.getElementById('btn-toc');
+var sp=d.getElementById('reader-search'),bS=d.getElementById('btn-search'),inp=d.getElementById('reader-q'),res=d.getElementById('reader-res'),cnt=d.getElementById('reader-count');
+var bT=d.getElementById('btn-theme'),mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
+function dark(){var t=root.getAttribute('data-theme');return t?t==='dark':!!(mq&&mq.matches)}
+function label(){bT.textContent=dark()?'밝게':'어둡게';bT.setAttribute('aria-label',dark()?'밝은 화면으로 바꾸기':'어두운 화면으로 바꾸기')}
+bT.onclick=function(){var t=dark()?'light':'dark';root.setAttribute('data-theme',t);try{localStorage.setItem('book-theme',t)}catch(e){}label()};
+if(mq&&mq.addEventListener)mq.addEventListener('change',label);label();
+function setToc(o){toc.classList.toggle('open',o);shade.classList.toggle('open',o);bToc.setAttribute('aria-expanded',o?'true':'false')}
+bToc.onclick=function(){setToc(!toc.classList.contains('open'))};shade.onclick=function(){setToc(false)};
+toc.addEventListener('click',function(e){if(e.target.closest('a'))setToc(false)});
+var links=[].slice.call(toc.querySelectorAll('a[href^="#"]')),targets=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+var tick=false,last=-1;function onScroll(){if(tick)return;tick=true;requestAnimationFrame(function(){tick=false;
+ var h=root.scrollHeight-innerHeight;bar.style.width=(h>0?Math.min(100,scrollY/h*100):0)+'%';
+ var cur=-1;for(var i=0;i<targets.length;i++){if(targets[i]&&targets[i].getBoundingClientRect().top<120)cur=i}
+ for(var j=0;j<links.length;j++)links[j].classList.toggle('on',j===cur);
+ if(cur!==last&&cur>=0){last=cur;var a=links[cur],top=a.offsetTop,nb=toc.clientHeight;if(top<toc.scrollTop+40||top>toc.scrollTop+nb-60)toc.scrollTop=Math.max(0,top-nb/3)}})}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+var idx=null;function build(){idx=[];[].forEach.call(d.querySelectorAll('section[id]'),function(s){
+ var hd=null,txt='';[].forEach.call(s.children,function(c){if(c.tagName==='SECTION'||c.classList.contains('alias'))return;
+  if(!hd&&/^H[1-6]$/.test(c.tagName)){hd=c;return}txt+=' '+c.textContent});
+ if(!hd)return;var ht='';[].forEach.call(hd.childNodes,function(n){if(!(n.classList&&n.classList.contains('anchor')))ht+=n.textContent});
+ idx.push({id:s.id,h:ht.trim(),t:txt.replace(/\s+/g,' ').trim()})})}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function run(){var q=inp.value.trim();res.innerHTML='';if(q.length<2){cnt.textContent='두 글자 이상 입력하면 소절 목록이 나옵니다.';return}
+ if(!idx)build();var ql=q.toLowerCase(),out=[],n=0;
+ for(var i=0;i<idx.length;i++){var e=idx[i],tl=e.t.toLowerCase(),p=tl.indexOf(ql),hh=e.h.toLowerCase().indexOf(ql)>=0;if(p<0&&!hh)continue;n++;
+  if(out.length>=60)continue;var sn='';if(p>=0){var a=Math.max(0,p-40);sn=(a>0?'…':'')+esc(e.t.slice(a,p))+'<mark>'+esc(e.t.substr(p,q.length))+'</mark>'+esc(e.t.slice(p+q.length,p+q.length+60))+'…'}
+  out.push('<li><a href="#'+encodeURIComponent(e.id)+'"><b>'+esc(e.h)+'</b>'+sn+'</a></li>')}
+ cnt.textContent=n?('일치하는 소절 '+n+'곳'+(n>60?' (앞 60곳만 보입니다)':'')):'일치하는 소절이 없습니다.';res.innerHTML=out.join('')}
+var tm;inp.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,150)});
+function setS(o){sp.classList.toggle('open',o);bS.setAttribute('aria-expanded',o?'true':'false');if(o){inp.focus();inp.select()}}
+bS.onclick=function(){setS(!sp.classList.contains('open'))};
+res.addEventListener('click',function(e){if(e.target.closest('a'))setS(false)});
+var shut=[];addEventListener('beforeprint',function(){shut=[].filter.call(d.querySelectorAll('details.toc-part:not([open])'),function(x){x.open=true;return true})});
+addEventListener('afterprint',function(){shut.forEach(function(x){x.open=false});shut=[]});
+d.addEventListener('keydown',function(e){if(e.key==='Escape'){setS(false);setToc(false)}
+ else if(e.key==='/'&&!/INPUT|TEXTAREA/.test((d.activeElement||{}).tagName||'')){e.preventDefault();setS(true)}});
+})();
+</script>
 </body>
 </html>
